@@ -1036,3 +1036,6 @@ Notion 中已將「十模組 B1～B3 TEST 預覽」改版為 [TEST 行政任務�
 - Trace `AUTO-97-20261029-1636-PERF-SHARING`；[來源及反例](research/notion-deep-study-automation-run-97-2026-10-29.md)。新候選 Notion 分享權限正文部分閱讀1篇，既有 Notion 資料庫效能英文官方正文獨立針對性複讀1次；**不將繁中/英文同篇重算新來源，也不將複讀冒稱完整R2**。
 - **反證**：資料庫 View filter/隱藏欄位與分享權限不同；Notion多路授權採最寬鬆，父頁移Private不自動撤銷子頁既有授權；Business/Enterprise的Can create不等於可看既有Session。官方效能建議減少同頁inline或切單一linked view，不得直接推翻使用者已確認的「同頁開啟即見」；任何刪除舊期Price Plan/Billing/Session以換速度都可能損害歷史正確性與回復。
 - **狀態**：研究推論、非設計核准，無真人UX、載入秒數、角色/權限、原生公式或跨期交易新PASS。嚴格10/10累積可核實 **0/10,000篇**；只記錄GitHub，不修改正式/TEST Notion或GAS/Cloud Run/Session/部署，雙軌續作維持獨立。
+
+## 2026-11-30｜Session 已改期提醒依服務歷程狀態
+使用者要求：Session 已改期且未安排下次時，若關聯 Care Episode 已暫停、結案／已結案或失聯終止，不得再提示建立新預約。僅在原提醒條件增加非空服務歷程及其狀態皆非空、非上述終止狀態的判斷（直接讀 Relation；不新增欄位）。關聯缺漏或狀態未知不提示新預約；保留原必填警告與其他檢查。使用者提供完整公式，交付單段最小修正及完整 TXT，未寫入 Notion。原生 Schema、公式編譯與顯示待使用者核對；其他狀態沿用原邏輯。
