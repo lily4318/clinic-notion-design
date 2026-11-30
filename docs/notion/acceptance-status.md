@@ -1132,3 +1132,6 @@
 - `NEW_SOURCE_CANDIDATE=1`、`PARTIAL_READ_NEW=1`、`TARGETED_REREAD_EXISTING=1`、`COUNTEREXAMPLE=6`、`FULL_R1=0`、`FULL_R2_TO_R10=0`、`FULL_DEEP_PASS_10_OF_10_THIS_RUN=0`；累積可核實嚴格完成 **0/10,000篇**。
 - **NOT_TESTED**：本所Notion實際方案、心理師/行政/負責人權限、父子頁與linked view、隱藏欄位與filter、真人同頁操作、手機/鍵盤/讀屏、載入秒數、原生Formula/Rollup、Billing/Session/Price Plan歷史資料與備份回復。官方產品上限不是本所已達上限的證據。
 - **NO NOTION/SYSTEM WRITE**：只進行公開文獻研究與GitHub記錄，未修改任何正式/TEST Notion頁、DB、View、Formula、Relation、權限或業務資料，也未修改GAS/Cloud Run/Session/部署；10,000×10未達，不進入重新設計，手動/排程仍可獨立並行。
+
+## 2026-11-30｜Session 已改期提醒依服務歷程狀態
+**公式交付／離線條件模擬通過，Notion 原生待驗收。** 以使用者附檔為基準，僅更動一條已改期且下次未安排的提示條件，反向還原比對與原文完全一致。10 組合成條件通過：進行中未安排（提醒）、已安排、暫停、結案、已結案、失聯終止、空關聯、空狀態、非已改期、多關聯含終止（後九組不提醒）。沒有新增欄位、寫入 Notion 或部署；權限與真實資料不變，新增一次直接 Relation 狀態檢查，實際效能未量測。待確認 Notion 原生編譯與提示、其他既有提醒不變；回復方式為貼回原始完整公式。
