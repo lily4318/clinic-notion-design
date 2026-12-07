@@ -1,0 +1,72 @@
+{
+  "trace": "MANUAL-20261207-INDEX-001",
+  "baseline_main": "c43dbd971829111f908d39031e32919a1bda8cc8",
+  "records": [
+    {
+      "path": "docs/notion/research/README.md",
+      "sha": "103e2a9268d993c5063f7bb2be3b454d12638370",
+      "urls": [],
+      "canonical_mentions": [],
+      "strict_rounds_status": "NOT_RECONSTRUCTED",
+      "length": 1576
+    },
+    {
+      "path": "docs/notion/research/audit-checklist-and-research-progress.md",
+      "sha": "83902e17df686a77beb339d950105305f8a3aeb6",
+      "urls": [],
+      "canonical_mentions": [],
+      "strict_rounds_status": "NOT_RECONSTRUCTED",
+      "length": 2061
+    },
+    {
+      "path": "docs/notion/research/database-design-principles.md",
+      "sha": "7d96e5b2e24d2e19a80fcb452f662905cac7768c",
+      "urls": [
+        "https://www.notion.com/help/relations-and-rollups",
+        "https://www.notion.com/help/database-templates"
+      ],
+      "canonical_mentions": [],
+      "strict_rounds_status": "NOT_RECONSTRUCTED",
+      "length": 1976
+    },
+    {
+      "path": "docs/notion/research/evidence-register-2026-10-24.md",
+      "sha": "5ee785b5ec5049489402803dc28dbdbfd97db673",
+      "urls": [
+        "https://www.notion.com/help/optimize-database-load-times-and-performance",
+        "https://www.notion.com/help/views-filters-and-sorts",
+        "https://www.notion.com/help/notion-academy/lesson/linked-views",
+        "https://www.notion.com/help/relations-and-rollups",
+        "https://www.notion.com/help/common-formula-errors",
+        "https://www.notion.com/help/sharing-and-permissions",
+        "https://www.notion.com/help/database-property-access",
+        "https://www.notion.com/help/charts",
+        "https://www.notion.com/help/database-templates",
+        "https://www.notion.com/help/database-properties",
+        "https://www.nngroup.com/articles/progressive-disclosure",
+        "https://www.nngroup.com/articles/ten-usability-heuristics",
+        "https://www.nngroup.com/articles/information-scent"
+      ],
+      "canonical_mentions": [],
+      "strict_rounds_status": "NOT_RECONSTRUCTED",
+      "length": 3197
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261121-1338-database-properties.md",
+      "sha": "6afda0e66ae97cadd5bb3f1f1ea85bdc46b65ca4",
+      "urls": [
+        "https://www.notion.com/help/database-properties"
+      ],
+      "canonical_mentions": [],
+      "strict_rounds_status": "NOT_RECONSTRUCTED",
+      "length": 3080
+    }
+  ],
+  "tests": {
+    "language_alias": true,
+    "distinct_slugs": true,
+    "partial_and_duplicate_slots": true
+  },
+  "coverage": "five additional historical files; URL extraction only, not semantic dedup or strict event reconstruction",
+  "limits": "URL filter currently covers selected public domains only; no full-history claims. Tests are in-memory examples, not production pipeline or concurrent GitHub test."
+}
