@@ -1,0 +1,51 @@
+{
+  "trace": "AUTO-20261207-2040",
+  "baseline_main": "6ee3b003b902722bd65550cb19811dcbce08244c",
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261121-1442-sharing-permissions.md",
+      "sha": "a1f3fffde238c4a6481e771a7d2fd2a7e06a536b",
+      "urls": [
+        "https://www.notion.com/help/sharing-and-permissions"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED",
+      "length": 1674
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261121-1537-unique-id.md",
+      "sha": "512153b1b49d3ceeacec18250f4bdae1ea64074c",
+      "urls": [
+        "https://www.notion.com/help/unique-id"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED",
+      "length": 1110
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261121-1642-csv-import.md",
+      "sha": "9908f08e06687ab37db09ed755e0bf2b4cf15797",
+      "urls": [
+        "https://www.notion.com/help/import-data-into-notion"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED",
+      "length": 1304
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261121-1739-api-pagination.md",
+      "sha": "fd97e931c0d5ed3aa170b1240f0425a3c00e75f8",
+      "urls": [
+        "https://developers.notion.com/reference/pagination"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED",
+      "length": 2863
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261121-1841-api-request-limits.md",
+      "sha": "4f39a1eda3d96f7e0aea8e7bb620c72217d2290b",
+      "urls": [
+        "https://developers.notion.com/reference/request-limits"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED",
+      "length": 3332
+    }
+  ]
+}
