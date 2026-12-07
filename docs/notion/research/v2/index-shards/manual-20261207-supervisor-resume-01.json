@@ -1,0 +1,159 @@
+{
+  "trace": "MANUAL-20261207-SUPERVISOR-RESUME-01",
+  "baseline_main": "4a2f686e828d0050cf0c1da63de0c62fa95f506f",
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261121-1938-webhooks.md",
+      "sha": "93e3bfe1d088fec5e48cec369bf72d48be252da0",
+      "urls": [
+        "https://developers.notion.com/reference/webhooks"
+      ],
+      "reading_metadata": [
+        "- Canonical candidate: notion-developers:reference/webhooks. Main sources.md exact URL absent at read time; historical semantic/alternate-URL dedup NOT complete.",
+        "- Reading event: AUTO108-S01-20261121-1938-HTML-L20-321-PARTIAL. Official HTML retrieved 2026-11-21; reviewed text sections on event flow, setup, verification, HMAC signature, examples, testing, permissions, delivery delay, and troubleshooting. Embedded screenshots, linked event delivery reference, live verification, and example execution not completed. This is **one partial textual read, not a strict full R1**.",
+        "- NEW_SOURCE_CANDIDATE=1; GLOBAL_UNIQUE_CONFIRMED=0; INDEPENDENT_PARTIAL_TEXT_READ=1; NEW_COUNTEREXAMPLES=6; STRICT_FULL_R1=0; STRICT_R2_TO_R10=0; STRICT_COMPLETE_10_OF_10_THIS_RUN=0.",
+        "- Most recently verifiable cumulative strict completed baseline: 0/10,000; no fresh full-history audit performed. This record must not be counted as 10 independent reads."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED",
+      "length": 3482
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261121-2038-data-source-query.md",
+      "sha": "b9511947e089dc0a27b30a247c6e589881c8ca21",
+      "urls": [
+        "https://developers.notion.com/reference/query-a-data-source",
+        "https://developers.notion.com/reference/query-a-data-source（去"
+      ],
+      "reading_metadata": [
+        "- 去重鍵：canonical:https://developers.notion.com/reference/query-a-data-source（去 fragment / query）；本輪在 docs/notion/sources.md、docs/notion/decision-log.md、research/README.md 與首批 evidence-register 中未發現精確網址；未逐一核對所有歷史研究紀錄的內文，因此**全域唯一性未證實，候選1篇，不正式計入唯一新增**。",
+        "- 閱讀次數：本次獨立針對性文字閱讀1次；完整深讀0次；10/10達標新增0篇。",
+        "- 本輪新增：候選來源1、部分閱讀1、反例6、完整深讀0、可驗證10/10新增0。累積10/10沿用最近可核實基準 **0/10,000**，未完成全歷史語義去重，不能當作重新全量稽核後的精確統計。"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED",
+      "length": 1871
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261121-2145-page-property-item.md",
+      "sha": "c3976381afad80b177494865834df71b59201551",
+      "urls": [
+        "https://developers.notion.com/reference/retrieve-a-page-property",
+        "https://developers.notion.com/reference/retrieve-a-page-property（去除"
+      ],
+      "reading_metadata": [
+        "- canonical去重鍵：https://developers.notion.com/reference/retrieve-a-page-property（去除 query/fragment）。本輪核對 sources.md、research/README.md、首批 evidence-register 及當期研究目錄；未見相同精確 URL，但未逐份完成歷史研究內文語義去重，故僅候選1篇、不正式計入全域唯一篇數。",
+        "- 閱讀證據：2026-11-21 網頁正文可讀，共731行；核讀 L108–135、L210–325、L327–380、L575–643，包含端點、回應、分頁屬性、Rollup、權限與參數。此為獨立針對性文字部分閱讀1次，**不是全文完整深讀**；圖片、相關子文件與實際 API 呼叫未覆核。",
+        "- 嚴格完整閱讀：本輪 R1=0、R2–R10=0、10/10完成=0；最近可核實累積基準仍為0/10,000（尚未全歷史重算）。",
+        "- 本輪新候選來源1、針對性部分閱讀1、反例6、嚴格完整深讀0；未完成十次獨立全篇閱讀或全歷史語義去重。"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED",
+      "length": 1777
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261121-2240-retrieve-block.md",
+      "sha": "0722161ef0186d088e573558e5b32b35deb2d253",
+      "urls": [
+        "https://developers.notion.com/reference/retrieve-a-block"
+      ],
+      "reading_metadata": [
+        "- canonical URL／去重 ID：https://developers.notion.com/reference/retrieve-a-block",
+        "- 閱讀等級：官方文字針對性部分閱讀一次；**不認列完整深度閱讀、不認列10/10**；是否全域新 URL 仍待完整歷史語義去重。",
+        "- 新候選來源：1（不保證全歷史唯一）；本輪針對性文字閱讀：1；新反例：6；嚴格完整深讀：0；新增完整10/10：0。",
+        "- 累積可核實完成10/10：沿用最近可核實基準 0 / 10,000；未完成全歷史逐篇十輪稽核。"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED",
+      "length": 1551
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261121-2338-create-view.md",
+      "sha": "7c577fb897f96deda798f7ed8e81b0985db2b0f5",
+      "urls": [
+        "https://developers.notion.com/reference/create-view"
+      ],
+      "reading_metadata": [
+        "- Canonical identity: notion-developers:reference:create-view; exact URL absent in current docs/notion/sources.md, decision-log.md, seven core files and GitHub code-search; historical semantic / translated duplicates NOT exhaustively audited. Candidate only, not certified globally unique.",
+        "- Reading event: AUTO112-S01-R1-20261121-2338-HTML-API-CONTRACT-904-1204-PARTIAL. This is one targeted text reading, not complete R1, not R2–R10.",
+        "- Counts this run: candidate URL 1, partial independent text read 1, new counterexamples 7, strict full readings 0, 10/10 completed 0. Historical globally verified 10/10 count remains unverified; last reported strict baseline 0/10,000, not a new census."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED",
+      "length": 3179
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-0042-database-automations.md",
+      "sha": "856a2e044fc90dd9b07ba6311ac84976374602b0",
+      "urls": [
+        "https://www.notion.com/help/database-automations"
+      ],
+      "reading_metadata": [
+        "- 標題：Database automations；來源：Notion Help；canonical URL：https://www.notion.com/help/database-automations",
+        "- 本次證據：2026-11-22 查得可讀官方英文正文，閱讀觸發條件、動作、權限、錯誤、FAQ 等文字段落；未檢視所有影片／圖片與實際產品行為，故標為「獨立文字針對性部分閱讀 1」，不是完整深讀 1/10。",
+        "- 新全域去重篇數：0（既有 sources.md 已列此 URL）；既有來源部分文字複讀 1；新反例 8；完整深讀 0。",
+        "- 累積達成 10/10：沿用既有可核實基準 0/10,000；本輪未重新稽核全歷史。"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED",
+      "length": 1694
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-0237-sharing-permission-inheritance.md",
+      "sha": "7c72bb7cd57cf504243c67ab3718e7a4dcaa8b9a",
+      "urls": [
+        "https://www.notion.com/help/sharing-and-permissions"
+      ],
+      "reading_metadata": [
+        "- Canonical identity: notion-help:sharing-and-permissions",
+        "- Reading event: AUTO115-S01-20261122-0237-HTML-MAIN-124-381-TARGETED-INDEPENDENT-PARTIAL; read current official main text sections about general access (182–196), levels (197–212), page-level access (233–299), inherited permissions (309–324), and FAQ (379–381). Images, video, product UI and actual permissions not examined. This is a fresh targeted partial reread, **not** a full R2 nor a 10/10 completion.",
+        "2. A page-level rule grants only assigned Sessions, while a broader teamspace/workspace Full access silently overrides restriction.",
+        "NEW_UNIQUE_SOURCE=0; INDEPENDENT_TARGETED_PARTIAL_REREAD=1; NEW_COUNTEREXAMPLES=8; STRICT_FULL_READ_THIS_RUN=0; STRICT_10_OF_10_THIS_RUN=0; cumulative verified strict 10/10 remains last auditable baseline **0/10000** (no full-history re-audit)."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED",
+      "length": 3457
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-0336-relations-rollups-revisit.md",
+      "sha": "847fe9f723aaefb6c77cd6484183ec5cfcb35254",
+      "urls": [
+        "https://www.notion.com/help/relations-and-rollups"
+      ],
+      "reading_metadata": [
+        "- Canonical identity：notion-help:relations-and-rollups",
+        "- 閱讀證據：2026-11-22 針對性獨立文字複讀，官方網頁可讀，共422行；重點核對第127–330行（關聯建立、雙向與自關聯、Rollup、CSV匯出與複製）。這不是全篇10/10嚴格深讀，**合格完整深讀0次**；不可將既有R1或本次部分複讀升格。",
+        "- 累積完整10/10：沿用最近可核實下限 **0／10,000篇**，未執行全歷史逐筆稽核。",
+        "僅核對公開官方說明與GitHub研究索引；未查Notion真實Schema、個案資料或操作權限，沒有進行任何實際業務驗收。研究需繼續採逐URL、逐次完整閱讀及獨立反例稽核；本輪不計為10/10。"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED",
+      "length": 1318
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-0443-block-children.md",
+      "sha": "97341839ccfbce1d9a92f83e6afb82044d049321",
+      "urls": [
+        "https://developers.notion.com/reference/get-block-children"
+      ],
+      "reading_metadata": [
+        "- Canonical URL: https://developers.notion.com/reference/get-block-children",
+        "- Dedup: exact canonical URL absent from docs/notion/sources.md at prewrite fetch (blob 4cb54a075ad9243054d899ec715ca2a68140dd80); not yet globally semantically deduplicated across all historical notes, so **candidate only, no globally verified unique increment**.",
+        "- Reading scope: API endpoint, paginated response, recursive child retrieval, permissions, error responses, parameters (web retrieved document lines 104–115, 231–243, 332–335, 587–593, 628–678). **Targeted partial reading 1; complete deep reading 0/10**. Do not count multiple analysis angles as separate reads.",
+        "3. Read-content capability is necessary; 403 indicates capability restriction. 404 may mean inaccessible, not just nonexistent.",
+        "This round: candidate URL 1, targeted partial reading 1, new counterexamples 7, strict complete reading 0, 10/10 completions 0. Historical verified baseline remains 0/10,000 pending exhaustive audit. Research only; no Notion, GAS, Cloud Run, Session, permission or deployment changes."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED",
+      "length": 3130
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-0542-append-block-children.md",
+      "sha": "4f94360417c8091058150013b8b92c1589bbd32c",
+      "urls": [
+        "https://developers.notion.com/reference/patch-block-children"
+      ],
+      "reading_metadata": [
+        "- Canonical URL：https://developers.notion.com/reference/patch-block-children",
+        "- 閱讀證據：2026-11-22 本輪取得官方頁面可讀文字約 1122 行；檢視第 104–209、327–450、451–537、701–812 行（範例與端點及錯誤狀態），非全文逐行深讀。**部分針對性閱讀 1 次，完整深讀 0/10**。",
+        "- 本輪統計：候選來源 1；精確去重已查但全域去重未完成；部分閱讀 1；完整深讀 0；反例 7；完成 10/10 篇數仍以最近可核實 0/10,000 為基準，未重新稽核全部歷史紀錄。"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED",
+      "length": 1312
+    }
+  ],
+  "coverage_before": 26,
+  "coverage_after": 36,
+  "notes": "Unscanned ten historical records from verified baseline. Exact URL extraction only, no global semantic dedup; no R1 promotion."
+}
