@@ -1,0 +1,8 @@
+# AUTO-20261208-0341-STATUS-CODES
+Source: Notion Docs, Status codes, https://developers.notion.com/reference/status-codes, canonical notion-api:status-codes; publisher Notion; accessed 2026-12-08; publication date unknown.
+Baseline b423afd2444b664d70e09cd57881e0453f52cbce. Read full rendered substantive body lines 22–54, success and error tables, no substantive media visible. Prior three status-code events known; supervision normalization overlay read; historical coverage last verified 36/186. Candidate only, no certified slot.
+New counterexample hypotheses (global novelty pending):
+- L41–42: schema validation and missing version both return 400. A valid payload in a versioned test client may fail in a separate scheduled worker lacking the version header; compare transport configuration before changing the database schema.
+- L52–53: a database that cannot be queried and a gateway timeout are distinct structured errors. A failed read is not an empty result; suppress downstream reconciliation based on an unavailable query rather than clearing a billing relation.
+- L34,51: retry guidance is optional in error responses. A handler requiring that field without a fallback can fail during error handling itself; absence of guidance is not proof that replay is safe.
+No live tests or production writes. Fresh textual reading 1; certified new sources 0; certified rounds 0; new 10/10 completions 0. Historical novelty and complete semantic dedup pending. Bounded strategy: reuse unchanged SHA evidence, prioritize one create-only event before historical batch; prior zero-result runs had no durable event.
