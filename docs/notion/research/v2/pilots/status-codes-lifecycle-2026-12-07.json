@@ -1,0 +1,294 @@
+{
+  "trace": "MANUAL-20261207-2151-PILOT-STATUS",
+  "baseline_main": "3360c3056dd32550bace30d528eb4b22c2c28e06",
+  "source": "https://developers.notion.com/reference/status-codes",
+  "canonical": "notion-api:status-codes",
+  "alias": "https://developers.notion.com/reference/errors",
+  "known_prior": [
+    "docs/notion/research/notion-deep-study-auto-20261123-1138-api-status-codes-retry-safety.md",
+    "docs/notion/research/v2/events/auto-20261207-2040-status-codes.md"
+  ],
+  "real": {
+    "fresh_textual_readings": 1,
+    "verified_rounds": [],
+    "pending_candidate": "docs/notion/research/v2/events/manual-20261207-2151-status-codes-pilot.md",
+    "slots": [
+      {
+        "round": 1,
+        "status": "PENDING_GLOBAL_DEDUP_AND_NOVELTY"
+      },
+      {
+        "round": 2,
+        "status": "NOT_EXECUTED"
+      },
+      {
+        "round": 3,
+        "status": "NOT_EXECUTED"
+      },
+      {
+        "round": 4,
+        "status": "NOT_EXECUTED"
+      },
+      {
+        "round": 5,
+        "status": "NOT_EXECUTED"
+      },
+      {
+        "round": 6,
+        "status": "NOT_EXECUTED"
+      },
+      {
+        "round": 7,
+        "status": "NOT_EXECUTED"
+      },
+      {
+        "round": 8,
+        "status": "NOT_EXECUTED"
+      },
+      {
+        "round": 9,
+        "status": "NOT_EXECUTED"
+      },
+      {
+        "round": 10,
+        "status": "NOT_EXECUTED"
+      }
+    ],
+    "new_unique_sources": 0,
+    "completed_10_of_10": 0
+  },
+  "synthetic_only": {
+    "fixture": [
+      {
+        "source": "https://developers.notion.com/reference/errors",
+        "slot": 1,
+        "id": "synthetic-1",
+        "state": "VALIDATED",
+        "scope": "FULL",
+        "novel": true,
+        "dedup": true,
+        "saved": true
+      },
+      {
+        "source": "https://developers.notion.com/reference/status-codes",
+        "slot": 2,
+        "id": "synthetic-2",
+        "state": "VALIDATED",
+        "scope": "FULL",
+        "novel": true,
+        "dedup": true,
+        "saved": true
+      },
+      {
+        "source": "https://developers.notion.com/reference/errors",
+        "slot": 3,
+        "id": "synthetic-3",
+        "state": "VALIDATED",
+        "scope": "FULL",
+        "novel": true,
+        "dedup": true,
+        "saved": true
+      },
+      {
+        "source": "https://developers.notion.com/reference/status-codes",
+        "slot": 4,
+        "id": "synthetic-4",
+        "state": "VALIDATED",
+        "scope": "FULL",
+        "novel": true,
+        "dedup": true,
+        "saved": true
+      },
+      {
+        "source": "https://developers.notion.com/reference/errors",
+        "slot": 5,
+        "id": "synthetic-5",
+        "state": "VALIDATED",
+        "scope": "FULL",
+        "novel": true,
+        "dedup": true,
+        "saved": true
+      },
+      {
+        "source": "https://developers.notion.com/reference/status-codes",
+        "slot": 6,
+        "id": "synthetic-6",
+        "state": "VALIDATED",
+        "scope": "FULL",
+        "novel": true,
+        "dedup": true,
+        "saved": true
+      },
+      {
+        "source": "https://developers.notion.com/reference/errors",
+        "slot": 7,
+        "id": "synthetic-7",
+        "state": "VALIDATED",
+        "scope": "FULL",
+        "novel": true,
+        "dedup": true,
+        "saved": true
+      },
+      {
+        "source": "https://developers.notion.com/reference/status-codes",
+        "slot": 8,
+        "id": "synthetic-8",
+        "state": "VALIDATED",
+        "scope": "FULL",
+        "novel": true,
+        "dedup": true,
+        "saved": true
+      },
+      {
+        "source": "https://developers.notion.com/reference/errors",
+        "slot": 9,
+        "id": "synthetic-9",
+        "state": "VALIDATED",
+        "scope": "FULL",
+        "novel": true,
+        "dedup": true,
+        "saved": true
+      },
+      {
+        "source": "https://developers.notion.com/reference/status-codes",
+        "slot": 10,
+        "id": "synthetic-10",
+        "state": "VALIDATED",
+        "scope": "FULL",
+        "novel": true,
+        "dedup": true,
+        "saved": true
+      }
+    ],
+    "tests": [
+      {
+        "name": "nine slots not complete",
+        "actual": {
+          "rounds": 9,
+          "complete": 0
+        },
+        "expected": {
+          "rounds": 9,
+          "complete": 0
+        },
+        "pass": true
+      },
+      {
+        "name": "ten slots one source",
+        "actual": {
+          "rounds": 10,
+          "complete": 1
+        },
+        "expected": {
+          "rounds": 10,
+          "complete": 1
+        },
+        "pass": true
+      },
+      {
+        "name": "duplicate alias slot",
+        "actual": {
+          "rounds": 9,
+          "complete": 0
+        },
+        "expected": {
+          "rounds": 9,
+          "complete": 0
+        },
+        "pass": true
+      },
+      {
+        "name": "same event reused for R10",
+        "actual": {
+          "rounds": 9,
+          "complete": 0
+        },
+        "expected": {
+          "rounds": 9,
+          "complete": 0
+        },
+        "pass": true
+      },
+      {
+        "name": "ten rounds across two sources not one complete",
+        "actual": {
+          "rounds": 10,
+          "complete": 0
+        },
+        "expected": {
+          "rounds": 10,
+          "complete": 0
+        },
+        "pass": true
+      },
+      {
+        "name": "reject invalid scope",
+        "actual": {
+          "rounds": 9,
+          "complete": 0
+        },
+        "expected": {
+          "rounds": 9,
+          "complete": 0
+        },
+        "pass": true
+      },
+      {
+        "name": "reject invalid novel",
+        "actual": {
+          "rounds": 9,
+          "complete": 0
+        },
+        "expected": {
+          "rounds": 9,
+          "complete": 0
+        },
+        "pass": true
+      },
+      {
+        "name": "reject invalid dedup",
+        "actual": {
+          "rounds": 9,
+          "complete": 0
+        },
+        "expected": {
+          "rounds": 9,
+          "complete": 0
+        },
+        "pass": true
+      },
+      {
+        "name": "reject invalid saved",
+        "actual": {
+          "rounds": 9,
+          "complete": 0
+        },
+        "expected": {
+          "rounds": 9,
+          "complete": 0
+        },
+        "pass": true
+      },
+      {
+        "name": "reject invalid state",
+        "actual": {
+          "rounds": 9,
+          "complete": 0
+        },
+        "expected": {
+          "rounds": 9,
+          "complete": 0
+        },
+        "pass": true
+      }
+    ],
+    "warning": "In-memory JS accounting tests only; synthetic validated flags are not real reading or verified GitHub concurrency. No synthetic event enters research totals."
+  },
+  "blockers": [
+    "Full history and semantic novelty audit incomplete",
+    "No independent verified R1 yet",
+    "No real independent R2–R10 yet",
+    "No atomic claim/concurrency test"
+  ],
+  "notes": "Use real source event references and independent fresh readings; no promotion until evidence is verified. This pilot is not a production counting pipeline. Prior call exceeded tool-call cap after write; fetched tree and event to verify persisted content and avoid duplicate write."
+}
