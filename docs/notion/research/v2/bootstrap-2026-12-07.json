@@ -1,0 +1,1257 @@
+{
+  "version": 2,
+  "trace": "MANUAL-20261207-V2-BOOTSTRAP",
+  "baseline_main": "5a514b446e26d1f5004bbfb3c9fea94254e5bb51",
+  "core": [
+    {
+      "path": "README.md",
+      "sha": "51c750119a207e195b675f0613f43cbde9956d67"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha": "e541f9d79fcb7a28126f70ebafe290ad0bc349b6"
+    },
+    {
+      "path": "docs/system/source-of-truth.md",
+      "sha": "a26ac4c914f3e5e853464d9f0515033f2e3d62c0"
+    },
+    {
+      "path": "docs/notion/AGENTS.md",
+      "sha": "c0fe2c5eadd92877643d8ef1c06574115729cd01"
+    },
+    {
+      "path": "docs/notion/sources.md",
+      "sha": "4cb54a075ad9243054d899ec715ca2a68140dd80"
+    },
+    {
+      "path": "docs/notion/decision-log.md",
+      "sha": "042ed155b14ff07a512ef1bee80f625a25208a25"
+    },
+    {
+      "path": "docs/notion/acceptance-status.md",
+      "sha": "1d9ab9fe3842263d014465d94451515808f5130d"
+    }
+  ],
+  "legacy_manifest": [
+    {
+      "path": "docs/notion/research/README.md",
+      "sha": "103e2a9268d993c5063f7bb2be3b454d12638370"
+    },
+    {
+      "path": "docs/notion/research/audit-checklist-and-research-progress.md",
+      "sha": "83902e17df686a77beb339d950105305f8a3aeb6"
+    },
+    {
+      "path": "docs/notion/research/database-design-principles.md",
+      "sha": "7d96e5b2e24d2e19a80fcb452f662905cac7768c"
+    },
+    {
+      "path": "docs/notion/research/evidence-register-2026-10-24.md",
+      "sha": "5ee785b5ec5049489402803dc28dbdbfd97db673"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261121-1338-database-properties.md",
+      "sha": "6afda0e66ae97cadd5bb3f1f1ea85bdc46b65ca4"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261121-1442-sharing-permissions.md",
+      "sha": "a1f3fffde238c4a6481e771a7d2fd2a7e06a536b"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261121-1537-unique-id.md",
+      "sha": "512153b1b49d3ceeacec18250f4bdae1ea64074c"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261121-1642-csv-import.md",
+      "sha": "9908f08e06687ab37db09ed755e0bf2b4cf15797"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261121-1739-api-pagination.md",
+      "sha": "fd97e931c0d5ed3aa170b1240f0425a3c00e75f8"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261121-1841-api-request-limits.md",
+      "sha": "4f39a1eda3d96f7e0aea8e7bb620c72217d2290b"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261121-1938-webhooks.md",
+      "sha": "93e3bfe1d088fec5e48cec369bf72d48be252da0"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261121-2038-data-source-query.md",
+      "sha": "b9511947e089dc0a27b30a247c6e589881c8ca21"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261121-2145-page-property-item.md",
+      "sha": "c3976381afad80b177494865834df71b59201551"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261121-2240-retrieve-block.md",
+      "sha": "0722161ef0186d088e573558e5b32b35deb2d253"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261121-2338-create-view.md",
+      "sha": "7c577fb897f96deda798f7ed8e81b0985db2b0f5"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-0042-database-automations.md",
+      "sha": "856a2e044fc90dd9b07ba6311ac84976374602b0"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-0142-database-buttons-mail-errors.md",
+      "sha": "b223f0e780f8ae54ff1161fe251cdfa9378c3839"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-0237-sharing-permission-inheritance.md",
+      "sha": "7c72bb7cd57cf504243c67ab3718e7a4dcaa8b9a"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-0336-relations-rollups-revisit.md",
+      "sha": "847fe9f723aaefb6c77cd6484183ec5cfcb35254"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-0443-block-children.md",
+      "sha": "97341839ccfbce1d9a92f83e6afb82044d049321"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-0542-append-block-children.md",
+      "sha": "4f94360417c8091058150013b8b92c1589bbd32c"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-0635-database-properties-limit.md",
+      "sha": "6cd33d803d88e0d55ec00c7c596f714e8bc4dc23"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-0739-retrieve-data-source.md",
+      "sha": "fe72b05db002e4e05464407b5838717438d86674"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-0844-evidence-reconciliation.md",
+      "sha": "576332de465d5778c0e53e3282be5740e688d19e"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-0937-api-request-limits.md",
+      "sha": "c1edc72844a3c35aa518147bb35ff51bf78291c9"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-1042-query-large-data-sources.md",
+      "sha": "5dbc30ed2600caccec21f9e7c67c37554a7bc64c"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-1142-query-data-source-contract.md",
+      "sha": "278c085ec08f2ca442a7343dd7fe12569b8d1b51"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-1242-filter-data-source-entries.md",
+      "sha": "e54406c60922e4fb9ac3a418818268c5248edd26"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-1336-page-property-item.md",
+      "sha": "1e48ff68b296c688ed064322d826f08c781a2796"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-1438-retrieve-block.md",
+      "sha": "2bfb1424fd2f952b3ad8309aeb1bc1eab73db801"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-1543-create-view.md",
+      "sha": "10eae42e40adc7e1115dd66614572a6fc779bcfd"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-1645-create-view-independent-recheck.md",
+      "sha": "338e834cb3300711f0a8a573c3f827251f15f5c8"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-1737-create-view-configuration-audit.md",
+      "sha": "f8d06ed0afdba985a342f366be34ecd88079500b"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-1839-retrieve-view-contract.md",
+      "sha": "15418f0c03451381689075a4ec930f1b90aff970"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-1938-list-views-pagination.md",
+      "sha": "6e0e9b20b5c474846cae5f66cf911b0c538345e2"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-2042-view-filter-personal-vs-shared.md",
+      "sha": "b3611598bb54a0ad9e6a3291d6790e71845745c5"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-2136-property-comments-and-conditional-color.md",
+      "sha": "b8cb01d466608ea4aaf3e73efe48c3bd06622ef7"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-2245-database-automations-failure-modes.md",
+      "sha": "2cb67561c0f23a157d003e165351d15864ab619d"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-0038-database-lock-permissions.md",
+      "sha": "f3cd57eef8a424da00aaeaa27da34adcba6bcf7c"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-0140-database-buttons-permissions-recheck.md",
+      "sha": "72cbe237549f6a164dacf5bad89e0fef47c9f540"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-0237-relations-rollups-full-section-audit.md",
+      "sha": "dcfe31c8689d4b887a65d6d89ce9dfe5f31c4732"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-0343-formula-empty-zero-audit.md",
+      "sha": "c2f72d6b3dea1cb68f5588ef37ee1f731f68bd5e"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-0442-property-item-object-rollup.md",
+      "sha": "3def0114c72d16298376895af22da97f5d2d2f94"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-0541-retrieve-page-property-pagination.md",
+      "sha": "0063110d5ece48dee68945179fef8e4698159126"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-0636-database-template-relation-repeat.md",
+      "sha": "6175fa5bba5f4c9c90fe2e797f15a48c2a4ca988"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-0737-api-limits-block-creation.md",
+      "sha": "cd478df2163085a1ca290db725231a746f0652ed"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-0843-data-source-query-migration.md",
+      "sha": "7cbd9b6b5e7303ca663cb14f50964e7c658e0817"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-0936-retrieve-data-source-schema-permissions.md",
+      "sha": "6ecb3e60308230849d22a467aab42d451b4646dc"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-1039-webhooks-delivery-integrity.md",
+      "sha": "de191b63c6894dd68e6041fd4ab4981e23b91ddd"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-1138-api-status-codes-retry-safety.md",
+      "sha": "a54463c06e7789f5db1622595a70070adee4fa8e"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-1239-large-data-source-query-cap.md",
+      "sha": "49b3b9ea42f6528bf6030d2da05e9fa9f96bb41b"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-1343-update-page-array-replacement.md",
+      "sha": "56ec42729ce249a9796aac164264e0c8ed5959c0"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-1445-append-block-children.md",
+      "sha": "625b4c78d1d776f9ff151b7204a8142c8b5f0d2c"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-1542-create-view-api.md",
+      "sha": "d184075f0943391965ee8e24f14cd50c24c3da11"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-1640-retrieve-view-read-contract.md",
+      "sha": "ae699f763359d23573e43a109256673db20fda67"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-1742-forms-schema-sharing.md",
+      "sha": "8947613aa351fffda3dab35ef16bb492f6a8b317"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-1842-workspace-block-limits.md",
+      "sha": "15e0460852e6ae05d79b5311ccf7576bd1525087"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-1943-request-limits-503-committed-ids.md",
+      "sha": "403b69fb6634ff4ae1f105428fc0c2dbb0b750f1"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-2036-update-block-field-replacement.md",
+      "sha": "13f96b8f6d4c26b47f1ad5f3fe19bf81cafe0eb1"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-2136-move-page-parent-type.md",
+      "sha": "b4c61c6ee726215fb9bc2c8e394ef1948c71689c"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-2243-delete-block-trash-semantics.md",
+      "sha": "9175fe1ab14ce22c6c9853c3ec733c9a56a8b702"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-2344-block-children-partial-tree.md",
+      "sha": "c71e34b424166cc18d2cc1b45f2059d8495f9b89"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261124-0036-retrieve-page-markdown.md",
+      "sha": "974e6c19e9821d880eb88d18d09419587f3723cb"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261124-0142-update-page-markdown.md",
+      "sha": "9067632f4953a6c9047a84382087055a4f900f40"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261124-0238-page-property-pagination.md",
+      "sha": "db1f457eeb4e86f0645be9169d6dbe370f73d643"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261124-0337-list-data-source-templates.md",
+      "sha": "8ad75661e8815318dcec672a4029956a3b636029"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261124-0436-retrieve-data-source-schema-permissions.md",
+      "sha": "5879415dc8d9f95df3725d639789d7a7fa850a20"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261124-0539-sort-data-source-entries.md",
+      "sha": "9c1dcdfb760712c2afc6a871110db8347eb23d8b"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261124-0640-query-data-source-cap-and-archive.md",
+      "sha": "78f42249ceb7af4bd5bf71efb4b98e92e8849ab3"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261124-0740-legacy-retrieve-database-version-boundary.md",
+      "sha": "8550326f0edc7584c67e12733aedc633d15e6a90"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-01-2026-10-25.md",
+      "sha": "aa3ef6a53a81d852d64aedaf3f5ba2497ae35e93"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-02-2026-10-25.md",
+      "sha": "afe47053b98056afc34fc5a8199c794cc0860565"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-03-2026-10-25.md",
+      "sha": "b55a62e1a378ce1637b5851586e896ed4c2eeffd"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-04-2026-10-25.md",
+      "sha": "5914c699343a6409d8947149a5b5f8c87c9f3a32"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-05-2026-10-25.md",
+      "sha": "75df1d3c1ecee01ab602bc976235a8f327448a42"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-06-2026-10-25.md",
+      "sha": "badf2592fdf94a5dcf52f2c7ef89962b96416daa"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-07-2026-10-25.md",
+      "sha": "ca94f534564d66df752c33cf3994a390ff03f3f9"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-08-2026-10-25.md",
+      "sha": "4d83c81caba83674459b431100ef9d47b9d950e4"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-09-2026-10-26.md",
+      "sha": "9ed262f6f19abc1c1a803b49fda6305227e373ab"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-10-2026-10-26.md",
+      "sha": "31bf20658555b405bc9fdf6767b5b96d0cdc2bd2"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-100-2026-11-21.md",
+      "sha": "63ddde11d700d34eaccdeaca29a4a0ce03126a90"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-101-2026-11-21.md",
+      "sha": "04a504484ca86b5877730780966ee49faab99c1a"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-102-2026-11-21.md",
+      "sha": "84feb1ce06c45b6a47a48af8f8e442e631c3501c"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-103-2026-11-21.md",
+      "sha": "8dd4d6d18bf2999f3bc67100805ae9e57e18fd9a"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-104-2026-11-21.md",
+      "sha": "b263b2e49749f468655919bd0cc218cbb325f781"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-105-2026-11-21.md",
+      "sha": "5aeafe48016a70f3fc7abfef4993b1c755102b49"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-11-2026-10-26.md",
+      "sha": "a9a2322dddf48df2e0faa08bbff2e888a80a315f"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-12-2026-10-26.md",
+      "sha": "161c7d3c94365b5cadb8dab4c2efa2224476d430"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-13-2026-10-26.md",
+      "sha": "cc3973d255f95cf5b9ea0b5a1fccb7a84d2a02f2"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-14-2026-10-26.md",
+      "sha": "fc5e43477d1ae051b25ae9dd0a5e2ed03d72fd46"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-15-2026-10-26.md",
+      "sha": "efbeb14cefcb12fbe58e3a84ff31286b311d06a3"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-16-2026-10-26.md",
+      "sha": "a4d2025356ee0136e7cd09407fe0148239d7193a"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-17-2026-10-26.md",
+      "sha": "8715001639b939597ed6fc19c39b702f61c42a1c"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-18-2026-10-26.md",
+      "sha": "fcdfdb480833a873081f4a90c559e94797e863ba"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-19-2026-10-26.md",
+      "sha": "1706645c5fe2349b82de86e6f2e7e99859ca7683"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-20-2026-10-26.md",
+      "sha": "8d6d9de1f4c49ff1609a5c604f61263d34ea5275"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-21-2026-10-26.md",
+      "sha": "9975830c5f2797bcb346604febdf1442dd365076"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-22-2026-10-26.md",
+      "sha": "02792aa6879530e93a6771bbe2ea2c3ad415676c"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-23-2026-10-26.md",
+      "sha": "1f887cb1592774faeafd518cc35d243599d9fb8b"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-24-2026-10-26.md",
+      "sha": "e8891c0e43a2cfa51f63be4717b1c3f7573707a9"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-25-2026-10-26.md",
+      "sha": "ce254f271ad507a80d669c88124b14eccfa67f85"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-26-2026-10-26.md",
+      "sha": "ac93d77217b015e9e6998d5605e13a0510359f88"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-27-2026-10-26.md",
+      "sha": "46bbe17d990cd0ff2932212c448a80f6547d7844"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-28-2026-10-26.md",
+      "sha": "abef4927d1455022dafbfe4e6d846904eecbd528"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-29-2026-10-26.md",
+      "sha": "55f227ade1f1b2ff28b081536ddeab34670cdeaf"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-30-2026-10-26.md",
+      "sha": "87938aa588fa1dab8de93da103754734d51ac902"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-31-2026-10-26.md",
+      "sha": "3808f5c2c0007ddc5de73d70a3eb01b6688294a6"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-32-2026-10-26.md",
+      "sha": "5e40620b0c0402d5aa224eb382cf861b1040524e"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-33-2026-10-27.md",
+      "sha": "d0ab470c0cf5eb064899ac1bd422d258d9e60230"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-34-2026-10-27.md",
+      "sha": "88cd54efe559e319973ce4bb96bdf86cfce74f58"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-35-2026-10-27.md",
+      "sha": "4e2ad7ed6b3b75fce4ed322ba046468f1005ca88"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-36-2026-10-27.md",
+      "sha": "0d4d062d23c2e254d31ff156f033a552505cd5e0"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-37-2026-10-27.md",
+      "sha": "d0183aa5d81ff21d625ff121e72f5b34f7e49cb2"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-38-2026-10-27.md",
+      "sha": "55666356188d722a1d52f10715aec281eb0ff76f"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-39-2026-10-27.md",
+      "sha": "a3ef1a0f72cf3815552ea624479f0dc3a8112b5e"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-40-2026-10-27.md",
+      "sha": "3859ceeb72f9d2ed6939da82bff4f3e951caf6f9"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-41-2026-10-27.md",
+      "sha": "4ece4ea276a29308abf4fae21a0eaa61a9494e97"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-42-2026-10-27.md",
+      "sha": "1dd69285f7e5ca07ec409c4b5b7221f7a3e5df82"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-43-2026-10-27.md",
+      "sha": "b243e99c8db5902a62273ceb8d0962f07a5c1c7b"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-44-2026-10-27.md",
+      "sha": "fec6ce5532399ee5e4fd03e579d15aa0ace55f7d"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-45-2026-10-27.md",
+      "sha": "63744870ad2850f7b7864c5259f0d35921f2e91f"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-46-2026-10-27.md",
+      "sha": "88281f80eb74609e22f9f9446c2f4618964477a4"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-47-2026-10-27.md",
+      "sha": "2570816e62b4c18fe35b2e0005fa35dc7d747fb0"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-48-2026-10-27.md",
+      "sha": "a6cb40f26db65122f875c584b4249030d0834514"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-49-2026-10-27.md",
+      "sha": "0a608406c28471cecb0e8dfe9602da677adcc4a1"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-50-2026-10-27.md",
+      "sha": "c2f48f7401bc553357bb9527ff7032b798294079"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-51-2026-10-27.md",
+      "sha": "bae6322ac235b76530b4c6cab38b0097d517e384"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-52-2026-10-27.md",
+      "sha": "89b0a7f412eef53f8e9a0aecb9c568b51e6f3fc8"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-53-2026-10-27.md",
+      "sha": "d8d58dcff8df17bb7792d6782e326136d2d20513"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-54-2026-10-27.md",
+      "sha": "0a77a2719a97889ab80b6c32784942da376a96ec"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-55-2026-10-27.md",
+      "sha": "d75dab23104b15941b4f7d394331630c777bdc42"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-56-2026-10-27.md",
+      "sha": "69a28dfa1b81982870b393624ff7513610b3575f"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-57-2026-10-28.md",
+      "sha": "99fb98b14c6da9304c96bdc6ef8848a140f1d548"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-58-2026-10-28.md",
+      "sha": "2f73091877d67af9c61cf0844b7ee9cf3ec2eee0"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-59-2026-10-28.md",
+      "sha": "2f55470dfcb949d6373e10bc1ab83c04d162a5c5"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-60-2026-10-28.md",
+      "sha": "fd62163fdb258f7fbe0be037e4c8f22297354db2"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-61-2026-10-28.md",
+      "sha": "f1a9424a13d2db2128495c559f1fb44e700987fe"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-62-2026-10-28.md",
+      "sha": "fcd3cccd2a774f90e2213c03771b66b904558388"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-63-2026-10-28.md",
+      "sha": "6ff6188bc3a2488522b4b88d8d7fb23289c27731"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-64-2026-10-28.md",
+      "sha": "62309f629a28154fcd4b9dbf2c37bdb52f0b9bf0"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-65-2026-10-28.md",
+      "sha": "8f80201b46e269d11d42052c77f471ea9b1bcbcb"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-66-2026-10-28.md",
+      "sha": "dfa48f099d9868f9c4b5a591537e3477eec660d3"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-67-2026-10-28.md",
+      "sha": "8be50af872a6467fdaca75d9bdc3bbae9da4b252"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-68-2026-10-28.md",
+      "sha": "46532659a0c91b1abedbfcbb94565319c6e34647"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-69-2026-10-28.md",
+      "sha": "aa4410b4efce733d9ff56712bc01174ef5de0538"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-70-2026-10-28.md",
+      "sha": "99d7e8cd3de8bdd3e3e41a21059def3f21968500"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-71-2026-10-28.md",
+      "sha": "7a9c24b4980375ae493865f5bad67fc0bf68558b"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-72-2026-10-28.md",
+      "sha": "ae04185da043c211fd793ba08f73cfb42e4e9a18"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-73-2026-10-28.md",
+      "sha": "4cb787b0463b9b2a5a0699c8b7c4579742c48d1a"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-74-2026-10-28.md",
+      "sha": "25c3add7b230df2ee3c817a17e885dd1bc506fd4"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-75-2026-10-28.md",
+      "sha": "60a5c635acb6067b790c80ea2c617827fe46dda2"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-76-2026-10-28.md",
+      "sha": "53a6401c722655401f48f17fd048f4c1bca0b15d"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-77-2026-10-28.md",
+      "sha": "d98ff4b38e2520b225a80bbdd79dc01e21867750"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-78-2026-10-28.md",
+      "sha": "9bd48d00a9c5ab5285ede78dc4e80bbe427c04d9"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-79-2026-10-28.md",
+      "sha": "71c300c947e5cedf59d4ef37403f46171abf305b"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-80-2026-10-28.md",
+      "sha": "10f45cff121d3acc1189d398efdfcc730c39a99a"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-81-2026-10-29.md",
+      "sha": "c7efef060f1364f44e9d71f48eccf4597bb2d8ad"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-82-2026-10-29.md",
+      "sha": "e6207a1f2111a142c5282cd5e534259853c07a29"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-83-2026-10-29.md",
+      "sha": "7ce81c65e53f2fc01e06e94e1511247a4f02c55f"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-84-2026-10-29.md",
+      "sha": "1f6b35a40550da3e4cffc98e51f36cf70e71fb6f"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-85-2026-10-29.md",
+      "sha": "24831dd0a71c59644239e27b592498a7df162b2c"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-86-2026-10-29.md",
+      "sha": "b10a62071b806b1302540de68d987cc4b4eb2c07"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-87-2026-10-29.md",
+      "sha": "9b1d52bc100023a71142a0081c23f0c3f3aa5b36"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-88-2026-10-29.md",
+      "sha": "0ee6238f62a0435929844000d87b460356e4db44"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-89-2026-10-29.md",
+      "sha": "cb9e8effe56bde611b7023e5f69e1c988f0b2c65"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-90-2026-10-29.md",
+      "sha": "0c46d27960fa0b0cc9dd6fd2ab3167b440b6c9ac"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-91-2026-10-29.md",
+      "sha": "c6c199a36685d9c7dfbfbf4ec840cbd40849c68e"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-92-2026-10-29.md",
+      "sha": "d90be147561939eb031ad334869e7aa0803fe939"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-93-2026-10-29.md",
+      "sha": "858543547a75e793a2c848f63c28561c73d19a73"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-94-2026-10-29.md",
+      "sha": "7b83d52ec414c58ac3aac3b3346a15e662d12796"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-95-2026-10-29.md",
+      "sha": "a5492ca99f8f1fb529455c936413da18e4f36a8b"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-96-2026-10-29.md",
+      "sha": "18beb1124d1e157339a9d9d585e53f958e5ecf3e"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-97-2026-10-29.md",
+      "sha": "80b29d950e2cfc1d1af3f7d73c67c677514fabc9"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-98-2026-11-21.md",
+      "sha": "5093c8077cfcea45bf4ec7e97d00dbb375e01915"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-99-2026-11-21.md",
+      "sha": "ca9daea22a1eb37206bc923456138babe121cc75"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-evidence-batch-02-2026-10-25.md",
+      "sha": "85dc7154da099cb6f2313f7ab4284b103276fc96"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-evidence-batch-03-2026-10-25.md",
+      "sha": "da8787482e5517453c9118de61dacf8350364f16"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-evidence-batch-04-2026-10-25.md",
+      "sha": "5511a11f1275f8fd1e147c20821f1242bb7cdf15"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-manual-01-2026-10-25.md",
+      "sha": "69e760476d78b1a2cfb1b064a7bb6182f50c260d"
+    },
+    {
+      "path": "docs/notion/research/notion-ux-research-and-10-lens-review-2026-10-25.md",
+      "sha": "eefa1b165f77c5c043b1e0b3617ff0c95f5b0189"
+    },
+    {
+      "path": "docs/notion/research/performance-permissions-free-plan.md",
+      "sha": "8ee4a81594254f55250b4344ce8e99fc6b445f37"
+    },
+    {
+      "path": "docs/notion/research/research-to-implementation-matrix.md",
+      "sha": "2574365e22f18a5adee9f38ff83b3f9a8ca0c024"
+    },
+    {
+      "path": "docs/notion/research/runs/auto-20261114-0840-database-automations.md",
+      "sha": "e5f3e5707a1fe975547668d63abc029f7da26a76"
+    },
+    {
+      "path": "docs/notion/research/runs/auto-20261114-0944-database-buttons.md",
+      "sha": "bce6fd9df6975dfe58214493d66dd7d90b850122"
+    },
+    {
+      "path": "docs/notion/research/runs/auto-20261114-1043-database-properties.md",
+      "sha": "9bf0c6cf72b6e9fdf7fdbfc3531ad6719b8005d3"
+    },
+    {
+      "path": "docs/notion/research/workbench-ux-principles.md",
+      "sha": "71ae46b7f1faeae5e9c6dc8b560c5f5f6bbcd84e"
+    }
+  ],
+  "scanned_paths": [
+    "README.md",
+    "AGENTS.md",
+    "docs/system/source-of-truth.md",
+    "docs/notion/AGENTS.md",
+    "docs/notion/sources.md",
+    "docs/notion/decision-log.md",
+    "docs/notion/acceptance-status.md",
+    "docs/notion/research/notion-deep-study-automation-run-100-2026-11-21.md",
+    "docs/notion/research/notion-deep-study-automation-run-101-2026-11-21.md",
+    "docs/notion/research/notion-deep-study-automation-run-102-2026-11-21.md",
+    "docs/notion/research/notion-deep-study-automation-run-103-2026-11-21.md",
+    "docs/notion/research/notion-deep-study-automation-run-104-2026-11-21.md",
+    "docs/notion/research/notion-deep-study-automation-run-105-2026-11-21.md",
+    "docs/notion/research/notion-deep-study-automation-run-98-2026-11-21.md",
+    "docs/notion/research/notion-deep-study-automation-run-99-2026-11-21.md"
+  ],
+  "coverage": {
+    "legacy_total": 186,
+    "legacy_scanned": 8,
+    "remaining": 178,
+    "semantic_dedup": "PENDING",
+    "strict_10_of_10": "last recorded 0; not recomputed"
+  },
+  "candidate_url_index": {
+    "https://www.notion.com/help/optimize-database-load-times-and-performance；資料庫檢視：https://www.notion.com/help/views-filters-and-sorts；Linked": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/notion-academy/lesson/linked-views；Relation/Rollup：https://www.notion.com/zh-tw/help/relations-and-rollups；Formula": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/common-formula-errors": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/calendars": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/timelines": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/galleries": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/guides/simple-tables-vs-databases": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/navigate-with-the-sidebar": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/wikis-and-verified-pages": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/manage-sidebar-presets-for-your-workspace": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/customize-your-sidebar": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/comments-mentions-and-reminders": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/suggested-edits": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/create-links-and-backlinks": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/page-analytics": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/whos-who-in-a-workspace": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/add-members-admins-guests-and-groups": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/export-your-content": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/use-pages-offline": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/workspace-settings": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/formula-syntax": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/formulas": [
+      "docs/notion/sources.md",
+      "docs/notion/research/notion-deep-study-automation-run-104-2026-11-21.md"
+    ],
+    "https://www.notion.com/help/guides/database-properties-help-organize-your-teams-information": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/relations-and-rollups": [
+      "docs/notion/sources.md",
+      "docs/notion/research/notion-deep-study-automation-run-105-2026-11-21.md"
+    ],
+    "https://www.notion.com/help/tasks-and-dependencies": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/database-property-access": [
+      "docs/notion/sources.md",
+      "docs/notion/decision-log.md",
+      "docs/notion/research/notion-deep-study-automation-run-98-2026-11-21.md"
+    ],
+    "https://www.notion.com/help/guides/tips-to-keep-your-teams-notion-pages-up-to-date": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/writing-and-editing-basics": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/public-pages-and-web-publishing": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/buttons": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/feeds": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/archive-pages": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/webhook-actions": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/intro-to-workspaces": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/custom-agents": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/custom-agents-sharing-and-permissions": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/maps": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/sprints": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/customize-and-style-your-content": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/synced-blocks": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/guides/using-database-templates": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/guides/when-to-use-each-type-of-database-view": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/guides/charts-visualize-data-track-progress-in-notion": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/workspaces-on-mobile": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/add-and-manage-connections-with-the-api": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/hostile-error-messages": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/manage-your-library": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/people-profiles": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/notion-agent": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/guides/verify-knowledge-your-teammates-can-trust-with-page-verification": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/context-specific-cross-channel": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/guides/give-your-to-dos-a-home-with-task-databases": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/enterprise-search": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/table-of-contents": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/4-principles-reduce-cognitive-load": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/guides/build-the-perfect-workflow-with-customizable-layouts": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/applying-filters": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/data-tables": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/information-scent": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/tables": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/empty-state-interface-design": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/errors-forms-design-guidelines": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/guides/make-work-more-efficient-database-button-property": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/guides/create-streamlined-project-management-workflow-using-database-automations": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/connected-properties": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/user-mistakes": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/drag-drop": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/designing-for-waits-and-interruptions": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/visual-hierarchy-ux-definition": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/gestalt-similarity": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/tabs-used-right": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/indicators-validations-notifications": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/category-names-suck": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/content-dispersion-methodology": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/complex-application-design": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/usability-heuristics-complex-applications": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/date-input": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/front-end-style-guides": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/guides/databases-reimagined-whats-changed": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/dropdown-list": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/guides/three-key-databases-for-teams-and-how-to-use-them": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/ui-accelerators": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/alphabetical-sorting-must-mostly-die": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/guides/using-database-templates-for-teams": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/intro-to-databases": [
+      "docs/notion/sources.md",
+      "docs/notion/decision-log.md",
+      "docs/notion/acceptance-status.md",
+      "docs/notion/research/notion-deep-study-automation-run-103-2026-11-21.md"
+    ],
+    "https://www.nngroup.com/articles/filters-vs-facets": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/find-navigation-desktop-not-hamburger": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/error-message-guidelines": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/confirmation-dialog": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/mobile-tables": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/ai-data-prototype-testing": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/listbox-dropdown": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/info-tips-bad": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/sticky-headers": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/vertical-nav": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/customize-your-database": [
+      "docs/notion/sources.md",
+      "docs/notion/decision-log.md"
+    ],
+    "https://www.notion.com/help/database-properties": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/web-form-design": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/recognition-and-recall": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/database-buttons": [
+      "docs/notion/sources.md",
+      "docs/notion/research/notion-deep-study-automation-run-100-2026-11-21.md"
+    ],
+    "https://www.notion.com/help/database-automations": [
+      "docs/notion/sources.md",
+      "docs/notion/research/notion-deep-study-automation-run-99-2026-11-21.md"
+    ],
+    "https://www.nngroup.com/articles/wizards": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/reset-and-cancel-buttons": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/progressive-disclosure": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/slips": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/accordions-complex-content": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.nngroup.com/articles/visibility-system-status": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/dashboards": [
+      "docs/notion/sources.md",
+      "docs/notion/decision-log.md"
+    ],
+    "https://www.notion.com/help/keyboard-shortcuts": [
+      "docs/notion/sources.md",
+      "docs/notion/decision-log.md"
+    ],
+    "https://www.notion.com/help/guides/use-forms-to-collect-organize-and-act-on-responses-in-notion": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/layouts": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/boards": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/lists": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/guides/manage-client-work-in-a-flexible-project-tracker": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/guides/organize-connect-and-scale-your-notion-knowledge-management-system": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/charts": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/search": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/guides/using-linked-databases": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/data-sources-and-linked-databases": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/forms": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/back-up-your-data": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/duplicate-delete-and-restore-content": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/custom-data-retention-settings": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.w3.org/WAI/WCAG22/Understanding/error-prevention-legal-financial-data.html": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.w3.org/TR/WCAG22": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/sync-data-from-other-tools-to-notion": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/manage-who-can-create-database-syncs": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/sharing-and-permissions": [
+      "docs/notion/sources.md"
+    ],
+    "https://www.notion.com/help/optimize-database-load-times-and-performance": [
+      "docs/notion/sources.md"
+    ],
+    "https://developers.notion.com/reference/retrieve-a-data-source": [
+      "docs/notion/decision-log.md",
+      "docs/notion/acceptance-status.md"
+    ],
+    "https://developers.notion.com/reference/property-object": [
+      "docs/notion/decision-log.md",
+      "docs/notion/acceptance-status.md"
+    ],
+    "https://www.notion.com/help/views-filters-and-sorts": [
+      "docs/notion/decision-log.md",
+      "docs/notion/acceptance-status.md"
+    ],
+    "https://www.notion.com/help/database-templates": [
+      "docs/notion/research/notion-deep-study-automation-run-101-2026-11-21.md"
+    ],
+    "https://www.notion.com/help/guides/using-database-views": [
+      "docs/notion/research/notion-deep-study-automation-run-102-2026-11-21.md"
+    ],
+    "https://www.notion.com/help/guides/using-database-views；identity": [
+      "docs/notion/research/notion-deep-study-automation-run-102-2026-11-21.md"
+    ]
+  },
+  "queue": [
+    {
+      "canonical": "notion-api:request-limits",
+      "url": "https://developers.notion.com/reference/request-limits",
+      "status": "EXISTING_OR_UNRESOLVED",
+      "previous_url_hits": [],
+      "next_round": "R1_PENDING_HISTORICAL_AUDIT",
+      "validated_rounds": [],
+      "reading_event": "MANUAL-20261207-RATE-LIMITS-TEXT",
+      "priority": "HIGH"
+    },
+    {
+      "canonical": "notion-help:relations-and-rollups",
+      "url": "https://www.notion.com/help/relations-and-rollups",
+      "status": "EXISTING_PARTIAL",
+      "next_round": "R1_PENDING_FULL_MEDIA_AND_HISTORY",
+      "validated_rounds": [],
+      "priority": "NORMAL"
+    }
+  ],
+  "notes": "URL hits are candidate index only; not source counts. Remaining files must be scanned incrementally and semantic aliases verified; no promotion before coverage. Keep source evidence and R1–R10 unique slots separate."
+}
