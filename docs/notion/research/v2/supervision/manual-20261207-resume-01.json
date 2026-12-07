@@ -1,0 +1,186 @@
+{
+  "trace": "MANUAL-20261207-SUPERVISOR-RESUME-01",
+  "baseline_main": "5ba1d88e2066eaf1b12ddd89e636771786455d35",
+  "automation": {
+    "run_id": "c2edc1f3-b31c-8332-95ef-56d430519eca",
+    "recorded_status": "completed",
+    "enabled": true,
+    "next": "2026-12-07T23:40:26+08:00",
+    "actual_latest_outcome": "No new reading or verified write per latest result; completed is not research success."
+  },
+  "issues": [
+    {
+      "id": "DEDUP-URL-PUNCT-01",
+      "status": "PARTIAL",
+      "root_cause": "Raw URL token pattern accepts adjacent CJK punctuation and explanatory text; two malformed URL variants observed in this actual shard.",
+      "evidence": "docs/notion/research/v2/index-shards/manual-20261207-supervisor-resume-01.json",
+      "repair": "Deterministic normalization overlay applied to all ten real records; original evidence immutable. Consumers must use normalized_urls for this shard. Other legacy shards and arbitrary domains require separate audit.",
+      "normalizer_js": "u=>u.split(/[（），。；：、！？「」『』【】]/)[0].replace(/[.,;:]+$/,\"\").replace(/#.*$/,\"\").replace(/\\/$/,\"\").replace(/^https?:\\/\\/(?:www\\.)?notion\\.(?:so|com)\\/(?:[a-z]{2}(?:-[a-z]{2})?\\/)?help\\//i,\"https://www.notion.com/help/\").replace(/^https:\\/\\/developers\\.notion\\.com\\/reference\\/errors$/,\"https://developers.notion.com/reference/status-codes\")",
+      "normalized": [
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261121-1938-webhooks.md",
+          "sha": "93e3bfe1d088fec5e48cec369bf72d48be252da0",
+          "raw_urls": [
+            "https://developers.notion.com/reference/webhooks"
+          ],
+          "normalized_urls": [
+            "https://developers.notion.com/reference/webhooks"
+          ]
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261121-2038-data-source-query.md",
+          "sha": "b9511947e089dc0a27b30a247c6e589881c8ca21",
+          "raw_urls": [
+            "https://developers.notion.com/reference/query-a-data-source",
+            "https://developers.notion.com/reference/query-a-data-source（去"
+          ],
+          "normalized_urls": [
+            "https://developers.notion.com/reference/query-a-data-source"
+          ]
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261121-2145-page-property-item.md",
+          "sha": "c3976381afad80b177494865834df71b59201551",
+          "raw_urls": [
+            "https://developers.notion.com/reference/retrieve-a-page-property",
+            "https://developers.notion.com/reference/retrieve-a-page-property（去除"
+          ],
+          "normalized_urls": [
+            "https://developers.notion.com/reference/retrieve-a-page-property"
+          ]
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261121-2240-retrieve-block.md",
+          "sha": "0722161ef0186d088e573558e5b32b35deb2d253",
+          "raw_urls": [
+            "https://developers.notion.com/reference/retrieve-a-block"
+          ],
+          "normalized_urls": [
+            "https://developers.notion.com/reference/retrieve-a-block"
+          ]
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261121-2338-create-view.md",
+          "sha": "7c577fb897f96deda798f7ed8e81b0985db2b0f5",
+          "raw_urls": [
+            "https://developers.notion.com/reference/create-view"
+          ],
+          "normalized_urls": [
+            "https://developers.notion.com/reference/create-view"
+          ]
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261122-0042-database-automations.md",
+          "sha": "856a2e044fc90dd9b07ba6311ac84976374602b0",
+          "raw_urls": [
+            "https://www.notion.com/help/database-automations"
+          ],
+          "normalized_urls": [
+            "https://www.notion.com/help/database-automations"
+          ]
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261122-0237-sharing-permission-inheritance.md",
+          "sha": "7c72bb7cd57cf504243c67ab3718e7a4dcaa8b9a",
+          "raw_urls": [
+            "https://www.notion.com/help/sharing-and-permissions"
+          ],
+          "normalized_urls": [
+            "https://www.notion.com/help/sharing-and-permissions"
+          ]
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261122-0336-relations-rollups-revisit.md",
+          "sha": "847fe9f723aaefb6c77cd6484183ec5cfcb35254",
+          "raw_urls": [
+            "https://www.notion.com/help/relations-and-rollups"
+          ],
+          "normalized_urls": [
+            "https://www.notion.com/help/relations-and-rollups"
+          ]
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261122-0443-block-children.md",
+          "sha": "97341839ccfbce1d9a92f83e6afb82044d049321",
+          "raw_urls": [
+            "https://developers.notion.com/reference/get-block-children"
+          ],
+          "normalized_urls": [
+            "https://developers.notion.com/reference/get-block-children"
+          ]
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261122-0542-append-block-children.md",
+          "sha": "4f94360417c8091058150013b8b92c1589bbd32c",
+          "raw_urls": [
+            "https://developers.notion.com/reference/patch-block-children"
+          ],
+          "normalized_urls": [
+            "https://developers.notion.com/reference/patch-block-children"
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "input": "https://developers.notion.com/reference/query-a-data-source（去",
+          "expected": "https://developers.notion.com/reference/query-a-data-source",
+          "actual": "https://developers.notion.com/reference/query-a-data-source",
+          "pass": true
+        },
+        {
+          "input": "https://developers.notion.com/reference/retrieve-a-page-property（去除",
+          "expected": "https://developers.notion.com/reference/retrieve-a-page-property",
+          "actual": "https://developers.notion.com/reference/retrieve-a-page-property",
+          "pass": true
+        },
+        {
+          "input": "https://www.notion.com/zh-tw/help/relations-and-rollups",
+          "expected": "https://www.notion.com/help/relations-and-rollups",
+          "actual": "https://www.notion.com/help/relations-and-rollups",
+          "pass": true
+        },
+        {
+          "input": "https://developers.notion.com/reference/errors",
+          "expected": "https://developers.notion.com/reference/status-codes",
+          "actual": "https://developers.notion.com/reference/status-codes",
+          "pass": true
+        },
+        {
+          "input": "https://developers.notion.com/reference/create-view",
+          "expected": "https://developers.notion.com/reference/create-view",
+          "actual": "https://developers.notion.com/reference/create-view",
+          "pass": true
+        },
+        {
+          "input": "https://developers.notion.com/reference/retrieve-a-block#example",
+          "expected": "https://developers.notion.com/reference/retrieve-a-block",
+          "actual": "https://developers.notion.com/reference/retrieve-a-block",
+          "pass": true
+        }
+      ],
+      "counts": {
+        "raw": 12,
+        "normalized": 10
+      },
+      "limitations": "Six in-memory tests; not a deployed parser or global semantic dedup. No actual concurrency test."
+    },
+    {
+      "id": "R1-PROMOTION-01",
+      "status": "OPEN",
+      "before": "26/186 SHA-matched legacy records",
+      "after": "36/186 after verified ten-file shard",
+      "remaining": 150,
+      "reason": "Full historical coverage and semantic novelty not established; pending reading must not be promoted.",
+      "next": "Scan next bounded legacy batch; compare pending status-codes events against all matching historical findings, then verify eligibility for R1."
+    },
+    {
+      "id": "AUTO-ZERO-01",
+      "status": "OPEN",
+      "reason": "Latest research automation completed with zero actual result; previous supervisor FETCH failure has no diagnostic evidence. Manual fetch now works; cannot establish why scheduled worker failed.",
+      "repair": "Manual alternate bounded call recovered GitHub reads and committed shard; scheduled path not verified. Do not claim scheduler fixed."
+    }
+  ],
+  "real_strict_rounds_added": 0,
+  "global_10_of_10": "previous baseline 0/10000, not globally recalculated",
+  "no_production_writes": true
+}
