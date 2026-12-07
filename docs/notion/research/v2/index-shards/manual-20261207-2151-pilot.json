@@ -1,0 +1,123 @@
+{
+  "trace": "MANUAL-20261207-2151-PILOT-STATUS",
+  "baseline_main": "72f257be4fa1e5d59a7576f92c10bf47329a72ac",
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-0142-database-buttons-mail-errors.md",
+      "sha": "b223f0e780f8ae54ff1161fe251cdfa9378c3839",
+      "urls": [
+        "https://www.notion.com/help/database-buttons"
+      ],
+      "reading_metadata": [
+        "- 深度：TARGETED_REREAD_TEXT_PARTIAL；完整深讀 0 次，10/10 完成 0 篇。未實測 Notion 按鈕或 Gmail 寄送",
+        "- 本次新增去重來源：0；既有來源不同重點針對性文字複讀：1；新反證情境：7；嚴格完整深讀：0；10/10 達標新增：0。",
+        "- 歷史累積10/10：沿用最近已核實基準0／10,000；未完成全歷史語義去重及逐輪稽核，不能宣稱已驗證所有紀錄。"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED",
+      "length": 2023
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-0937-api-request-limits.md",
+      "sha": "c1edc72844a3c35aa518147bb35ff51bf78291c9",
+      "urls": [
+        "https://developers.notion.com/reference/request-limits"
+      ],
+      "reading_metadata": [
+        "Canonical identity: notion-developers:reference/request-limits; exact URL absent from the current main sources.md text, but global historical semantic dedup is NOT complete. Candidate only, not certified new unique source.",
+        "Reading event: AUTO122-S01-R1-20261122-0937-HTML-L21-247-TEXT-PARTIAL. Public official HTML opened and inspected (254 lines total). Read API request budget, 429/529 handling, retry examples, 503 write ambiguity, and request property limits. Embedded SDK links and related docs, live behavior and plan-specific application were not inspected; therefore this is a targeted partial textual read, NOT a complete R1 and not a 10/10 completion. No reuse of another run's reading event.",
+        "Strict counters this run: NEW_GLOBAL_DEDUP_CERTIFIED=0; NEW_SOURCE_CANDIDATE=1; PARTIAL_TEXT_READ=1; INDEPENDENT_FULL_R1=0; FULL_R2_TO_R10=0; COUNTEREXAMPLES=8; FULL_10_OF_10_NEW=0. Last reported fully completed baseline 0/10000, not re-audited historically in this run."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED",
+      "length": 3641
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-1938-list-views-pagination.md",
+      "sha": "6e0e9b20b5c474846cae5f66cf911b0c538345e2",
+      "urls": [
+        "https://developers.notion.com/reference/list-views"
+      ],
+      "reading_metadata": [
+        "- 執行軌跡：AUTO-132-20261122-1938-LIST-VIEWS-READ-PARTIAL",
+        "- Canonical URL：https://developers.notion.com/reference/list-views",
+        "- 閱讀事件：AUTO132-S01-R1-20261122-1938-HTML-API-REFERENCE-PARTIAL；讀取官方 HTML 端點正文、參數、回應、權限及錯誤節（約頁面 L334–695）；未讀所有外鏈、SDK版本歷史、實際 API 結果，**非完整深讀**。",
+        "- 新來源候選：1；正式全域唯一來源：0（尚未完成語義去重）；本輪獨立針對性部分閱讀：1；完整 R1：0；R2–R10：0；新增反例：8；本輪完整10/10：0。",
+        "- 累積可核實10/10：沿用最近已稽核基準 **0／10,000**，未做全歷史重新計數。"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED",
+      "length": 1443
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-0541-retrieve-page-property-pagination.md",
+      "sha": "0063110d5ece48dee68945179fef8e4698159126",
+      "urls": [
+        "https://developers.notion.com/reference/retrieve-a-page-property"
+      ],
+      "reading_metadata": [
+        "- Canonical URL：https://developers.notion.com/reference/retrieve-a-page-property",
+        "- 閱讀等級：獨立針對性**部分閱讀** 1 次；不認列完整深度閱讀、不認列 10/10。",
+        "本次：來源候選 1、針對性部分閱讀 1、反例假說 8、嚴格完整深讀 0。全歷史去重未核完，正式新增唯一來源認列 0。全庫 10/10 完成篇數仍採先前保守可核實基準 0／10,000，非重新全庫盤點。這些反例不是實際缺陷或已通過驗收；只記錄研究，不修改 Notion／GAS／Cloud Run／Session。"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED",
+      "length": 1477
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-1138-api-status-codes-retry-safety.md",
+      "sha": "a54463c06e7789f5db1622595a70070adee4fa8e",
+      "urls": [
+        "https://developers.notion.com/reference/status-codes"
+      ],
+      "reading_metadata": [
+        "- Canonical identity: https://developers.notion.com/reference/status-codes (the /reference/errors URL redirects here; count as one source).",
+        "- Reading level: **one independent targeted section-level reading**, NOT a complete deep reading; credited full-depth passes **0/10**.",
+        "2. 400 missing_version is a version-header issue; 401 unauthorized is invalid token; 403 restricted_resource can mean permission failure **or** workspace block limit.",
+        "Candidate canonical source: 1; targeted independent reading: 1; new hypotheses: 8; verified complete deep reads: 0; verified 10/10 sources: conservative 0/10,000 pending all-history audit. No double-counting of redirected URL."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED",
+      "length": 3515
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-1943-request-limits-503-committed-ids.md",
+      "sha": "403b69fb6634ff4ae1f105428fc0c2dbb0b750f1",
+      "urls": [
+        "https://developers.notion.com/reference/request-limits"
+      ],
+      "reading_metadata": [
+        "- Canonical key: notion-developers:reference/request-limits; **existing source**, not a new unique article. Earlier evidence includes AUTO-107 (2026-11-21) and another 2026-11-22 record.",
+        "- Retrieval: official readable HTML, 2026-11-23, 254 lines; focused independent second-pass examination of lines 29–68, 205–247, with close reading of lines 208–230 on committed IDs and the limits table. Code snippets read for behavior but not executed. Not a full-document 10/10 deep reading.",
+        "- Event: AUTO155-PARTIAL-20261123-1943-503-COMMITTED-IDS; one new targeted **partial** reread. Distinct emphasis from AUTO-107's general throttling summary; not counted as another source or as complete R1–R10.",
+        "- New unique sources **0** (known URL). Independent targeted partial reread **1**. New hypothetical counterexamples **8**. Strict full-depth reads this run **0**. Completed 10/10 sources this run **0**.",
+        "- Full historical dedup and independently audited R1–R10 event reconciliation remain incomplete. Conservative verifiable cumulative completed 10/10: **0 / 10,000**; not a claim that every historic file was exhaustively audited."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED",
+      "length": 4291
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261124-0238-page-property-pagination.md",
+      "sha": "db1f457eeb4e86f0645be9169d6dbe370f73d643",
+      "urls": [
+        "https://developers.notion.com/reference/retrieve-a-page-property"
+      ],
+      "reading_metadata": [
+        "- Canonical URL：https://developers.notion.com/reference/retrieve-a-page-property",
+        "- 累積可核實完成 10/10：保守 0 / 10,000 篇"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED",
+      "length": 1669
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261124-0740-legacy-retrieve-database-version-boundary.md",
+      "sha": "8550326f0edc7584c67e12733aedc633d15e6a90",
+      "urls": [
+        "https://developers.notion.com/reference/retrieve-a-database"
+      ],
+      "reading_metadata": [
+        "- canonical URL：https://developers.notion.com/reference/retrieve-a-database",
+        "- 查閱日期：2026-11-24；官方頁面當次可讀，針對性部分閱讀 1 次，非完整深讀，非 10/10。",
+        "- 累積可核實完成 10/10：保守 0 / 10,000；不因本輪改變。"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED",
+      "length": 1520
+    }
+  ],
+  "notes": "Targeted incremental history audit only; no global semantic dedup."
+}
