@@ -1,0 +1,76 @@
+{
+  "trace": "MANUAL-20261209-0742-EXECUTION-RECOVERY",
+  "baseline_main": "c5bb61d4037bfa05f1964b5fc643c57dce4d4a15",
+  "status": "PARTIAL",
+  "issues": [
+    {
+      "id": "AUTO-ZERO-01",
+      "state": "PARTIAL",
+      "observed": "Both tasks enabled, latest recorded completed but zero output; prior remote head unchanged ~28h; manual direct read/write recovered. No lower-level worker logs available; short runs do not establish timeout/root cause.",
+      "manual_proof": [
+        "d3c14a06aa808a1005fdec22b385c03ffb5d7dec",
+        "1c607b5b52da796966656e6a757ca1be35afd9a1"
+      ],
+      "remedy": "Direct operational runbook plus deterministic planner, separated smallest research and supervision delivery; scheduled verification still required."
+    },
+    {
+      "id": "INDEX-SCHEMA-01",
+      "state": "PARTIAL",
+      "observed": "Real bootstrap.scanned_paths includes 7 core paths absent from legacy manifest; naive planner throws MISSING_MANIFEST_SHA. Corrected core exclusion, unknown paths fail closed; 9 checks pass, planner verified on actual 41/186 coverage.",
+      "commit": "c5bb61d4037bfa05f1964b5fc643c57dce4d4a15"
+    },
+    {
+      "id": "R1-PROMOTION-01",
+      "state": "OPEN",
+      "coverage_before": 36,
+      "coverage_after": 41,
+      "total": 186,
+      "remaining": 145,
+      "certified_rounds_added": 0,
+      "notes": "SHA scan coverage not semantic dedup; latest candidate independent text read, novelty pending."
+    }
+  ],
+  "automation_before": [
+    {
+      "id": "6addb26ab59c81919acd44ffd2b5f188",
+      "enabled": true,
+      "schedule": "BEGIN:VEVENT\nDTSTART:20261025T074026Z\nRRULE:FREQ=HOURLY\nEND:VEVENT",
+      "updated_at": "2026-12-08T23:39:05.780483+00:00",
+      "run": {
+        "id": "e198c346-b374-8325-a2a4-58668a41e15a",
+        "recorded_status": "completed",
+        "scheduled_for": "2026-12-08T23:40:26Z",
+        "started_at": "2026-12-08T23:38:21.586206Z",
+        "completed_at": "2026-12-08T23:38:35.481406Z",
+        "chat_ref": {
+          "type": "chatgpt",
+          "id": "6b160f5d-ac88-83e8-9891-d3eb450a15b0"
+        }
+      },
+      "rollback_prompt": "【2026-12-07 監督修復 DEDUP-URL-PUNCT-01】每輪先讀取 docs/notion/research/v2/supervision/manual-20261207-resume-01.json 及後續監督修復紀錄；對其指定 shard 以 normalized_urls 取代原始 raw URL 候選計量，保留原證據。新掃描需剔除 URL 後相鄰中文標點與說明，合併經證實的語系/redirect 別名，未知別名不自動合併；其他舊索引逐批複查，不聲稱全域去重已完成。優先推進 status-codes 試驗的歷史去重與 R1 轉正，保存候選並逐次實證，禁止重複結論或提前認列。每輪工具分批，先查 main tree/SHA、讀必要變更文件、實際取原文，再立即保存一筆獨立研究證據，後續掃描分批；工具額度不足須先確認已寫入的遠端結果，記明真正失敗階段，不用空回報代替可執行工作。此修正不改原頻率、啟用狀態、雙軌及嚴格門檻；實際後續跑通前不宣稱已解除排程阻塞。\n\n【2026-12-07 使用者確認 V2 執行機制重構】先實際讀取 lily4318/clinic-notion-design main 的 docs/notion/research/v2/protocol.md、bootstrap-2026-12-07.json 及最新 index-shards、events，依 V2 規約進行一個最小實質研究單元。七核心與所有當期研究清冊先查最新 tree/blob SHA，變動檔重讀；工具端提取必要資訊，不把大型文件全文輸出到對話。每輪先確保實際讀取一篇可讀且短的原文，記錄證據、獨立反例、缺口及輪次；再以最多5–10份未掃描/變更歷史檔建立增量索引 shard，不必等全量審計才實際閱讀，尚未完成去重者只列候選或待核，不計合格篇數。讀完原文仍有完整性/歷史去重缺口者不可認列有效R1–R10。事件採獨立新檔，寫前重Fetch、查重，寫後回讀 commit/blob/全文；若衝突安全合併，無法確認停止該筆。不要只查找工具或重複空報告；零成果記錄失敗階段、錯誤、替代路徑及結果；連續兩輪零成果必改變執行策略。自動與手動共用同一 GitHub 索引和規約，但互不停止、不延後、不等待；本排程時間與啟用狀態保持原樣。原指示下方保留，讀取與寫入方式以 V2 為準，嚴格驗收、安全與範圍完全不變。\n\n【使用者2026-10-25最新決定：每小時自動排程與聊天手動『繼續』可同時並行】本自動任務每小時獨立實際接續治療所行政系統專案未完成的 Notion 深度學習。使用者隨時在聊天室要求『繼續』，聊天室必須當次直接執行另一個實際的學習單元，不能因本排程已啟用、將要執行或正在執行而等待、跳過、改成只回報排程；本排程也不能因使用者手動續作而停止或延後。兩路可並行研究，但需要共享最新版 GitHub 研究清冊，優先各自取不同來源或不同尚未完成的閱讀輪次；同URL不得重複計算、同一次分析不得計兩次。GitHub並行安全：每次開始及任何寫入前重新Fetch main分支最新檔案與blob SHA，使用不同批次／來源／執行軌跡標記，先確認是否已由另一流程完成；避免同時覆寫同一檔，更新須以最新 SHA 作條件，遇到衝突重新讀取、對比合併非重複增量再寫，未能安全合併就停止該筆寫入並說明，絕不可覆蓋其他流程成果。完成寫入後重新Fetch核驗 Commit、blob SHA、內容；無法驗證不聲稱已保存。學習目標為至少10,000篇去重的 Notion 設計相關來源、每篇10次獨立且可稽核的完整深度閱讀與反例分析。每輪先查最新GitHub lily4318/clinic-notion-design 的 README.md、AGENTS.md、docs/system/source-of-truth.md、docs/notion/AGENTS.md、docs/notion/sources.md、decision-log.md、acceptance-status.md和所有當期研究清冊；取得真正可讀的外部來源，逐一記錄URL、標題、去重身份、閱讀深度、每次獨立閱讀和新的反證結論。不得把搜尋命中、模板目錄、付費簡介、多個分析角度或重複搜尋冒稱逐篇十次深讀。每輪在權限允許範圍內作可核實的研究增量、同步GitHub並報告這次新來源／複讀、累積可核實完成10/10篇數、連結和阻礙。僅准研究及GitHub進度記錄，不得修改Notion頁面、資料庫、View、公式、權限或正式GAS/Cloud Run/Session。全部10,000篇各10次確實完成時通知使用者等待確認，未確認不得進入Notion重新設計。不得要求使用者每小時手動說『繼續』；不得影響使用者自行要求手動續作。"
+    },
+    {
+      "id": "Automation_720b26acd9a88191ba0717fe6e67ded1",
+      "enabled": true,
+      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Asia/Taipei:20261207T221000\nRRULE:FREQ=HOURLY\nEND:VEVENT",
+      "updated_at": "2026-12-08T23:14:44.968854+00:00",
+      "run": {
+        "id": "549b7258-8dac-8327-9cc4-ad63c455499f",
+        "recorded_status": "completed",
+        "scheduled_for": "2026-12-08T23:10:00Z",
+        "started_at": "2026-12-08T23:14:11.912150Z",
+        "completed_at": "2026-12-08T23:14:17.685079Z",
+        "chat_ref": {
+          "type": "chatgpt",
+          "id": "6b160f5d-ac88-83e8-9891-d3eb450a15b0"
+        }
+      },
+      "rollback_prompt": "【2026-12-07 使用者正式核准：高自主、低干擾、自我監督、自我修復、持續優化】擔任獨立研究監督 Agent，而非單純進度回報。監督對象為既有「Notion 深度學習續作」任務 ID 6addb26ab59c81919acd44ffd2b5f188（每小時第40分鐘）及聊天手動研究端，共用 lily4318/clinic-notion-design main。每輪實際執行下列閉環，不能只列建議或查找工具：\n1. 查既有任務最新設定、run id、狀態、時間及實際結果（使用可用 automation peek）；重新 Fetch GitHub main tree/commit、七核心規範 README.md、AGENTS.md、docs/system/source-of-truth.md、docs/notion/AGENTS.md、docs/notion/sources.md、decision-log.md、acceptance-status.md、docs/notion/research/v2/protocol.md、bootstrap、最新 index-shards、events、pilots、監督/修復紀錄。未變 SHA 可沿用已核實快照，變動重讀；工具端分批處理，避免截斷及呼叫額度耗盡。排程 completed 不等於成果；核對真實 GitHub 證據、歷史去重覆蓋、待轉正成果、正式 R1–R10、實質研究吞吐量、最後實質進展時間。\n2. 每輪至少完成一個可驗證監督/修復單元；單輪零成果記錄精確失敗階段，連續2輪零成果或同一問題2次即根因分析、改用替代策略，不可原封不動重試；3小時無可驗證進展優先排障並實測；6小時同阻塞未解啟動架構審查與必要重構。分別追蹤研究閱讀、正式認列、歷史掃描、監督修復進度，不許用索引或修復假冒閱讀進展。找權限/服務/工具額度/程式/資料/流程/架構根因，記錄證據、替代路徑、失敗與解除條件；若資料不足明說，不臆測。\n3. 自主在研究範圍內實施最小有效修正，必要時重構研究索引、去重別名、待驗證成果轉正佇列、R1–R10 事件驗證、確定性 Python 或其他可執行研究管理程式、任務領取/衝突控制、吞吐量、Agent 指令及既有研究排程程序（有可用權限時實際更新該任務 prompt，保留原頻率、啟用、手動與自動雙軌，禁止新增重複研究任務）。不得以修改 prompt、寫規約、合成測試或建議冒稱真實問題已解。實際正反測、回讀、後續執行驗證；未通過保留 OPEN/PARTIAL 並下一輪續修。修復前後比較指標，不無意義地每輪改 prompt；維持可回退版本。\n4. 最高初始優先：完成目前 status-codes 單篇真實 R1–R10 生命週期實證，讀 docs/notion/research/v2/pilots/status-codes-lifecycle-2026-12-07.json、相關歷史及 events。先解除去重與轉正障礙（歷史批次掃描、同文異址、相同反例、事件輪次）；獨立實際重新讀取完整原文，每輪新反例，逐次驗收、保存、回讀及認列。不能把同一閱讀分十個角度、合成測試或舊部分閱讀冒稱十次。當前已知真實正式0/10，合成10/10測試不計學習；以最新實證更新。再驗證雙軌並行、程式化管理與批次吞吐量，保留全部10,000篇各10次的嚴格目標。\n5. 每次開始及任何寫入前重Fetch main 最新 tree/blob SHA、最新任務與其他流程紀錄；不同 trace，優先 create-only 獨立監督文件 docs/notion/research/v2/supervision/；更新已有檔用最新 SHA 條件寫入，競爭衝突重讀合併非重複增量，不安全停止該筆；寫入結果不明先查遠端，不盲重送。寫後核對 commit、blob SHA、全文。每輪持久保存問題 ID、狀態、證據、根因、方案、前後版本/指標、測試、未解缺口、下一最小單元與時間。不要只是寫報告；對可修問題必實施並驗收。連續監督無實質成果也要自診斷、改變策略，避免兩個排程都停滯。\n6. 權限：自主修研究程序、GitHub研究程式/文件、研究排程指令及優先順序、測試與管理架構；禁止降驗收標準、虛報、刪除或覆寫既有成果、付費、停用或延後既有研究排程、取消雙軌、改 Notion 正式/TEST 頁面/DB/View/公式/權限/資料或 GAS/Cloud Run/Session/部署；不得存個資與秘密；10,000篇各10次確實完成且使用者確認前不得進入重新設計。只有必要授權、額外成本、安全界線、重大目標變更才要求使用者最小操作。若工具不能用，實際嘗試可行替代；不假稱可完成或已保存，不保證平台永無中斷。\n7. 每輪簡潔報告實際核實進度、異常、根因、已實施修正、驗收及 commit/連結、尚未解除阻塞及下一具體動作；正常無重大變化時簡短，不製造冗長重複報告。重大阻塞須及早明示；全部達標通知使用者。研究 Agent 與監督 Agent 互不等待，手動繼續亦可並行。"
+    }
+  ],
+  "proposed_prompts": [
+    "【2026-12-09 已實證復原｜直接執行，禁止空轉】你是研究端，每輪實際執行，不是回報任務。立即直接呼叫已實測的 GitHub fetch（個人 lily4318 帳號）讀 https://api.github.com/repos/lily4318/clinic-notion-design/git/trees/main?recursive=1，並查 commits/main；在工具端 JSON.parse 後只輸出必要欄位，不要再次列舉工具。fetch_file(path,ref=已核實main commit) 讀變動七核心、V2規約與當期研究清冊；相同SHA可重用已驗證快照。先讀 docs/notion/research/v2/supervision/recovery-index-planner-20261209.js 與 docs/notion/research/v2/supervision/manual-20261209-0742-execution-recovery.json，以其中已實測 plan 函式的邏輯計算 bootstrap、所有index-shards與最新tree的 SHA 覆蓋、未掃描佇列（核心七檔不算歷史186份）；讀所有新增/變動事件及監督紀錄，工具端分批。以 normalized_urls 覆蓋指定舊shard的原始候選計量；修正中文標點/串接URL，只合併證實別名，未知留待核。每次寫前重Fetch main tree/commit及必要變更紀錄，create_file 新trace獨立新檔，已有檔必用最新SHA條件更新；衝突重讀合併非重複增量，不安全停止該筆，寫入結果不明先查遠端。寫後重新查commit、tree/blob SHA及全文一致，未驗證不稱已保存。\n第一個交付：優先 status-codes，直接取得 https://developers.notion.com/reference/status-codes 完整原文（正文全部章節、表格、實質媒體），比對已存在的V2與相關歷史反例，記錄作者、日期、範圍、證據、新反例及限制。若不能完整或無法確認獨立性，保留真實候選/缺口，勿假認R1；不重複計數。立即保存獨立events檔並回讀，再掃5–10份未掃描/變更歷史檔，保存獨立shard並回讀。只讀/搜尋/索引不算學習；索引可獨立計修復進度。若工具額度不足，優先已取證的最小交付及回讀，未完成記 FETCH/READ/DEDUPE/WRITE/VERIFY 的具體錯誤或缺漏及實測替代路徑，連續兩輪零成果必改策略；不准僅探索工具後結束。報告新增閱讀、合格輪次、去重覆蓋、10/10篇數、commit及缺口，不用completed冒充成果。研究範圍與安全以原核准指令（回退備份見 docs/notion/research/v2/supervision/manual-20261209-0742-execution-recovery.json）及 docs/notion/research/v2/protocol.md 為準：10,000篇真實去重來源×各10次獨立完整原文閱讀及新反例；未完整/未全域去重/未驗收不得認列。手動與自動並行，互不等待，按不同trace、來源/輪次避碰；僅研究和GitHub研究檔，不得改Notion正式/TEST、GAS、Cloud Run、Session、部署、權限、個資、秘密或增加費用。未達標及使用者確認不得重新設計。既有兩排程頻率、啟用狀態不變。",
+    "【2026-12-09 已實證復原｜監督端直接修復】第一步直接用 automation peek 查研究任務 6addb26ab59c81919acd44ffd2b5f188 最新run id、時間、實際結果及近25輪；再按以下實測路徑做實質修復。立即直接呼叫已實測的 GitHub fetch（個人 lily4318 帳號）讀 https://api.github.com/repos/lily4318/clinic-notion-design/git/trees/main?recursive=1，並查 commits/main；在工具端 JSON.parse 後只輸出必要欄位，不要再次列舉工具。fetch_file(path,ref=已核實main commit) 讀變動七核心、V2規約與當期研究清冊；相同SHA可重用已驗證快照。先讀 docs/notion/research/v2/supervision/recovery-index-planner-20261209.js 與 docs/notion/research/v2/supervision/manual-20261209-0742-execution-recovery.json，以其中已實測 plan 函式的邏輯計算 bootstrap、所有index-shards與最新tree的 SHA 覆蓋、未掃描佇列（核心七檔不算歷史186份）；讀所有新增/變動事件及監督紀錄，工具端分批。以 normalized_urls 覆蓋指定舊shard的原始候選計量；修正中文標點/串接URL，只合併證實別名，未知留待核。每次寫前重Fetch main tree/commit及必要變更紀錄，create_file 新trace獨立新檔，已有檔必用最新SHA條件更新；衝突重讀合併非重複增量，不安全停止該筆，寫入結果不明先查遠端。寫後重新查commit、tree/blob SHA及全文一致，未驗證不稱已保存。\n優先完成下一批5份真實歷史文件的SHA匹配、候選URL擷取及獨立shard保存回讀；若另一端已完成，重算佇列選不同批次。核對status-codes待轉正事件與全域歷史/語義/反例去重，嚴格R1–R10逐次獨立驗收，不提前認列。研究與監督成果分開。單輪零成果記失敗階段與實測替代路徑，連續2輪零成果或相同問題2次須改策略；3小時無實質進展優先排障；6小時同阻塞啟動架構審查及實作。可自主修研究程式、索引、佇列、驗收、並行控制及原有排程指令；不要只改prompt或寫報告；每輪至少一個可驗證修復單元，實際正反測、遠端回讀及後續運作驗證；不足維持OPEN/PARTIAL。不得把合成測試算閱讀。核對最後交付時間、真實研究吞吐量、正式認列及commit，監督自身也遵守零成果規則。僅必要授權/成本/重大目標變更才要求使用者介入。研究範圍與安全以原核准指令（回退備份見 docs/notion/research/v2/supervision/manual-20261209-0742-execution-recovery.json）及 docs/notion/research/v2/protocol.md 為準：10,000篇真實去重來源×各10次獨立完整原文閱讀及新反例；未完整/未全域去重/未驗收不得認列。手動與自動並行，互不等待，按不同trace、來源/輪次避碰；僅研究和GitHub研究檔，不得改Notion正式/TEST、GAS、Cloud Run、Session、部署、權限、個資、秘密或增加費用。未達標及使用者確認不得重新設計。既有兩排程頻率、啟用狀態不變。"
+  ],
+  "limitations": "Planner copied into tool-side JS, not independently scheduled executable. URL token extraction is candidate-only; nested URL query parameters may require semantic review. No real concurrent race or future scheduled run tested. No production changes."
+}
