@@ -1,0 +1,136 @@
+{
+  "trace": "MANUAL-20261209-0742-RECOVERY",
+  "baseline_main": "d3c14a06aa808a1005fdec22b385c03ffb5d7dec",
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-0635-database-properties-limit.md",
+      "sha": "6cd33d803d88e0d55ec00c7c596f714e8bc4dc23",
+      "length": 1484,
+      "urls": [
+        "https://www.notion.com/help/database-properties"
+      ],
+      "raw_urls": [
+        "https://www.notion.com/help/database-properties"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/database-properties"
+      ],
+      "reading_metadata": [
+        "- Canonical 去重鍵：`notion-help:database-properties`",
+        "- 本次閱讀：對可取得官方正文第107–335行進行**獨立針對性複讀一次**，檢查屬性類型、欄位可見性、500欄上限、條件著色與欄位留言限制；非圖片逐張／所有外鏈／實機驗證，不列嚴格完整深讀，不計10/10。",
+        "- 本輪新增去重來源：0；既有來源針對性複讀：1；新增待驗反例：8；嚴格完整深讀：0。",
+        "- 累積已可核實10/10完成：沿用最近可核實基準 **0／10,000**；未完成全歷史逐篇核對，不聲稱重新全量稽核。"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-0739-retrieve-data-source.md",
+      "sha": "fe72b05db002e4e05464407b5838717438d86674",
+      "length": 2404,
+      "urls": [
+        "https://developers.notion.com/reference/retrieve-a-data-source"
+      ],
+      "raw_urls": [
+        "https://developers.notion.com/reference/retrieve-a-data-source"
+      ],
+      "normalized_urls": [
+        "https://developers.notion.com/reference/retrieve-a-data-source"
+      ],
+      "reading_metadata": [
+        "Trace: AUTO-120-20261122-0739-DATASOURCE-RETRIEVE-R1-PARTIAL",
+        "Canonical: notion-api:retrieve-a-data-source",
+        "Read event: AUTO120-S01-R1-20261122-0739-HTML-323-656-PARTIAL; official endpoint description, ID discovery, permissions, relations, linked source limitation, errors, API version and response schema reviewed. Code samples and media not exhaustively validated; NOT a full deep read.",
+        "Counts this run: NEW_SOURCE_CANDIDATE=1; VERIFIED_GLOBALLY_UNIQUE=0; PARTIAL_TEXT_READ=1; FULL_DEEP_R1=0; FULL_10_OF_10=0; COUNTEREXAMPLE_HYPOTHESES=8. Last reported strictly verifiable completed 10/10 baseline: 0/10000, not freshly audited across history."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-0844-evidence-reconciliation.md",
+      "sha": "576332de465d5778c0e53e3282be5740e688d19e",
+      "length": 2924,
+      "urls": [
+        "https://www.notion.com/help/database-automations",
+        "https://www.notion.com/help/database-buttons",
+        "https://www.notion.com/help/sharing-and-permissions",
+        "https://www.notion.com/help/relations-and-rollups",
+        "https://developers.notion.com/reference/get-block-children",
+        "https://developers.notion.com/reference/patch-block-children",
+        "https://www.notion.com/help/database-properties",
+        "https://developers.notion.com/reference/retrieve-a-data-source"
+      ],
+      "raw_urls": [
+        "https://www.notion.com/help/database-automations",
+        "https://www.notion.com/help/database-buttons",
+        "https://www.notion.com/help/sharing-and-permissions",
+        "https://www.notion.com/help/relations-and-rollups",
+        "https://developers.notion.com/reference/get-block-children",
+        "https://developers.notion.com/reference/patch-block-children",
+        "https://www.notion.com/help/database-properties",
+        "https://developers.notion.com/reference/retrieve-a-data-source"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/database-automations",
+        "https://www.notion.com/help/database-buttons",
+        "https://www.notion.com/help/sharing-and-permissions",
+        "https://www.notion.com/help/relations-and-rollups",
+        "https://developers.notion.com/reference/get-block-children",
+        "https://developers.notion.com/reference/patch-block-children",
+        "https://www.notion.com/help/database-properties",
+        "https://developers.notion.com/reference/retrieve-a-data-source"
+      ],
+      "reading_metadata": [
+        "| Record | Official canonical URL | Exact URL in sources.md |",
+        "Eight distinct exact URLs in this bounded eight-file sample; five already occur verbatim in the main source registry, three are unregistered candidates (NOT proven globally novel). A missing exact URL does not establish novelty: historical research files, aliases, redirects and canonical equivalence have not been exhaustively reconciled. This audit is not a fresh read of any official document; the web source pages could not be retrieved in this execution, and no claims of full-text review are made. No multiple perspectives of one analysis counted as separate reading events.",
+        "New verifiable increment: 1 bounded provenance/registry audit; 8 existing GitHub records checked; 8 exact URLs compared; 0 newly read external sources; 0 new independent re-reads; 0 complete deep reads; 0 new 10/10 completions. Last reported 10/10 baseline 0/10000 is not a new exhaustive historical certification.",
+        "Next research step: fetch readable original text and complete a truly independent end-to-end deep reading with coverage, dated evidence, contradiction analysis and per-source canonical dedup across full history. No redesign before user confirmation at 10000 sources × 10 complete reads."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-1042-query-large-data-sources.md",
+      "sha": "5dbc30ed2600caccec21f9e7c67c37554a7bc64c",
+      "length": 4201,
+      "urls": [
+        "https://developers.notion.com/guides/data-apis/query-large-data-sources"
+      ],
+      "raw_urls": [
+        "https://developers.notion.com/guides/data-apis/query-large-data-sources"
+      ],
+      "normalized_urls": [
+        "https://developers.notion.com/guides/data-apis/query-large-data-sources"
+      ],
+      "reading_metadata": [
+        "- Canonical identity: notion-dev:guides/data-apis/query-large-data-sources",
+        "- Read event: AUTO123-S01-R1-20261122-1042-HTML-80-249-PARTIAL. Read accessible primary prose, algorithm and code examples, sections on limit detection, created_time windows, unsplittable minute buckets, view queries and alternatives. Did not independently run SDK, inspect cookbook or test against any real data. Thus **targeted substantive text reading, NOT strict full R1**, and no 10/10 credit.",
+        "- Targeted partial text read: 1.",
+        "- Strict complete independent R1: 0; strict R2–R10: 0.",
+        "- This run's fully verified 10/10 completions: 0. Last defensible cumulative benchmark: **0 / 10,000**, pending whole-history audit."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-1142-query-data-source-contract.md",
+      "sha": "278c085ec08f2ca442a7343dd7fe12569b8d1b51",
+      "length": 1274,
+      "urls": [
+        "https://developers.notion.com/reference/query-a-data-source"
+      ],
+      "raw_urls": [
+        "https://developers.notion.com/reference/query-a-data-source"
+      ],
+      "normalized_urls": [
+        "https://developers.notion.com/reference/query-a-data-source"
+      ],
+      "reading_metadata": [
+        "- Canonical URL：https://developers.notion.com/reference/query-a-data-source",
+        "- 讀取：2026-11-22 本輪取得可讀官方正文（網頁約1322行），核讀 API 端點、request/response、overview 及錯誤範例；**部分針對性閱讀1次，非完整深讀，非10次之一**。",
+        "本輪：候選來源1、完整深讀0、獨立部分閱讀1、反例8、10/10達標新增0。累積可核實10/10維持最近基準0/10000（全歷史稽核未完成）。此記錄僅供研究，不授權 Notion 或 GAS/Cloud Run/Session 寫入。",
+        "研究軌跡：AUTO-124-20261122-1142-query-data-source-contract。避免與 AUTO-123 大型查詢指南重複計算，兩者 canonical URL 不同但研究主題相關。"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "coverage_before": 36,
+  "coverage_after": 41,
+  "notes": "Five previously unscanned paths verified against current tree. URL candidates only, unknown aliases retained. Historical semantic and counterexample dedup incomplete; no credited readings."
+}
