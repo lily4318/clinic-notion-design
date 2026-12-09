@@ -1,0 +1,77 @@
+{
+  "trace": "AUTO-20261209-1740-RENDER-GAP",
+  "baseline": "573eb7b5853527076e0cc0733b8902f027457c3c",
+  "refs": [
+    {
+      "path": "docs/notion/research/v2/events/manual-20261209-1107-unblock-versioning.md",
+      "sha": "825cd643b7b0a930873030d6b7dc4516641f5385"
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/novelty-review-auto-20261209-1643-versioning.json",
+      "sha": "3d0d6052c176f6e842b89199d9dcc6482e69d5f8"
+    }
+  ],
+  "event": {
+    "canonical": "notion-api:versioning",
+    "slot": null,
+    "eventRef": {
+      "path": "docs/notion/research/v2/events/manual-20261209-1107-unblock-versioning.md",
+      "sha": "825cd643b7b0a930873030d6b7dc4516641f5385"
+    },
+    "remoteVerificationRef": {
+      "path": "docs/notion/research/v2/events/manual-20261209-1107-unblock-versioning.md",
+      "sha": "825cd643b7b0a930873030d6b7dc4516641f5385"
+    },
+    "readerTrace": "MANUAL-20261209-1107-UNBLOCK-VERSIONING",
+    "reviewerTrace": "AUTO-20261209-1740-RENDER-GAP"
+  },
+  "kind": "existing candidate original representation and alias gap audit",
+  "access_date": "2026-12-09",
+  "evidence": [
+    {
+      "url": "https://developers.notion.com/reference/versioning",
+      "lines": "21–101",
+      "finding": "HTML lines 27 and 67 still omit the interpolated version; examples lines 34 and 44 explicitly use 2026-12-01."
+    },
+    {
+      "url": "https://developers.notion.com/reference/versioning.md",
+      "lines": "3–123",
+      "finding": "Markdown lines 7 and 55 contain the same unresolved {latestApiVersion} placeholder. Examples lines 13 and 23 explicitly use 2026-12-01. Section order, examples, beta rules and SDK FAQ correspond to HTML. Treat .md as representation alias, not a distinct source."
+    }
+  ],
+  "decision": "PARTIAL remains; missing fields diagnosed as unresolved template interpolation, not missing separate substantive sections. Do not infer resolved variable from example. This is targeted gap/alias verification, not a new independent full reading or a new counterexample. No new event to avoid duplicate candidate.",
+  "coverage": {
+    "coverage": 66,
+    "total": 186,
+    "unloaded": []
+  },
+  "promotionBlockers": [
+    "HISTORICAL_COVERAGE",
+    "FULL_ORIGINAL",
+    "SEMANTIC_DEDUP",
+    "NOVELTY",
+    "INDEPENDENT_READ",
+    "SLOT"
+  ],
+  "evidenceBlockers": [
+    "HISTORICAL_COVERAGE",
+    "IDENTITY_SLOT",
+    "fullOriginalEvidenceRef",
+    "semanticDedupEvidenceRef",
+    "noveltyEvidenceRef",
+    "independentReadEvidenceRef",
+    "independentAcceptanceRef"
+  ],
+  "pending": {
+    "status_codes": 5,
+    "request_limits": 1,
+    "versioning": 1
+  },
+  "counts": {
+    "bounded_audit": 1,
+    "new_full_reads": 0,
+    "new_certified_rounds": 0,
+    "new_sources": 0
+  },
+  "next": "Resolve latestApiVersion from authoritative rendered representation or official version metadata; distinguish corroboration from direct interpolation. Continue global historical and semantic review. No production operations."
+}
