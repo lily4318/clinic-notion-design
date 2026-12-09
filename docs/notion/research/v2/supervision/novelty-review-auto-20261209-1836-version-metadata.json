@@ -1,0 +1,61 @@
+{
+  "trace": "AUTO-20261209-1836-VERSION-METADATA",
+  "baseline": "3ae501349f6b688c05b6cc08b2c48732b1e18e1e",
+  "refs": [
+    {
+      "path": "docs/notion/research/v2/events/manual-20261209-1107-unblock-versioning.md",
+      "sha": "825cd643b7b0a930873030d6b7dc4516641f5385"
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/novelty-review-auto-20261209-1740-versioning-render-gap.json",
+      "sha": "1f3cc47349aa639461f457de907a32be25241784"
+    }
+  ],
+  "kind": "targeted authoritative metadata corroboration",
+  "access_date": "2026-12-09",
+  "evidence": [
+    {
+      "url": "https://developers.notion.com/reference/changes-by-version",
+      "lines": "21–45",
+      "finding": "Official version table lists 2026-12-01 first, followed by 2026-03-11 and older releases. December entry describes changed search/query property defaults, status option versus group operators and markdown behavior."
+    },
+    {
+      "url": "https://developers.notion.com/reference/versioning",
+      "lines": "27–45,67,94–101",
+      "finding": "Both inline version fields remain absent. SDK example explicitly describes opting into latest version and sets 2026-12-01; SDK default remains 2025-09-03 in example."
+    }
+  ],
+  "decision": "Authoritative cross-page corroboration of latest documented version 2026-12-01; not direct recovery of template interpolation. Keep original event PARTIAL. Changes by version is a separate official page, consulted only as corroboration, not counted as new source or full read.",
+  "boundary": "Distinguish SDK default from latest API version; neither establishes live clinic configuration. No fresh counterexample claimed.",
+  "promotionBlockers": [
+    "HISTORICAL_COVERAGE",
+    "FULL_ORIGINAL",
+    "SEMANTIC_DEDUP",
+    "NOVELTY",
+    "INDEPENDENT_READ",
+    "SLOT"
+  ],
+  "evidenceBlockers": [
+    "HISTORICAL_COVERAGE",
+    "IDENTITY_SLOT",
+    "fullOriginalEvidenceRef",
+    "semanticDedupEvidenceRef",
+    "noveltyEvidenceRef",
+    "independentReadEvidenceRef",
+    "independentAcceptanceRef"
+  ],
+  "blocker_method": "Equivalent conservative evaluation using prior unchanged event references; original functions not executed this run.",
+  "pending": {
+    "status_codes": 5,
+    "request_limits": 1,
+    "versioning": 1
+  },
+  "counts": {
+    "targeted_audit": 1,
+    "new_full_reads": 0,
+    "new_certified_rounds": 0,
+    "new_sources": 0
+  },
+  "next": "Stop repeating version metadata retrieval unless a directly rendered value becomes available; switch to a distinct short source or historical semantic review.",
+  "scope": "Research only; no production changes."
+}
