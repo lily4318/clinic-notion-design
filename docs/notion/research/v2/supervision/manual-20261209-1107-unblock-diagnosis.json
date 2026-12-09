@@ -1,0 +1,75 @@
+{
+  "trace": "MANUAL-20261209-1107-UNBLOCK-DIAGNOSIS",
+  "baseline_main": "e46a78ad47e50da5bb4a3698306f0ee851e29f2a",
+  "scope": "research-only",
+  "status": "PARTIAL",
+  "issues": [
+    {
+      "id": "MANUAL-PERSISTENCE",
+      "state": "PASS_THIS_RUN",
+      "evidence": [
+        {
+          "commit": "1e4ff54c047f00c9898de914054a8037ebcd637f",
+          "path": "docs/notion/research/v2/index-shards/manual-20261209-1107-unblock-05.json",
+          "blob": "9ddf2c1e2110e0e49603af3b981f6e9100704233"
+        },
+        {
+          "commit": "b78b7a38257d95c34125381dec26e58abf27a482",
+          "path": "docs/notion/research/v2/supervision/coverage-cache-active.json",
+          "blob": "ca29c508a9a6a4b28fb2ca695d0d2e18c8380331"
+        },
+        {
+          "commit": "e46a78ad47e50da5bb4a3698306f0ee851e29f2a",
+          "path": "docs/notion/research/v2/events/manual-20261209-1107-unblock-versioning.md",
+          "blob": "825cd643b7b0a930873030d6b7dc4516641f5385"
+        }
+      ],
+      "test": "All writes followed by fresh main commit/tree and pinned file read; exact content equality and blob equality returned true. Cache used latest blob SHA conditional update; separate create-only shard and event."
+    },
+    {
+      "id": "AUTO-ZERO-01",
+      "state": "OPEN",
+      "evidence": [
+        {
+          "role": "research",
+          "run_id": "c91bad73-a410-8325-b544-3aa29074e60f",
+          "recorded_status": "completed",
+          "started_utc": "2026-12-09T01:39:16.987217Z",
+          "ended_utc": "2026-12-09T01:39:48.332221Z",
+          "result": "READ/partial DEDUPE claimed; WRITE and VERIFY explicitly not done."
+        },
+        {
+          "role": "supervisor",
+          "run_id": "40acd59c-d120-8327-9b54-f5d61c0b9798",
+          "recorded_status": "completed",
+          "started_utc": "2026-12-09T03:06:27.571099Z",
+          "ended_utc": "2026-12-09T03:06:35.035138Z",
+          "result": "Stopped at tool capability confirmation, no current tree or write."
+        }
+      ],
+      "diagnosis": "Observed premature termination before smallest delivery; manual success rules out a persistent repository-wide access failure, but cannot establish scheduled worker context, actual time budget, connector availability, or platform root cause. No worker logs.",
+      "next": "Retain frequency and enabled state. On each automatic run first directly call GitHub fetch for commits/main and recursive tree, no tool enumeration unless schema unavailable. Perform one verified narrow commit before broader diagnosis/reporting. If no commit, capture exact failed call or absence of call, not completed label. Check scheduled output and remote trace next run."
+    },
+    {
+      "id": "R1-PROMOTION-01",
+      "state": "OPEN",
+      "diagnosis": "Six previous candidates across two canonical groups; five status-codes, one request-limits; novelty review documented overlap. New distinct versioning candidate is PARTIAL (two inline values omitted in extraction); no new certified slots.",
+      "next": "Continue historical SHA coverage, semantic alias review and novelty review. Avoid repeated same candidate unless new independently justified question."
+    }
+  ],
+  "coverage": {
+    "before": 61,
+    "after": 66,
+    "total": 186,
+    "remaining": 120,
+    "semantic_complete": false
+  },
+  "counts": {
+    "new_partial_original_reads": 1,
+    "new_full_original_reads": 0,
+    "certified_rounds_added": 0,
+    "completed_10_of_10_added": 0
+  },
+  "automation_changes": "none",
+  "limitations": "Manual success only; automatic recovery not verified, no claims of fully resolved automation, no full original coverage or global dedup. No production changes or fees."
+}
