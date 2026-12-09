@@ -1,0 +1,95 @@
+{
+  "trace": "AUTO-20261209-1643-VERSIONING",
+  "baseline": "fbf17550282f7332f7d43d02b2b354489c87ad29",
+  "event": {
+    "canonical": "notion-api:versioning",
+    "slot": null,
+    "eventRef": {
+      "path": "docs/notion/research/v2/events/manual-20261209-1107-unblock-versioning.md",
+      "sha": "825cd643b7b0a930873030d6b7dc4516641f5385"
+    },
+    "readerTrace": "MANUAL-20261209-1107-UNBLOCK-VERSIONING",
+    "reviewerTrace": "AUTO-20261209-1643-VERSIONING",
+    "remoteVerificationRef": {
+      "path": "docs/notion/research/v2/events/manual-20261209-1107-unblock-versioning.md",
+      "sha": "825cd643b7b0a930873030d6b7dc4516641f5385"
+    }
+  },
+  "refs": [
+    {
+      "path": "docs/notion/research/v2/events/manual-20261209-1107-unblock-versioning.md",
+      "sha": "825cd643b7b0a930873030d6b7dc4516641f5385"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261124-0740-legacy-retrieve-database-version-boundary.md",
+      "sha": "8550326f0edc7584c67e12733aedc633d15e6a90"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-0843-data-source-query-migration.md",
+      "sha": "7cbd9b6b5e7303ca663cb14f50964e7c658e0817"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-1138-api-status-codes-retry-safety.md",
+      "sha": "a54463c06e7789f5db1622595a70070adee4fa8e"
+    }
+  ],
+  "coverage": {
+    "coverage": 66,
+    "total": 186,
+    "unloaded": []
+  },
+  "review": [
+    {
+      "ref": {
+        "path": "docs/notion/research/notion-deep-study-auto-20261124-0740-legacy-retrieve-database-version-boundary.md",
+        "sha": "8550326f0edc7584c67e12733aedc633d15e6a90"
+      },
+      "finding": "AUTO-167 E overlaps SDK/header compatibility, but does not isolate beta revision while API header remains fixed."
+    },
+    {
+      "ref": {
+        "path": "docs/notion/research/notion-deep-study-auto-20261123-0843-data-source-query-migration.md",
+        "sha": "7cbd9b6b5e7303ca663cb14f50964e7c658e0817"
+      },
+      "finding": "AUTO-144 cases 1,2,8 concern endpoint/ID migration, not independent beta revision retirement."
+    },
+    {
+      "ref": {
+        "path": "docs/notion/research/notion-deep-study-auto-20261123-1138-api-status-codes-retry-safety.md",
+        "sha": "a54463c06e7789f5db1622595a70070adee4fa8e"
+      },
+      "finding": "AUTO-147 case 6 concerns missing version header; cases 4–5 retry classification. New comparison: beta revision rejection with valid unchanged main header is distinct in this bounded set, but generic retry classification overlaps."
+    }
+  ],
+  "decision": "BOUNDED_DISTINCTION_ONLY; PARTIAL remains. Prior original extraction omitted two inline values. No fresh original reading, no global novelty or independent acceptance. No slot.",
+  "promotionBlockers": [
+    "HISTORICAL_COVERAGE",
+    "FULL_ORIGINAL",
+    "SEMANTIC_DEDUP",
+    "NOVELTY",
+    "INDEPENDENT_READ",
+    "SLOT"
+  ],
+  "evidenceBlockers": [
+    "HISTORICAL_COVERAGE",
+    "IDENTITY_SLOT",
+    "fullOriginalEvidenceRef",
+    "semanticDedupEvidenceRef",
+    "noveltyEvidenceRef",
+    "independentReadEvidenceRef",
+    "independentAcceptanceRef"
+  ],
+  "pending": {
+    "status_codes": 5,
+    "request_limits": 1,
+    "versioning": 1
+  },
+  "counts": {
+    "review_units": 1,
+    "new_original_reads": 0,
+    "certified_rounds": 0,
+    "complete_sources": 0
+  },
+  "next": "Retrieve original versioning representation including missing inline values; compare remaining historical beta/feature flag aliases before independent acceptance.",
+  "scope": "Research only; no live system changes."
+}
