@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "baseline_main": "d1c6ad51e332fdd900364b9759f7f2ea808e8626",
+  "baseline_main": "6299652223f7d3cd4871e46c00f68867294a80c3",
   "inputs": [
     {
       "path": "docs/notion/research/v2/bootstrap-2026-12-07.json",
@@ -203,6 +203,32 @@
       ]
     },
     {
+      "path": "docs/notion/research/v2/index-shards/manual-20261209-cache-v3-03.json",
+      "sha": "4aab4e7dc40fe6a071a7195b611138280ed0f2cd",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261123-0038-database-lock-permissions.md",
+          "sha": "f3cd57eef8a424da00aaeaa27da34adcba6bcf7c"
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261123-0140-database-buttons-permissions-recheck.md",
+          "sha": "72cbe237549f6a164dacf5bad89e0fef47c9f540"
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261123-0237-relations-rollups-full-section-audit.md",
+          "sha": "dcfe31c8689d4b887a65d6d89ce9dfe5f31c4732"
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261123-0343-formula-empty-zero-audit.md",
+          "sha": "c2f72d6b3dea1cb68f5588ef37ee1f731f68bd5e"
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261123-0442-property-item-object-rollup.md",
+          "sha": "3def0114c72d16298376895af22da97f5d2d2f94"
+        }
+      ]
+    },
+    {
       "path": "docs/notion/research/v2/index-shards/manual-20261209-execution-v3-01.json",
       "sha": "cce7e4f2e140e4c2d04ac089b325634fb12ffd83",
       "records": [
@@ -255,33 +281,39 @@
       ]
     },
     {
-      "path": "docs/notion/research/v2/index-shards/manual-20261209-cache-v3-03.json",
-      "sha": "4aab4e7dc40fe6a071a7195b611138280ed0f2cd",
+      "path": "docs/notion/research/v2/index-shards/manual-20261209-v3-2-recovery-04.json",
+      "sha": "641465f75bf38632358f16b8b96fa4f12dc4cc40",
       "records": [
         {
-          "path": "docs/notion/research/notion-deep-study-auto-20261123-0038-database-lock-permissions.md",
-          "sha": "f3cd57eef8a424da00aaeaa27da34adcba6bcf7c"
+          "path": "docs/notion/research/notion-deep-study-auto-20261123-0636-database-template-relation-repeat.md",
+          "sha": "6175fa5bba5f4c9c90fe2e797f15a48c2a4ca988"
         },
         {
-          "path": "docs/notion/research/notion-deep-study-auto-20261123-0140-database-buttons-permissions-recheck.md",
-          "sha": "72cbe237549f6a164dacf5bad89e0fef47c9f540"
+          "path": "docs/notion/research/notion-deep-study-auto-20261123-0737-api-limits-block-creation.md",
+          "sha": "cd478df2163085a1ca290db725231a746f0652ed"
         },
         {
-          "path": "docs/notion/research/notion-deep-study-auto-20261123-0237-relations-rollups-full-section-audit.md",
-          "sha": "dcfe31c8689d4b887a65d6d89ce9dfe5f31c4732"
+          "path": "docs/notion/research/notion-deep-study-auto-20261123-0843-data-source-query-migration.md",
+          "sha": "7cbd9b6b5e7303ca663cb14f50964e7c658e0817"
         },
         {
-          "path": "docs/notion/research/notion-deep-study-auto-20261123-0343-formula-empty-zero-audit.md",
-          "sha": "c2f72d6b3dea1cb68f5588ef37ee1f731f68bd5e"
+          "path": "docs/notion/research/notion-deep-study-auto-20261123-0936-retrieve-data-source-schema-permissions.md",
+          "sha": "6ecb3e60308230849d22a467aab42d451b4646dc"
         },
         {
-          "path": "docs/notion/research/notion-deep-study-auto-20261123-0442-property-item-object-rollup.md",
-          "sha": "3def0114c72d16298376895af22da97f5d2d2f94"
+          "path": "docs/notion/research/notion-deep-study-auto-20261123-1039-webhooks-delivery-integrity.md",
+          "sha": "de191b63c6894dd68e6041fd4ab4981e23b91ddd"
         }
       ]
     }
   ],
-  "coverage": 56,
+  "coverage": 61,
   "total": 186,
-  "limits": "Derived SHA coverage only. Recompute against current tree; invalidate changed/deleted inputs, load new inputs. No certified rounds."
+  "limits": "Derived SHA coverage only. Recompute against current tree; invalidate changed/deleted inputs, load new inputs. No certified rounds.",
+  "recovery": {
+    "verified_shard": "docs/notion/research/v2/index-shards/manual-20261209-v3-2-recovery-04.json",
+    "old_cache_sha": "f8214411a680fbeecc35bd1c4efc8a5cb0e36a7f",
+    "missing_input_detected": true,
+    "duplicate_replay_no_increment": true
+  }
 }
