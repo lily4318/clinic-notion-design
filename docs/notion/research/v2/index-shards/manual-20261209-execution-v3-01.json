@@ -1,0 +1,66 @@
+{
+  "trace": "MANUAL-20261209-EXECUTION-V3-01",
+  "baseline_main": "88b5f29a7469daed9658eaf72988ef6bc8580e0a",
+  "kind": "historical_index_only",
+  "coverage_before": 41,
+  "coverage_after_expected": 46,
+  "total": 186,
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-1242-filter-data-source-entries.md",
+      "sha": "e54406c60922e4fb9ac3a418818268c5248edd26",
+      "urls": [
+        "https://developers.notion.com/reference/filter-data-source-entries"
+      ],
+      "title": "# AUTO-125｜2026-11-22 12:42 Asia/Taipei｜Filter data source entries（部分閱讀）",
+      "characters": 1689
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-1336-page-property-item.md",
+      "sha": "1e48ff68b296c688ed064322d826f08c781a2796",
+      "urls": [
+        "https://developers.notion.com/reference/retrieve-a-page-property"
+      ],
+      "title": "# AUTO-126｜2026-11-22 13:36 +08｜Retrieve a page property item",
+      "characters": 1384
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-1438-retrieve-block.md",
+      "sha": "2bfb1424fd2f952b3ad8309aeb1bc1eab73db801",
+      "urls": [
+        "https://developers.notion.com/reference/retrieve-a-block"
+      ],
+      "title": "# AUTO-127｜Retrieve a block 官方 API 針對性研究（2026-11-22 14:38 Asia/Taipei）",
+      "characters": 1726
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-1543-create-view.md",
+      "sha": "10eae42e40adc7e1115dd66614572a6fc779bcfd",
+      "urls": [
+        "https://developers.notion.com/reference/create-view"
+      ],
+      "title": "# AUTO-128｜Create a view｜2026-11-22 15:43 Asia/Taipei",
+      "characters": 1592
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-1645-create-view-independent-recheck.md",
+      "sha": "338e834cb3300711f0a8a573c3f827251f15f5c8",
+      "urls": [
+        "https://developers.notion.com/reference/create-view"
+      ],
+      "title": "# AUTO-129｜Create a view 獨立複核｜2026-11-22 16:45 Asia/Taipei",
+      "characters": 1824
+    }
+  ],
+  "tests": {
+    "five": true,
+    "unique": true,
+    "allPending": true,
+    "punctuation": true,
+    "concat": true,
+    "staleRejected": true,
+    "duplicateUrl": true
+  },
+  "certified_rounds_added": 0,
+  "limitations": "Candidate URLs only; semantic/novelty review pending; no source reading credited. Verification is external."
+}
