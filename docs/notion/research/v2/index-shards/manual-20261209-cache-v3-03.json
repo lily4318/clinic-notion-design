@@ -1,0 +1,76 @@
+{
+  "trace": "manual-20261209-cache-v3-03",
+  "baseline_main": "734a56b38d7ed2caf606dbe61b73263cb5cc1a34",
+  "kind": "historical_index_only",
+  "coverage_before": 51,
+  "coverage_after_expected": 56,
+  "total": 186,
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-0038-database-lock-permissions.md",
+      "sha": "f3cd57eef8a424da00aaeaa27da34adcba6bcf7c",
+      "urls": [
+        "https://www.notion.com/help/customize-your-database",
+        "https://www.notion.com/help/intro-to-databases"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/customize-your-database",
+        "https://www.notion.com/help/intro-to-databases"
+      ],
+      "title": "# AUTO-136｜Database settings 與鎖定不等於權限控制（2026-11-23 00:38 Asia/Taipei）",
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-0140-database-buttons-permissions-recheck.md",
+      "sha": "72cbe237549f6a164dacf5bad89e0fef47c9f540",
+      "urls": [
+        "https://www.notion.com/help/database-buttons"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/database-buttons"
+      ],
+      "title": "# AUTO-137-20261123-0140-buttons-permissions｜Database buttons 權限與失敗語義獨立複核",
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-0237-relations-rollups-full-section-audit.md",
+      "sha": "dcfe31c8689d4b887a65d6d89ce9dfe5f31c4732",
+      "urls": [
+        "https://www.notion.com/help/relations-and-rollups"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/relations-and-rollups"
+      ],
+      "title": "# AUTO-138｜Relations & rollups 官方全文逐節研究（2026-11-23 02:37 Asia/Taipei）",
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-0343-formula-empty-zero-audit.md",
+      "sha": "c2f72d6b3dea1cb68f5588ef37ee1f731f68bd5e",
+      "urls": [
+        "https://www.notion.com/help/formula-syntax"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/formula-syntax"
+      ],
+      "title": "# AUTO-139｜Notion Formula 空值與零值的反例稽核（2026-11-23 03:43 Asia/Taipei）",
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-0442-property-item-object-rollup.md",
+      "sha": "3def0114c72d16298376895af22da97f5d2d2f94",
+      "urls": [
+        "https://developers.notion.com/reference/property-item-object",
+        "https://developers.notion.com/reference/retrieve-a-page-property"
+      ],
+      "normalized_urls": [
+        "https://developers.notion.com/reference/property-item-object",
+        "https://developers.notion.com/reference/retrieve-a-page-property"
+      ],
+      "title": "# AUTO-140｜Page property items：Rollup 計算狀態與分頁｜2026-11-23 04:42 +08",
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "Planned from SHA-proven cached input records; candidate URLs only."
+}
