@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "baseline_main": "6299652223f7d3cd4871e46c00f68867294a80c3",
+  "baseline_main": "1e4ff54c047f00c9898de914054a8037ebcd637f",
   "inputs": [
     {
       "path": "docs/notion/research/v2/bootstrap-2026-12-07.json",
@@ -203,6 +203,32 @@
       ]
     },
     {
+      "path": "docs/notion/research/v2/index-shards/manual-20261209-1107-unblock-05.json",
+      "sha": "9ddf2c1e2110e0e49603af3b981f6e9100704233",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261123-1239-large-data-source-query-cap.md",
+          "sha": "49b3b9ea42f6528bf6030d2da05e9fa9f96bb41b"
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261123-1343-update-page-array-replacement.md",
+          "sha": "56ec42729ce249a9796aac164264e0c8ed5959c0"
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261123-1445-append-block-children.md",
+          "sha": "625b4c78d1d776f9ff151b7204a8142c8b5f0d2c"
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261123-1542-create-view-api.md",
+          "sha": "d184075f0943391965ee8e24f14cd50c24c3da11"
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261123-1640-retrieve-view-read-contract.md",
+          "sha": "ae699f763359d23573e43a109256673db20fda67"
+        }
+      ]
+    },
+    {
       "path": "docs/notion/research/v2/index-shards/manual-20261209-cache-v3-03.json",
       "sha": "4aab4e7dc40fe6a071a7195b611138280ed0f2cd",
       "records": [
@@ -307,13 +333,15 @@
       ]
     }
   ],
-  "coverage": 61,
+  "coverage": 66,
   "total": 186,
   "limits": "Derived SHA coverage only. Recompute against current tree; invalidate changed/deleted inputs, load new inputs. No certified rounds.",
   "recovery": {
     "verified_shard": "docs/notion/research/v2/index-shards/manual-20261209-v3-2-recovery-04.json",
     "old_cache_sha": "f8214411a680fbeecc35bd1c4efc8a5cb0e36a7f",
     "missing_input_detected": true,
-    "duplicate_replay_no_increment": true
+    "duplicate_replay_no_increment": true,
+    "last_manual_unblock": "1e4ff54c047f00c9898de914054a8037ebcd637f",
+    "last_manual_unblock_coverage": 66
   }
 }
