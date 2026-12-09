@@ -2,10 +2,11 @@
   "test": "SYNTHETIC_CONCURRENCY_PROBE_ONLY",
   "worker": "A",
   "baseline": "ac6ed541c00f2d918876dd0dcccc503c3821ef31",
-  "sequence": 1,
+  "sequence": 2,
   "entries": [
     "A0",
-    "A1"
+    "A1",
+    "B1"
   ],
   "certified_rounds": 0
 }
