@@ -1,0 +1,132 @@
+{
+  "trace": "MANUAL-20261209-REPAIR-V3-3-REQUEST-LIMITS",
+  "baseline_main": "8ce2667fa83616d6824310842f9d2a6708b3d580",
+  "kind": "bounded_novelty_review_and_automation_rollback",
+  "event": {
+    "path": "docs/notion/research/v2/events/manual-20261207-request-limits.md",
+    "sha": "9d185c2c3a6ac72dc5a6a8f947a9f4f58a7bccce",
+    "canonical": "notion-api:request-limits",
+    "slot": null,
+    "remoteVerificationRef": {
+      "path": "docs/notion/research/v2/events/manual-20261207-request-limits.md",
+      "sha": "9d185c2c3a6ac72dc5a6a8f947a9f4f58a7bccce"
+    }
+  },
+  "historical": [
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261121-1841-api-request-limits.md",
+      "sha": "4f39a1eda3d96f7e0aea8e7bb620c72217d2290b"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-0937-api-request-limits.md",
+      "sha": "c1edc72844a3c35aa518147bb35ff51bf78291c9"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-1943-request-limits-503-committed-ids.md",
+      "sha": "403b69fb6634ff4ae1f105428fc0c2dbb0b750f1"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-1343-update-page-array-replacement.md",
+      "sha": "56ec42729ce249a9796aac164264e0c8ed5959c0"
+    }
+  ],
+  "source_identity": "KNOWN_SOURCE: exact canonical URL in AUTO-107, AUTO-122 and AUTO-155; not a new source",
+  "findings": [
+    {
+      "candidate": 1,
+      "decision": "OVERLAP",
+      "evidence": "AUTO-107 falsification 1; AUTO-122 1; AUTO-155 6: shared workspace throttling despite local budgets."
+    },
+    {
+      "candidate": 2,
+      "decision": "OVERLAP",
+      "evidence": "AUTO-107 finding 2 and falsification 2; AUTO-122 L29–67 and AUTO-155 finding 3/falsification 7: distinguish blocked 429 and Retry-After."
+    },
+    {
+      "candidate": 3,
+      "decision": "OVERLAP",
+      "evidence": "AUTO-155 findings 1–2 and falsifications 1–5; AUTO-107 3; AUTO-122 3–4: ambiguous 503 and committed IDs."
+    },
+    {
+      "candidate": 4,
+      "decision": "OVERLAP_COMPOSITE",
+      "evidence": "AUTO-107 finding 3/falsification 4 and AUTO-155 finding 4 cover per-request relation cap/pagination; AUTO-149 finding 3 and falsifications 1,2,7 cover array replacement and unsafe partial PATCH. Combined hypothesis may merit a distinct synthetic boundary case, but current record does not establish novelty."
+    },
+    {
+      "candidate": 5,
+      "decision": "OVERLAP",
+      "evidence": "AUTO-107 falsifications 5–6; AUTO-122 L59–67 and L231–247, falsification 6 cover payload/403 classification."
+    }
+  ],
+  "coverage": {
+    "covered": 66,
+    "total": 186,
+    "unloaded": 0
+  },
+  "promotion_blockers": [
+    "HISTORICAL_COVERAGE",
+    "FULL_ORIGINAL",
+    "SEMANTIC_DEDUP",
+    "NOVELTY",
+    "INDEPENDENT_READ",
+    "SLOT"
+  ],
+  "decision": "ALL_FIVE_CURRENT_COUNTEREXAMPLES_NOT_NOVEL_ON_BOUNDED_EVIDENCE; keep FULL_TEXT_PENDING_DEDUP, do not assign R1. Require independently justified distinct question and fresh original reading; no retroactive promotion.",
+  "triage_delta": {
+    "status_codes": 5,
+    "request_limits": 1,
+    "versioning": 1,
+    "total_pending": 7,
+    "versioning_event": {
+      "path": "docs/notion/research/v2/events/manual-20261209-1107-unblock-versioning.md",
+      "sha": "825cd643b7b0a930873030d6b7dc4516641f5385",
+      "state": "PARTIAL",
+      "slot": null
+    }
+  },
+  "automation_diagnosis": "Latest research run 06447565-5584-8327-84ca-876819649dbe 11.0 seconds, FETCH only; no remote delivery. Supervisor run 40acd59c-d120-8327-9b54-f5d61c0b9798 stopped at tool discovery. Manual remote writes already verified. Use short direct executable first action + bounded evidence checkpoint before report; do not assert worker platform root cause.",
+  "rollback": [
+    {
+      "id": "6addb26ab59c81919acd44ffd2b5f188",
+      "enabled": true,
+      "schedule": "BEGIN:VEVENT\nDTSTART:20261025T074026Z\nRRULE:FREQ=HOURLY\nEND:VEVENT",
+      "prompt": "【V3.1 研究端｜轉正待辦與新研究分流】讀 docs/notion/research/v2/supervision/research-triage-v3-1-20261209.json 與 coverage-cache-active.json；核對當期tree與新增/變動事件SHA，分批讀取，不重新讀全部。Status codes已有5份、Request limits已有1份待驗候選（須依最新tree重算），先確認尚缺的歷史/語義/反例去重與獨立性證據。全域覆蓋未完成時不得重複產生同來源同類候選；選另一可讀短來源做真正完整研究，或完成一個可實證的既有候選新穎性/別名審查單元，保留具體依據。取得原文證據即保存獨立events檔回讀，PARTIAL或FULL_TEXT_PENDING_DEDUP，不提前認列；逐次R1–R10不以舊證據代替新閱讀。使用 incremental-control-v3-1-20261209.js 的 promotionBlockers 做結構性防錯，空陣列不代表通過，必須獨立核對實質證據及遠端驗證。優先交付最小真實單元；狀態與下一階段寫入獨立紀錄。已驗證事件路徑/commit、正式輪次、待核數、下一階段如實回報。遵守 docs/notion/research/v2/protocol.md 與原核准範圍：10,000篇真實去重來源×10次獨立完整原文閱讀及全新反例；未全域去重、完整、獨立驗收不得認列。只允許GitHub研究檔及原排程指令，不改Notion正式/TEST、GAS、Cloud Run、Session、部署、權限、個資、秘密或增加費用；未達標且未獲使用者確認不重新設計。個人lily4318連線。先取main commit與完整tree，固定commit讀取，變動七核心與V2規約全讀；同SHA可重用已驗證快照。寫前重查main及tree；變動就按最新資料重算，既有檔更新必帶最新blob SHA，獨立新trace create-only；寫入不明先查遠端，寫後核對commit/tree/blob SHA及全文。分開研究與修復；兩輪零成果必實測替代路徑，3h優先排障、6h同阻塞架構審查；禁止只報告。工具腳本分段，每次至多5份文件讀取，不合併整套流程。",
+      "last_run": {
+        "id": "06447565-5584-8327-84ca-876819649dbe",
+        "recorded_status": "completed",
+        "scheduled_for": "2026-12-09T03:40:26Z",
+        "started_at": "2026-12-09T03:45:17.631289Z",
+        "completed_at": "2026-12-09T03:45:28.555947Z",
+        "chat_ref": {
+          "type": "chatgpt",
+          "id": "6b18a3f7-26b8-83ee-804b-e28881337929"
+        }
+      }
+    },
+    {
+      "id": "Automation_720b26acd9a88191ba0717fe6e67ded1",
+      "enabled": true,
+      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Asia/Taipei:20261207T221000\nRRULE:FREQ=HOURLY\nEND:VEVENT",
+      "prompt": "【V3.1 監督端｜增量快取、獨立驗收】先做一個真實修復單元。讀 docs/notion/research/v2/supervision/coverage-cache-active.json（已驗證56/186，須重算）、incremental-control-v3-1-20261209.js 與 index-phases-v3-20261209.js。A：coverageState 比對每個輸入檔path+SHA與最新tree，僅用makeInput讀新增/變動bootstrap或shard，每腳本最多5份；已刪除/過期輸入不採用，unloaded未清零不選新批。B：另腳本讀next最多5份，用recordPhase/等價安全擷取與writeGuard；已知舊shard標準化overlay見manual-20261207-resume-01.json issues[0].normalized，候選未知別名保留，不算認列。C：獨立寫入與verifyPhase回讀後，把新shard SHA及其path+SHA摘要合併進active cache；以最新blob SHA條件更新，衝突重讀合併，不能覆蓋新資料。若cache更新失敗下輪由tree新增shard自動補入，避免重掃；cache僅衍生覆蓋非語義驗收。D：核對research-triage-v3-1-20261209.json及新事件；完成歷史/語義/反例審查才正式轉正。每輪優先最小可驗證成果，再peek研究端及近25輪；核對真實commit/事件/吞吐量，按確切阻塞階段實修。分段工具呼叫，不能重跑monolithic executor。遵守 docs/notion/research/v2/protocol.md 與原核准範圍：10,000篇真實去重來源×10次獨立完整原文閱讀及全新反例；未全域去重、完整、獨立驗收不得認列。只允許GitHub研究檔及原排程指令，不改Notion正式/TEST、GAS、Cloud Run、Session、部署、權限、個資、秘密或增加費用；未達標且未獲使用者確認不重新設計。個人lily4318連線。先取main commit與完整tree，固定commit讀取，變動七核心與V2規約全讀；同SHA可重用已驗證快照。寫前重查main及tree；變動就按最新資料重算，既有檔更新必帶最新blob SHA，獨立新trace create-only；寫入不明先查遠端，寫後核對commit/tree/blob SHA及全文。分開研究與修復；兩輪零成果必實測替代路徑，3h優先排障、6h同阻塞架構審查；禁止只報告。工具腳本分段，每次至多5份文件讀取，不合併整套流程。",
+      "last_run": {
+        "id": "40acd59c-d120-8327-9b54-f5d61c0b9798",
+        "recorded_status": "completed",
+        "scheduled_for": "2026-12-09T03:10:00Z",
+        "started_at": "2026-12-09T03:06:27.571099Z",
+        "completed_at": "2026-12-09T03:06:35.035138Z",
+        "chat_ref": {
+          "type": "chatgpt",
+          "id": "6b18c5bb-2674-83ee-ab0e-d5d37600d059"
+        }
+      }
+    }
+  ],
+  "counts": {
+    "historical_files_reviewed": 4,
+    "candidate_counterexamples_reviewed": 5,
+    "new_original_reads": 0,
+    "certified_rounds": 0,
+    "new_10_of_10": 0
+  },
+  "limits": "No fresh external reading or global dedup; no production operations. Scheduled recovery remains unverified."
+}
