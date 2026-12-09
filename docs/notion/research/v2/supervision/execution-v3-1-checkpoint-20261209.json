@@ -1,0 +1,38 @@
+{
+  "version": "V3.1",
+  "baseline_main": "40e0c32e01c64182be449c9b5e5eec77447a77f9",
+  "automation_before": [
+    {
+      "id": "6addb26ab59c81919acd44ffd2b5f188",
+      "prompt": "【V3 研究端｜先保存證據、再驗收】每輪只優先交付一個真實研究事件：直接讀最新main、V2 protocol、當期事件清冊，選未完成來源/輪次（先檢查status-codes待驗證候選，不重複無效閱讀）。完整原文、作者/日期/版本、正文及實質媒體覆蓋、獨立新反例與限制；取得證據即create獨立events檔並回讀，即使全域去重未完成也標 FULL_TEXT_PENDING_DEDUP 或 PARTIAL 保存，不提前認列。下輪由已保存事件接續去重與驗收，不把既有證據當新閱讀。若缺完整原文，改一個可讀短來源並保留缺口。每次工具腳本只做一階段、分批最多5個文件讀取，避免單次工具呼叫上限；先保存再做額外工作。若仍有餘裕才協助歷史索引，按 supervision/index-phases-v3-20261209.js 的分段函式；不可呼叫整套monolithic executor。回報已驗證事件路徑/commit、合格輪次、待核及下一階段。遵守 docs/notion/research/v2/protocol.md 和原核准限制（備份見 supervision/execution-v3-checkpoint-20261209.json）：10,000篇真實去重來源×10次獨立完整原文閱讀及全新反例；未全域去重/完整/驗收不計。只可改GitHub研究檔與原排程指令，不改Notion正式/TEST、GAS、Cloud Run、Session、部署、權限、個資、秘密或增加費用；未達標且未獲使用者確認不重新設計。個人lily4318連線。每次先查 main commit 及完整 tree，固定commit讀取，變動七核心與V2規約重新核對；已驗證同SHA可重用。每次create新trace前重查main和tree，head變則重算，不覆寫；既有檔更新必用最新blob SHA。寫入不明先查遠端；寫後核對新commit、tree/blob SHA及全文一致。研究與修復分開計量。兩輪零成果須實測改路徑，3h優先排障、6h同阻塞架構審查；保留具體階段/錯誤/替代路徑。不要只確認工具或產出報告。",
+      "schedule": "BEGIN:VEVENT\nDTSTART:20261025T074026Z\nRRULE:FREQ=HOURLY\nEND:VEVENT",
+      "enabled": true,
+      "updated_at": "2026-12-09T02:37:13.649441+00:00",
+      "last_run": "c91bad73-a410-8325-b544-3aa29074e60f"
+    },
+    {
+      "id": "Automation_720b26acd9a88191ba0717fe6e67ded1",
+      "prompt": "【V3 監督端｜分段執行，不重跑全套】第一優先直接做一個索引修復單元，已知成功基準51/186（需重算）。讀 supervision/execution-v3-checkpoint-20261209.json 與 supervision/index-phases-v3-20261209.js。使用固定函式而非每輪發明邏輯。A：查main commit/tree及bootstrap，分批每次最多5份shard讀取，按planPhase合併path+SHA，輸出下一批最多5份；若shard增多，分批摘要path+SHA或持久化已核對manifest，不能一次工具腳本吞全部。B：另一次工具腳本用recordPhase逐檔SHA比對、擷取候選URL/metadata；writeGuard重查head/tree，create獨立index-shards檔。C：再另一次腳本重新fetch main/tree/blob全文，用verifyPhase比對，已存在trace先回讀確認不得重送；同SHA不重複計。實測整套放單一工具腳本會報Code Mode exceeded maximum number of tool calls，務必分段；任一段超限拆更小批，先保存最小可驗證成果。索引全掃後轉語義/反例去重、status-codes待轉正驗收及R1–R10實證。完成最小單元後peek研究端最新run與近25輪，核對遠端新事件/實際交付時間/吞吐量，按確切失敗階段修復，不以completed當成功。獨立監督checkpoint紀錄成功/失敗、正反測及下一階段；不將索引計研究閱讀。遵守 docs/notion/research/v2/protocol.md 和原核准限制（備份見 supervision/execution-v3-checkpoint-20261209.json）：10,000篇真實去重來源×10次獨立完整原文閱讀及全新反例；未全域去重/完整/驗收不計。只可改GitHub研究檔與原排程指令，不改Notion正式/TEST、GAS、Cloud Run、Session、部署、權限、個資、秘密或增加費用；未達標且未獲使用者確認不重新設計。個人lily4318連線。每次先查 main commit 及完整 tree，固定commit讀取，變動七核心與V2規約重新核對；已驗證同SHA可重用。每次create新trace前重查main和tree，head變則重算，不覆寫；既有檔更新必用最新blob SHA。寫入不明先查遠端；寫後核對新commit、tree/blob SHA及全文一致。研究與修復分開計量。兩輪零成果須實測改路徑，3h優先排障、6h同阻塞架構審查；保留具體階段/錯誤/替代路徑。不要只確認工具或產出報告。",
+      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Asia/Taipei:20261207T221000\nRRULE:FREQ=HOURLY\nEND:VEVENT",
+      "enabled": true,
+      "updated_at": "2026-12-09T02:37:21.234047+00:00",
+      "last_run": "65a2e6fd-1000-8327-8faf-55e92015a6d9"
+    }
+  ],
+  "proposed_prompts": {
+    "research": "【V3.1 研究端｜轉正待辦與新研究分流】讀 docs/notion/research/v2/supervision/research-triage-v3-1-20261209.json 與 coverage-cache-active.json；核對當期tree與新增/變動事件SHA，分批讀取，不重新讀全部。Status codes已有5份、Request limits已有1份待驗候選（須依最新tree重算），先確認尚缺的歷史/語義/反例去重與獨立性證據。全域覆蓋未完成時不得重複產生同來源同類候選；選另一可讀短來源做真正完整研究，或完成一個可實證的既有候選新穎性/別名審查單元，保留具體依據。取得原文證據即保存獨立events檔回讀，PARTIAL或FULL_TEXT_PENDING_DEDUP，不提前認列；逐次R1–R10不以舊證據代替新閱讀。使用 incremental-control-v3-1-20261209.js 的 promotionBlockers 做結構性防錯，空陣列不代表通過，必須獨立核對實質證據及遠端驗證。優先交付最小真實單元；狀態與下一階段寫入獨立紀錄。已驗證事件路徑/commit、正式輪次、待核數、下一階段如實回報。遵守 docs/notion/research/v2/protocol.md 與原核准範圍：10,000篇真實去重來源×10次獨立完整原文閱讀及全新反例；未全域去重、完整、獨立驗收不得認列。只允許GitHub研究檔及原排程指令，不改Notion正式/TEST、GAS、Cloud Run、Session、部署、權限、個資、秘密或增加費用；未達標且未獲使用者確認不重新設計。個人lily4318連線。先取main commit與完整tree，固定commit讀取，變動七核心與V2規約全讀；同SHA可重用已驗證快照。寫前重查main及tree；變動就按最新資料重算，既有檔更新必帶最新blob SHA，獨立新trace create-only；寫入不明先查遠端，寫後核對commit/tree/blob SHA及全文。分開研究與修復；兩輪零成果必實測替代路徑，3h優先排障、6h同阻塞架構審查；禁止只報告。工具腳本分段，每次至多5份文件讀取，不合併整套流程。",
+    "supervision": "【V3.1 監督端｜增量快取、獨立驗收】先做一個真實修復單元。讀 docs/notion/research/v2/supervision/coverage-cache-active.json（已驗證56/186，須重算）、incremental-control-v3-1-20261209.js 與 index-phases-v3-20261209.js。A：coverageState 比對每個輸入檔path+SHA與最新tree，僅用makeInput讀新增/變動bootstrap或shard，每腳本最多5份；已刪除/過期輸入不採用，unloaded未清零不選新批。B：另腳本讀next最多5份，用recordPhase/等價安全擷取與writeGuard；已知舊shard標準化overlay見manual-20261207-resume-01.json issues[0].normalized，候選未知別名保留，不算認列。C：獨立寫入與verifyPhase回讀後，把新shard SHA及其path+SHA摘要合併進active cache；以最新blob SHA條件更新，衝突重讀合併，不能覆蓋新資料。若cache更新失敗下輪由tree新增shard自動補入，避免重掃；cache僅衍生覆蓋非語義驗收。D：核對research-triage-v3-1-20261209.json及新事件；完成歷史/語義/反例審查才正式轉正。每輪優先最小可驗證成果，再peek研究端及近25輪；核對真實commit/事件/吞吐量，按確切阻塞階段實修。分段工具呼叫，不能重跑monolithic executor。遵守 docs/notion/research/v2/protocol.md 與原核准範圍：10,000篇真實去重來源×10次獨立完整原文閱讀及全新反例；未全域去重、完整、獨立驗收不得認列。只允許GitHub研究檔及原排程指令，不改Notion正式/TEST、GAS、Cloud Run、Session、部署、權限、個資、秘密或增加費用；未達標且未獲使用者確認不重新設計。個人lily4318連線。先取main commit與完整tree，固定commit讀取，變動七核心與V2規約全讀；同SHA可重用已驗證快照。寫前重查main及tree；變動就按最新資料重算，既有檔更新必帶最新blob SHA，獨立新trace create-only；寫入不明先查遠端，寫後核對commit/tree/blob SHA及全文。分開研究與修復；兩輪零成果必實測替代路徑，3h優先排障、6h同阻塞架構審查；禁止只報告。工具腳本分段，每次至多5份文件讀取，不合併整套流程。"
+  },
+  "verified": {
+    "coverage": 56,
+    "total": 186,
+    "remaining": 130,
+    "cache": "0bf8154fe5ae34172bad2e0e0a39100c9de72e25",
+    "batch": "d1c6ad51e332fdd900364b9759f7f2ea808e8626",
+    "controller": "31a70808cd575b111ee4da27f5109c6429aa234c",
+    "triage": "40e0c32e01c64182be449c9b5e5eec77447a77f9",
+    "formal_rounds_added": 0
+  },
+  "limitations": "Scheduled execution not yet proven; cache derived and must validate SHA, no actual concurrent write test, semantic and novelty audit pending, no independent runner.",
+  "next": "Refresh only changed inputs, next 5 historical files, distinct source or bounded novelty audit, scheduled verification."
+}
