@@ -1,0 +1,114 @@
+{
+  "trace": "manual-20261209-execution-v3-02",
+  "baseline_main": "d8a60594e4f3ed3feef2689cc29bf9e316368cc0",
+  "kind": "historical_index_only",
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-1737-create-view-configuration-audit.md",
+      "sha": "f8d06ed0afdba985a342f366be34ecd88079500b",
+      "urls": [
+        "https://developers.notion.com/reference/create-view"
+      ],
+      "normalized_urls": [
+        "https://developers.notion.com/reference/create-view"
+      ],
+      "title": "# AUTO-130｜Create a view：顯示配置與可觀測性獨立核讀｜2026-11-22 17:37 Asia/Taipei",
+      "reading_metadata": [
+        "- canonical URL：https://developers.notion.com/reference/create-view",
+        "- 去重鍵：notion-developers:reference/create-view",
+        "- 先前相同來源：AUTO-128（15:43）、AUTO-129（16:45）；本輪不新增唯一來源，不將任何部分閱讀當完整深讀。",
+        "- 取證方法：2026-11-22 重新取得搜尋系統回傳的官方可讀正文（API、必填欄位、配置選項、錯誤、權限及回應），與前兩輪紀錄分別核對；未逐段取得全頁，僅認列獨立針對性部分閱讀 1 次、完整深讀 0 次。直接開啟其他 Notion 官方頁面失敗。",
+        "## 本次與先前不同的閱讀焦點：配置／回應契約",
+        "- 本輪新來源：0；同一 canonical URL 的獨立**部分**複讀：1；新增反證假說：8；嚴格完整深讀：0；新完成10/10：0。",
+        "- 累積可核實完成10/10仍暫採最近基準 **0／10,000**；全歷史語義去重與十輪證據尚未完成。"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-1839-retrieve-view-contract.md",
+      "sha": "15418f0c03451381689075a4ec930f1b90aff970",
+      "urls": [
+        "https://developers.notion.com/reference/retrieve-a-view"
+      ],
+      "normalized_urls": [
+        "https://developers.notion.com/reference/retrieve-a-view"
+      ],
+      "title": "# AUTO-131｜Retrieve a view：讀取契約與錯誤分類｜2026-11-22 18:39 Asia/Taipei",
+      "reading_metadata": [
+        "- canonical 去重鍵：notion-developers:reference/retrieve-a-view",
+        "- 取證：2026-11-22 取得官方可讀 HTML 文字（頁面約683行），閱讀端點說明、SDK/cURL 範例、回應範例、Connection capabilities、Errors、header、path、response schema；不包括互動式 Try it、實際授權呼叫或 UI 實測。官方頁面閱讀範圍約 L108–129、L206–325、L326–360、L450–678；頁面導航/重複多語程式碼未逐一驗證，因此標記**針對性部分閱讀**，嚴格完整深讀0次。",
+        "- GitHub 前置：本輪重新 Fetch main 七份核心規範及 research/README，核對 blob SHA；sources.md 全文未出現本精確 URL，research/README 與 AUTO-130 未見該 URL；全歷史同義/別名去重尚未完成，僅列**候選來源**，不正式認列全域唯一篇數。",
+        "- 本輪候選來源 1（未完成全歷史語義去重，正式新增唯一來源 0）；官方針對性部分閱讀 1；新增反證假說 8；嚴格完整深讀 0；10/10 新完成 0。",
+        "- 累積完成10/10維持最近可核實基準 0/10,000（全歷史稽核未完成）。"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-2042-view-filter-personal-vs-shared.md",
+      "sha": "b3611598bb54a0ad9e6a3291d6790e71845745c5",
+      "urls": [
+        "https://www.notion.com/help/views-filters-and-sorts"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/views-filters-and-sorts"
+      ],
+      "title": "# AUTO-133｜2026-11-22 20:42 Asia/Taipei｜View 個人篩選與共享設定邊界（研究限定）",
+      "reading_metadata": [
+        "- Canonical identity: notion-help:views-filters-and-sorts (strip locale, tracking and trailing slash)",
+        "- Reading event: AUTO-133-S01-R1-20261122-2042-SEARCH-EXTRACT-PARTIAL. Read accessible official search-extracted sections: view settings, property visibility, personal versus Save for everyone filters, advanced AND/OR groups up to three levels, and page-opening modes. **Partial text reading only**: full page, images, video, and live UI not inspected. Not full R1, not R2.",
+        "- Metrics this run: candidate source=1; partial reading=1; counterexamples=8; strict complete R1=0; complete R2–R10=0; completed 10/10 sources=0. Conservative previously verifiable total 0/10,000; no global census performed."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-2136-property-comments-and-conditional-color.md",
+      "sha": "b8cb01d466608ea4aaf3e73efe48c3bd06622ef7",
+      "urls": [
+        "https://www.notion.com/help/database-properties"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/database-properties"
+      ],
+      "title": "# AUTO-134｜欄位留言、條件著色與業務審核證據的邊界（2026-11-22 21:36 Asia/Taipei）",
+      "reading_metadata": [
+        "- Canonical: `notion-help:database-properties`; prior AUTO-119 and earlier N11/DS-022. **New unique sources = 0**.",
+        "- Independent event: AUTO-134-R-PARTIAL-20261122-2136; re-fetched official body; focused reading of sections *Conditional color* (lines 225–302), *Comment in properties* (303–334), *Assign permissions to people mentioned in person properties* (334–336). This is **one targeted partial reread**, not complete R1–R10. Images, embedded media, links, and real interface were not inspected.",
+        "- New unique sources: **0** (existing canonical URL).",
+        "- Strict full reads this run: **0**; independently verified completed 10/10: **0**; carry-forward conservative cumulative baseline **0 / 10,000**, not a full historical recount."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-2245-database-automations-failure-modes.md",
+      "sha": "2cb67561c0f23a157d003e165351d15864ab619d",
+      "urls": [
+        "https://www.notion.com/help/database-automations"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/database-automations"
+      ],
+      "title": "# AUTO-135｜2026-11-22 22:45 Asia/Taipei｜Notion database automations failure modes",
+      "reading_metadata": [
+        "- 執行軌跡：AUTO-135-20261122-2245; scope=research-only; canonical URL=https://www.notion.com/help/database-automations",
+        "- 去重：既有來源，docs/notion/sources.md 曾記錄同一 URL，且 2026-10-25 MANUAL-01 與 2026-11-22 AUTO-early 已研究；本次 **0 新來源**，不可重複認列。",
+        "## 本輪新增待驗反例（研究假說，非已發生）",
+        "- R1：Session新增後自動產生額度列，期待第二層自動化再更新週報，卻因 automation-to-automation 不觸發而漏算。",
+        "- R2：管理者先改方案期別再改核定狀態，兩個 is-edited 條件跨越三秒，流程不執行。",
+        "- R3：狀態修改讓Session離開原View，view-scoped automation不執行，後續補助餘額未更新。",
+        "- R4：將每週排程觸發器與資料列修改觸發器合併，設定本身不合法。",
+        "- R5：公式 dateAdd 遇到空白首次服務日期失敗，誤當已完成通知。",
+        "- R6：Webhook執行失敗未收到通知，行政人員誤判資料已同步GAS。",
+        "- R7：修復錯誤後未人工恢復 Active，後續新Session一直不觸發。",
+        "- R8：對受限的臨床頁面執行動作遭權限阻擋，誤以為跨角色操作已通過。",
+        "- R9：按鈕建立與自動化建立兩種路徑的觸發結果不同，導致同類資料不一致。",
+        "本輪：候選新來源0、既有來源部分複讀1、反例9、完整深讀0、可核實10/10完成篇數沿用保守基準0/10000（全歷史尚未嚴格重算）。未修改Notion、GAS、Cloud Run、Session或權限。"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "coverage_before": 46,
+  "coverage_after_expected": 51,
+  "total": 186,
+  "certified_rounds_added": 0,
+  "notes": "Split execution after observed tool-call ceiling; candidate only."
+}
