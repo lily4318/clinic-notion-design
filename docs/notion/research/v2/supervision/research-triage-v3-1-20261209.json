@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "baseline_main": "31a70808cd575b111ee4da27f5109c6429aa234c",
+  "events": [
+    {
+      "path": "docs/notion/research/v2/events/auto-20261207-2040-status-codes.md",
+      "sha": "e9fdab74e0ddd9f2a62c0b875d4f18596cfe4c38",
+      "canonical": "notion-api:status-codes",
+      "slot": null,
+      "state": "FULL_TEXT_PENDING_DEDUP",
+      "readClaim": "Existing event reports full rendered substantive text; not independently certified",
+      "blockers": [
+        "GLOBAL_HISTORICAL_COVERAGE",
+        "SEMANTIC_ALIAS_REVIEW",
+        "COUNTEREXAMPLE_NOVELTY",
+        "INDEPENDENT_SLOT_ACCEPTANCE"
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/events/auto-20261208-0341-status-codes.md",
+      "sha": "7da71f58f81f04c09f1abbccf329c8824cd8824d",
+      "canonical": "notion-api:status-codes",
+      "slot": null,
+      "state": "FULL_TEXT_PENDING_DEDUP",
+      "readClaim": "Existing event reports full rendered substantive text; not independently certified",
+      "blockers": [
+        "GLOBAL_HISTORICAL_COVERAGE",
+        "SEMANTIC_ALIAS_REVIEW",
+        "COUNTEREXAMPLE_NOVELTY",
+        "INDEPENDENT_SLOT_ACCEPTANCE"
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/events/manual-20261207-2151-status-codes-pilot.md",
+      "sha": "d0ca6c57d05636c0f389873c66ce283f194bd859",
+      "canonical": "notion-api:status-codes",
+      "slot": null,
+      "state": "FULL_TEXT_PENDING_DEDUP",
+      "readClaim": "Existing event reports full rendered substantive text; not independently certified",
+      "blockers": [
+        "GLOBAL_HISTORICAL_COVERAGE",
+        "SEMANTIC_ALIAS_REVIEW",
+        "COUNTEREXAMPLE_NOVELTY",
+        "INDEPENDENT_SLOT_ACCEPTANCE"
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/events/manual-20261207-request-limits.md",
+      "sha": "9d185c2c3a6ac72dc5a6a8f947a9f4f58a7bccce",
+      "canonical": "notion-api:request-limits",
+      "slot": null,
+      "state": "FULL_TEXT_PENDING_DEDUP",
+      "readClaim": "Existing event reports full rendered substantive text; not independently certified",
+      "blockers": [
+        "GLOBAL_HISTORICAL_COVERAGE",
+        "SEMANTIC_ALIAS_REVIEW",
+        "COUNTEREXAMPLE_NOVELTY",
+        "INDEPENDENT_SLOT_ACCEPTANCE"
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/events/manual-20261207-supervisor-status-codes-resume-01.md",
+      "sha": "552590a43f9c513d60954c2f3a5e370333cff377",
+      "canonical": "notion-api:status-codes",
+      "slot": null,
+      "state": "FULL_TEXT_PENDING_DEDUP",
+      "readClaim": "Existing event reports full rendered substantive text; not independently certified",
+      "blockers": [
+        "GLOBAL_HISTORICAL_COVERAGE",
+        "SEMANTIC_ALIAS_REVIEW",
+        "COUNTEREXAMPLE_NOVELTY",
+        "INDEPENDENT_SLOT_ACCEPTANCE"
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/events/manual-20261209-0742-status-codes.md",
+      "sha": "805115eab7ea3be6e0480f140b4e7cfb9096c720",
+      "canonical": "notion-api:status-codes",
+      "slot": null,
+      "state": "FULL_TEXT_PENDING_DEDUP",
+      "readClaim": "Existing event reports full rendered substantive text; not independently certified",
+      "blockers": [
+        "GLOBAL_HISTORICAL_COVERAGE",
+        "SEMANTIC_ALIAS_REVIEW",
+        "COUNTEREXAMPLE_NOVELTY",
+        "INDEPENDENT_SLOT_ACCEPTANCE"
+      ]
+    }
+  ],
+  "groups": {
+    "notion-api:status-codes": {
+      "pending": 5,
+      "certified": 0,
+      "next": "review existing evidence and compare historical source/semantic/counterexample candidates; no new slot before independent validation"
+    },
+    "notion-api:request-limits": {
+      "pending": 1,
+      "certified": 0,
+      "next": "review existing evidence and compare historical source/semantic/counterexample candidates; no new slot before independent validation"
+    }
+  },
+  "routing": {
+    "whenGlobalCoverageIncomplete": "Keep review open; use a distinct readable source for fresh research, or advance a bounded actual novelty/alias review. Do not keep generating the same pending-source reading without a distinct justified learning question.",
+    "whenGlobalCoverageComplete": "Prioritize earliest independently supportable candidate for R1; validate all evidence including originality, alias and counterexample novelty. Subsequent R2–R10 require fresh independent original reading; no retroactive promotion of partial records.",
+    "onNewOrChangedEvent": "Read full event at pinned SHA, compare against group, append/replace derived triage entry; stale SHA invalidates review; never overwrite original event."
+  },
+  "certified_added": 0,
+  "scope": "Triage only. No formal acceptance; no claims of fresh original reading.",
+  "findings": [
+    "Five status-codes events converge on the same canonical source; some 403/409/503/529 hypotheses overlap with each other and request-limits.",
+    "Latest manual event itself reports only one apparently distinct 200/business invariant hypothesis; history comparison still pending.",
+    "One request-limits event pending. Review must not treat a new wording as a new counterexample."
+  ]
+}
