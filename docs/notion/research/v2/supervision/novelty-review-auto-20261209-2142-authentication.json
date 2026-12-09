@@ -1,0 +1,81 @@
+{
+  "trace": "AUTO-20261209-2142-AUTHENTICATION-NOVELTY",
+  "baseline": "4484e0dc6cb63d846bad67809867b87f755d5a05",
+  "inputs": [
+    {
+      "path": "docs/notion/research/v2/events/auto-20261209-1941-authentication.md",
+      "sha": "c35f4e666e898c0bfc9e79d16fa262e136eeebda"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261121-1442-sharing-permissions.md",
+      "sha": "a1f3fffde238c4a6481e771a7d2fd2a7e06a536b"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-0237-sharing-permission-inheritance.md",
+      "sha": "7c72bb7cd57cf504243c67ab3718e7a4dcaa8b9a"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-0140-database-buttons-permissions-recheck.md",
+      "sha": "72cbe237549f6a164dacf5bad89e0fef47c9f540"
+    }
+  ],
+  "canonical": "notion-api:authentication",
+  "state": "FULL_TEXT_PENDING_DEDUP",
+  "slot": null,
+  "review": [
+    {
+      "source": "AUTO-106",
+      "evidence": "Findings 2,4,6 distinguish edit rights, page-level access and broadest grant.",
+      "comparison": "Related authorization controls, not attribution of automated updates to user identities."
+    },
+    {
+      "source": "AUTO-115",
+      "evidence": "Official evidence mentions created-by properties; cases 1,2,8 concern access and inherited grants.",
+      "comparison": "Created-by identity is relevant but no test distinguishing human initiation from token-driven execution."
+    },
+    {
+      "source": "AUTO-137",
+      "evidence": "Findings 1,3,4 and cases B137-03,07 distinguish button invocation, target permission, Gmail connection ownership and confirmation from approval.",
+      "comparison": "Closest overlap: connection owner and initiator can differ; candidate specifically tests audit classifier false human attribution for PAT-driven updates versus internal connection."
+    }
+  ],
+  "decision": "LOCAL_DISTINCTION_ONLY; no global novelty certification. Negative control both internal connections; additional discriminating control human and PAT operations attributed to same user, classifier cannot distinguish solely by actor. Hypothesis, not executed.",
+  "coverage": {
+    "covered": 66,
+    "total": 186,
+    "unloaded": 0
+  },
+  "pending": {
+    "status_codes": 5,
+    "request_limits": 1,
+    "versioning": 1,
+    "authentication": 1
+  },
+  "promotionBlockers": [
+    "HISTORICAL_COVERAGE",
+    "FULL_ORIGINAL",
+    "SEMANTIC_DEDUP",
+    "NOVELTY",
+    "INDEPENDENT_READ",
+    "SLOT"
+  ],
+  "evidenceBlockers": [
+    "HISTORICAL_COVERAGE",
+    "IDENTITY_SLOT",
+    "fullOriginalEvidenceRef",
+    "semanticDedupEvidenceRef",
+    "noveltyEvidenceRef",
+    "independentReadEvidenceRef",
+    "remoteVerificationRef",
+    "independentAcceptanceRef",
+    "INDEPENDENT_REVIEW_TRACE"
+  ],
+  "limits": "Conservative equivalent gate assessment; original functions not executed. No fresh external original reading, no independent acceptance or global semantic search. Three historical files fully read, one candidate reviewed. No production changes.",
+  "counts": {
+    "candidate_reviews": 1,
+    "historical_reads": 3,
+    "new_original_reads": 0,
+    "certified_rounds": 0,
+    "new_10_of_10": 0
+  }
+}
