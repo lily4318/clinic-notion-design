@@ -1,0 +1,97 @@
+{
+  "trace": "MANUAL-20261209-1107-UNBLOCK-05",
+  "baseline_main": "0f270eba1db9199a0497c0b0fb8e2a2b69f66d09",
+  "kind": "historical_index_only",
+  "coverage_before": 61,
+  "coverage_after_expected": 66,
+  "total": 186,
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-1239-large-data-source-query-cap.md",
+      "sha": "49b3b9ea42f6528bf6030d2da05e9fa9f96bb41b",
+      "urls": [
+        "https://developers.notion.com/guides/data-apis/query-large-data-sources",
+        "https://developers.notion.com/reference/pagination"
+      ],
+      "normalized_urls": [
+        "https://developers.notion.com/guides/data-apis/query-large-data-sources",
+        "https://developers.notion.com/reference/pagination"
+      ],
+      "title": "# AUTO-148｜2026-11-23 12:39（Asia/Taipei）｜大型 Data Source 查詢截斷稽核",
+      "reading_metadata": [
+        "- Strict accounting: candidate official source 1; targeted partial reading 1; new test hypotheses 8; verified global unique additions 0 pending complete registry dedup; complete deep readings 0; verified 10/10 complete articles conservatively 0/10,000."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-1343-update-page-array-replacement.md",
+      "sha": "56ec42729ce249a9796aac164264e0c8ed5959c0",
+      "urls": [
+        "https://developers.notion.com/reference/patch-page"
+      ],
+      "normalized_urls": [
+        "https://developers.notion.com/reference/patch-page"
+      ],
+      "title": "# AUTO-149｜Update page 陣列覆寫與局部更新安全研究",
+      "reading_metadata": [
+        "- canonical URL：https://developers.notion.com/reference/patch-page",
+        "- 本輪完整深讀：0次；新增經全歷史驗證唯一來源：0篇；完成10/10：0篇。",
+        "- 累積10/10暫採保守0/10,000，須全歷史清冊逐篇稽核後方能更新。",
+        "- 與前輪 AUTO-148 大型查詢上限為不同 canonical URL 和不同研究主題；不得將同次閱讀拆算多次。"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-1445-append-block-children.md",
+      "sha": "625b4c78d1d776f9ff151b7204a8142c8b5f0d2c",
+      "urls": [
+        "https://developers.notion.com/reference/patch-block-children"
+      ],
+      "normalized_urls": [
+        "https://developers.notion.com/reference/patch-block-children"
+      ],
+      "title": "# AUTO-150｜Append block children：位置、非冪等追加與回讀風險",
+      "reading_metadata": [
+        "- 去重身份：canonical URL 完全一致判定；本輪核對 docs/notion/research 目錄與首批來源登錄；全歷史文件正文尚未完成全面語義去重，因此只列候選，不正式增加唯一來源總數。",
+        "- 閱讀深度：官方正文針對性部分閱讀 1 次；不是全文深讀，更不是 10/10。沒有執行 API 寫入。",
+        "- 本輪官方可讀候選 1 URL；針對性部分閱讀 1 次；新增待驗反例 8 項；嚴格完整深讀 0 次；新認列唯一來源 0 篇（全歷史去重未完成）。",
+        "- 累積逐篇 10/10 完成數暫維持保守 0 / 10,000，待跨批次逐篇稽核。"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-1542-create-view-api.md",
+      "sha": "d184075f0943391965ee8e24f14cd50c24c3da11",
+      "urls": [
+        "https://developers.notion.com/reference/create-view"
+      ],
+      "normalized_urls": [
+        "https://developers.notion.com/reference/create-view"
+      ],
+      "title": "# AUTO-151｜Create a view：資料來源範圍、權限與呈現設定（研究，非實作）",
+      "reading_metadata": [
+        "- 全歷史同 URL/語義去重及逐篇十次完整閱讀尚未完成；累積可核實完成 10/10 暫維持保守 0/10,000。"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-1640-retrieve-view-read-contract.md",
+      "sha": "ae699f763359d23573e43a109256673db20fda67",
+      "urls": [
+        "https://developers.notion.com/reference/retrieve-a-view"
+      ],
+      "normalized_urls": [
+        "https://developers.notion.com/reference/retrieve-a-view"
+      ],
+      "title": "# AUTO-152｜Retrieve a view：檢視設定讀回與權限邊界（僅研究）",
+      "reading_metadata": [
+        "- 原始／canonical URL：https://developers.notion.com/reference/retrieve-a-view",
+        "- 閱讀範圍：取得官方頁面正文約683行；針對端點、回應、錯誤、能力要求、View物件種類進行**一次獨立針對性部分閱讀**，非完整深讀，不認列10次之一",
+        "- 正式累積10/10：沿用保守0／10,000；本輪完整深讀0、候選1、部分閱讀1"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "Manual bounded repair; SHA-matched active cache inputs; no semantic or novelty certification. No changes to existing files."
+}
