@@ -1,0 +1,49 @@
+{
+  "trace": "MANUAL-20261209-V3",
+  "status": "PARTIAL",
+  "baseline_main": "5c932b8e4901a4cf79d69390fc0f4c84960fb400",
+  "scope": "research execution only",
+  "automation_before": [
+    {
+      "id": "6addb26ab59c81919acd44ffd2b5f188",
+      "title": "Notion 深度學習續作",
+      "prompt": "【2026-12-09 已實證復原｜直接執行，禁止空轉】你是研究端，每輪實際執行，不是回報任務。立即直接呼叫已實測的 GitHub fetch（個人 lily4318 帳號）讀 https://api.github.com/repos/lily4318/clinic-notion-design/git/trees/main?recursive=1，並查 commits/main；在工具端 JSON.parse 後只輸出必要欄位，不要再次列舉工具。fetch_file(path,ref=已核實main commit) 讀變動七核心、V2規約與當期研究清冊；相同SHA可重用已驗證快照。先讀 docs/notion/research/v2/supervision/recovery-index-planner-20261209.js 與 docs/notion/research/v2/supervision/manual-20261209-0742-execution-recovery.json，以其中已實測 plan 函式的邏輯計算 bootstrap、所有index-shards與最新tree的 SHA 覆蓋、未掃描佇列（核心七檔不算歷史186份）；讀所有新增/變動事件及監督紀錄，工具端分批。以 normalized_urls 覆蓋指定舊shard的原始候選計量；修正中文標點/串接URL，只合併證實別名，未知留待核。每次寫前重Fetch main tree/commit及必要變更紀錄，create_file 新trace獨立新檔，已有檔必用最新SHA條件更新；衝突重讀合併非重複增量，不安全停止該筆，寫入結果不明先查遠端。寫後重新查commit、tree/blob SHA及全文一致，未驗證不稱已保存。\n第一個交付：優先 status-codes，直接取得 https://developers.notion.com/reference/status-codes 完整原文（正文全部章節、表格、實質媒體），比對已存在的V2與相關歷史反例，記錄作者、日期、範圍、證據、新反例及限制。若不能完整或無法確認獨立性，保留真實候選/缺口，勿假認R1；不重複計數。立即保存獨立events檔並回讀，再掃5–10份未掃描/變更歷史檔，保存獨立shard並回讀。只讀/搜尋/索引不算學習；索引可獨立計修復進度。若工具額度不足，優先已取證的最小交付及回讀，未完成記 FETCH/READ/DEDUPE/WRITE/VERIFY 的具體錯誤或缺漏及實測替代路徑，連續兩輪零成果必改策略；不准僅探索工具後結束。報告新增閱讀、合格輪次、去重覆蓋、10/10篇數、commit及缺口，不用completed冒充成果。研究範圍與安全以原核准指令（回退備份見 docs/notion/research/v2/supervision/manual-20261209-0742-execution-recovery.json）及 docs/notion/research/v2/protocol.md 為準：10,000篇真實去重來源×各10次獨立完整原文閱讀及新反例；未完整/未全域去重/未驗收不得認列。手動與自動並行，互不等待，按不同trace、來源/輪次避碰；僅研究和GitHub研究檔，不得改Notion正式/TEST、GAS、Cloud Run、Session、部署、權限、個資、秘密或增加費用。未達標及使用者確認不得重新設計。既有兩排程頻率、啟用狀態不變。",
+      "schedule": "BEGIN:VEVENT\nDTSTART:20261025T074026Z\nRRULE:FREQ=HOURLY\nEND:VEVENT",
+      "enabled": true,
+      "updated_at": "2026-12-09T01:40:14.275030+00:00",
+      "last_run": "c91bad73-a410-8325-b544-3aa29074e60f"
+    },
+    {
+      "id": "Automation_720b26acd9a88191ba0717fe6e67ded1",
+      "title": "研究監督與自主優化",
+      "prompt": "【2026-12-09 已實證復原｜監督端直接修復】第一步直接用 automation peek 查研究任務 6addb26ab59c81919acd44ffd2b5f188 最新run id、時間、實際結果及近25輪；再按以下實測路徑做實質修復。立即直接呼叫已實測的 GitHub fetch（個人 lily4318 帳號）讀 https://api.github.com/repos/lily4318/clinic-notion-design/git/trees/main?recursive=1，並查 commits/main；在工具端 JSON.parse 後只輸出必要欄位，不要再次列舉工具。fetch_file(path,ref=已核實main commit) 讀變動七核心、V2規約與當期研究清冊；相同SHA可重用已驗證快照。先讀 docs/notion/research/v2/supervision/recovery-index-planner-20261209.js 與 docs/notion/research/v2/supervision/manual-20261209-0742-execution-recovery.json，以其中已實測 plan 函式的邏輯計算 bootstrap、所有index-shards與最新tree的 SHA 覆蓋、未掃描佇列（核心七檔不算歷史186份）；讀所有新增/變動事件及監督紀錄，工具端分批。以 normalized_urls 覆蓋指定舊shard的原始候選計量；修正中文標點/串接URL，只合併證實別名，未知留待核。每次寫前重Fetch main tree/commit及必要變更紀錄，create_file 新trace獨立新檔，已有檔必用最新SHA條件更新；衝突重讀合併非重複增量，不安全停止該筆，寫入結果不明先查遠端。寫後重新查commit、tree/blob SHA及全文一致，未驗證不稱已保存。\n優先完成下一批5份真實歷史文件的SHA匹配、候選URL擷取及獨立shard保存回讀；若另一端已完成，重算佇列選不同批次。核對status-codes待轉正事件與全域歷史/語義/反例去重，嚴格R1–R10逐次獨立驗收，不提前認列。研究與監督成果分開。單輪零成果記失敗階段與實測替代路徑，連續2輪零成果或相同問題2次須改策略；3小時無實質進展優先排障；6小時同阻塞啟動架構審查及實作。可自主修研究程式、索引、佇列、驗收、並行控制及原有排程指令；不要只改prompt或寫報告；每輪至少一個可驗證修復單元，實際正反測、遠端回讀及後續運作驗證；不足維持OPEN/PARTIAL。不得把合成測試算閱讀。核對最後交付時間、真實研究吞吐量、正式認列及commit，監督自身也遵守零成果規則。僅必要授權/成本/重大目標變更才要求使用者介入。研究範圍與安全以原核准指令（回退備份見 docs/notion/research/v2/supervision/manual-20261209-0742-execution-recovery.json）及 docs/notion/research/v2/protocol.md 為準：10,000篇真實去重來源×各10次獨立完整原文閱讀及新反例；未完整/未全域去重/未驗收不得認列。手動與自動並行，互不等待，按不同trace、來源/輪次避碰；僅研究和GitHub研究檔，不得改Notion正式/TEST、GAS、Cloud Run、Session、部署、權限、個資、秘密或增加費用。未達標及使用者確認不得重新設計。既有兩排程頻率、啟用狀態不變。",
+      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Asia/Taipei:20261207T221000\nRRULE:FREQ=HOURLY\nEND:VEVENT",
+      "enabled": true,
+      "updated_at": "2026-12-09T02:13:26.249724+00:00",
+      "last_run": "65a2e6fd-1000-8327-8faf-55e92015a6d9"
+    }
+  ],
+  "proposed_prompts": {
+    "research": "【V3 研究端｜先保存證據、再驗收】每輪只優先交付一個真實研究事件：直接讀最新main、V2 protocol、當期事件清冊，選未完成來源/輪次（先檢查status-codes待驗證候選，不重複無效閱讀）。完整原文、作者/日期/版本、正文及實質媒體覆蓋、獨立新反例與限制；取得證據即create獨立events檔並回讀，即使全域去重未完成也標 FULL_TEXT_PENDING_DEDUP 或 PARTIAL 保存，不提前認列。下輪由已保存事件接續去重與驗收，不把既有證據當新閱讀。若缺完整原文，改一個可讀短來源並保留缺口。每次工具腳本只做一階段、分批最多5個文件讀取，避免單次工具呼叫上限；先保存再做額外工作。若仍有餘裕才協助歷史索引，按 supervision/index-phases-v3-20261209.js 的分段函式；不可呼叫整套monolithic executor。回報已驗證事件路徑/commit、合格輪次、待核及下一階段。遵守 docs/notion/research/v2/protocol.md 和原核准限制（備份見 supervision/execution-v3-checkpoint-20261209.json）：10,000篇真實去重來源×10次獨立完整原文閱讀及全新反例；未全域去重/完整/驗收不計。只可改GitHub研究檔與原排程指令，不改Notion正式/TEST、GAS、Cloud Run、Session、部署、權限、個資、秘密或增加費用；未達標且未獲使用者確認不重新設計。個人lily4318連線。每次先查 main commit 及完整 tree，固定commit讀取，變動七核心與V2規約重新核對；已驗證同SHA可重用。每次create新trace前重查main和tree，head變則重算，不覆寫；既有檔更新必用最新blob SHA。寫入不明先查遠端；寫後核對新commit、tree/blob SHA及全文一致。研究與修復分開計量。兩輪零成果須實測改路徑，3h優先排障、6h同阻塞架構審查；保留具體階段/錯誤/替代路徑。不要只確認工具或產出報告。",
+    "supervision": "【V3 監督端｜分段執行，不重跑全套】第一優先直接做一個索引修復單元，已知成功基準51/186（需重算）。讀 supervision/execution-v3-checkpoint-20261209.json 與 supervision/index-phases-v3-20261209.js。使用固定函式而非每輪發明邏輯。A：查main commit/tree及bootstrap，分批每次最多5份shard讀取，按planPhase合併path+SHA，輸出下一批最多5份；若shard增多，分批摘要path+SHA或持久化已核對manifest，不能一次工具腳本吞全部。B：另一次工具腳本用recordPhase逐檔SHA比對、擷取候選URL/metadata；writeGuard重查head/tree，create獨立index-shards檔。C：再另一次腳本重新fetch main/tree/blob全文，用verifyPhase比對，已存在trace先回讀確認不得重送；同SHA不重複計。實測整套放單一工具腳本會報Code Mode exceeded maximum number of tool calls，務必分段；任一段超限拆更小批，先保存最小可驗證成果。索引全掃後轉語義/反例去重、status-codes待轉正驗收及R1–R10實證。完成最小單元後peek研究端最新run與近25輪，核對遠端新事件/實際交付時間/吞吐量，按確切失敗階段修復，不以completed當成功。獨立監督checkpoint紀錄成功/失敗、正反測及下一階段；不將索引計研究閱讀。遵守 docs/notion/research/v2/protocol.md 和原核准限制（備份見 supervision/execution-v3-checkpoint-20261209.json）：10,000篇真實去重來源×10次獨立完整原文閱讀及全新反例；未全域去重/完整/驗收不計。只可改GitHub研究檔與原排程指令，不改Notion正式/TEST、GAS、Cloud Run、Session、部署、權限、個資、秘密或增加費用；未達標且未獲使用者確認不重新設計。個人lily4318連線。每次先查 main commit 及完整 tree，固定commit讀取，變動七核心與V2規約重新核對；已驗證同SHA可重用。每次create新trace前重查main和tree，head變則重算，不覆寫；既有檔更新必用最新blob SHA。寫入不明先查遠端；寫後核對新commit、tree/blob SHA及全文一致。研究與修復分開計量。兩輪零成果須實測改路徑，3h優先排障、6h同阻塞架構審查；保留具體階段/錯誤/替代路徑。不要只確認工具或產出報告。"
+  },
+  "verified": {
+    "coverage": 51,
+    "total": 186,
+    "remaining": 135,
+    "certified_rounds_added": 0,
+    "shards": [
+      "fac7a0b6784d89cf08f8414e41fe523cf663643d",
+      "98c991a7473f4fe740575ac93c27166728c1d05b"
+    ],
+    "phase_code": "5c932b8e4901a4cf79d69390fc0f4c84960fb400",
+    "phase_tests": 10
+  },
+  "observed_failure": "Code Mode exceeded the maximum number of tool calls during combined code-write and index batch; checked remote no second shard; split plan/write/verify succeeded",
+  "next": {
+    "index": "recompute queue from current SHA, scan max 5",
+    "research": "save candidate evidence first, then dedup/validate",
+    "scheduled_verification": "pending"
+  },
+  "limitations": "Tool-side fixed functions still require agent invocation; no independent executable runtime or hard scheduler enforcement proven; no real concurrency test or R1–R10 certification."
+}
