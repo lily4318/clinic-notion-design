@@ -1,0 +1,135 @@
+{
+  "trace": "MANUAL-20261209-V3-2-NOVELTY-01",
+  "kind": "bounded_historical_novelty_review",
+  "baseline_main": "a00135f74f5c98ffddf7852b47e27592b9fab8b5",
+  "coverage": 61,
+  "total": 186,
+  "reviewed_historical": [
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261121-1841-api-request-limits.md",
+      "sha": "4f39a1eda3d96f7e0aea8e7bb620c72217d2290b"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261122-0937-api-request-limits.md",
+      "sha": "c1edc72844a3c35aa518147bb35ff51bf78291c9"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-0737-api-limits-block-creation.md",
+      "sha": "cd478df2163085a1ca290db725231a746f0652ed"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-1138-api-status-codes-retry-safety.md",
+      "sha": "a54463c06e7789f5db1622595a70070adee4fa8e"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-1943-request-limits-503-committed-ids.md",
+      "sha": "403b69fb6634ff4ae1f105428fc0c2dbb0b750f1"
+    }
+  ],
+  "compared_v2_snapshot": [
+    {
+      "path": "docs/notion/research/v2/events/auto-20261207-2040-status-codes.md",
+      "sha": "e9fdab74e0ddd9f2a62c0b875d4f18596cfe4c38",
+      "canonical": "notion-api:status-codes"
+    },
+    {
+      "path": "docs/notion/research/v2/events/auto-20261208-0341-status-codes.md",
+      "sha": "7da71f58f81f04c09f1abbccf329c8824cd8824d",
+      "canonical": "notion-api:status-codes"
+    },
+    {
+      "path": "docs/notion/research/v2/events/manual-20261207-2151-status-codes-pilot.md",
+      "sha": "d0ca6c57d05636c0f389873c66ce283f194bd859",
+      "canonical": "notion-api:status-codes"
+    },
+    {
+      "path": "docs/notion/research/v2/events/manual-20261207-request-limits.md",
+      "sha": "9d185c2c3a6ac72dc5a6a8f947a9f4f58a7bccce",
+      "canonical": "notion-api:request-limits"
+    },
+    {
+      "path": "docs/notion/research/v2/events/manual-20261207-supervisor-status-codes-resume-01.md",
+      "sha": "552590a43f9c513d60954c2f3a5e370333cff377",
+      "canonical": "notion-api:status-codes"
+    },
+    {
+      "path": "docs/notion/research/v2/events/manual-20261209-0742-status-codes.md",
+      "sha": "805115eab7ea3be6e0480f140b4e7cfb9096c720",
+      "canonical": "notion-api:status-codes"
+    }
+  ],
+  "source_identity": [
+    {
+      "canonical": "notion-api:status-codes",
+      "url": "https://developers.notion.com/reference/status-codes",
+      "known_alias": "https://developers.notion.com/reference/errors",
+      "historical_evidence": {
+        "path": "docs/notion/research/notion-deep-study-auto-20261123-1138-api-status-codes-retry-safety.md",
+        "sha": "a54463c06e7789f5db1622595a70070adee4fa8e"
+      },
+      "status": "KNOWN_SOURCE_NOT_NEW"
+    },
+    {
+      "canonical": "notion-api:request-limits",
+      "url": "https://developers.notion.com/reference/request-limits",
+      "historical_evidence": [
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261121-1841-api-request-limits.md",
+          "sha": "4f39a1eda3d96f7e0aea8e7bb620c72217d2290b"
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261122-0937-api-request-limits.md",
+          "sha": "c1edc72844a3c35aa518147bb35ff51bf78291c9"
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261123-0737-api-limits-block-creation.md",
+          "sha": "cd478df2163085a1ca290db725231a746f0652ed"
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261123-1943-request-limits-503-committed-ids.md",
+          "sha": "403b69fb6634ff4ae1f105428fc0c2dbb0b750f1"
+        }
+      ],
+      "status": "KNOWN_SOURCE_NOT_NEW"
+    }
+  ],
+  "review": {
+    "event": {
+      "path": "docs/notion/research/v2/events/manual-20261209-0742-status-codes.md",
+      "sha": "805115eab7ea3be6e0480f140b4e7cfb9096c720"
+    },
+    "findings": [
+      {
+        "candidate": "200 success not proof of application invariant",
+        "match": "docs/notion/research/notion-deep-study-auto-20261123-1138-api-status-codes-retry-safety.md",
+        "prior": "Verified points #8: 200 means processed, not every paginated related record or clinic business rule verified; falsification #7",
+        "decision": "OVERLAPPING_PRINCIPLE; wrong plan period scenario may be distinct application, but does not by itself demonstrate new mechanism; no novelty acceptance"
+      },
+      {
+        "candidate": "403 block quota mistaken for permission",
+        "match": [
+          "docs/notion/research/notion-deep-study-auto-20261121-1841-api-request-limits.md",
+          "docs/notion/research/notion-deep-study-auto-20261123-0737-api-limits-block-creation.md",
+          "docs/notion/research/notion-deep-study-auto-20261123-1138-api-status-codes-retry-safety.md"
+        ],
+        "prior": "AUTO-107 falsification #6; AUTO-143 #4; AUTO-147 #2",
+        "decision": "OVERLAP; proposed revocation action needs independently distinct falsification rationale"
+      },
+      {
+        "candidate": "529 overload across shared workers",
+        "match": [
+          "docs/notion/research/notion-deep-study-auto-20261121-1841-api-request-limits.md",
+          "docs/notion/research/notion-deep-study-auto-20261122-0937-api-request-limits.md",
+          "docs/notion/research/notion-deep-study-auto-20261123-1138-api-status-codes-retry-safety.md",
+          "docs/notion/research/notion-deep-study-auto-20261123-1943-request-limits-503-committed-ids.md"
+        ],
+        "prior": "AUTO-107 #1,#2; AUTO-122 #1,#2; AUTO-147 #5; AUTO-155 #6",
+        "decision": "OVERLAP / scope unverified; no novelty acceptance"
+      }
+    ]
+  },
+  "decision": "PENDING_DEDUP_AND_NOVELTY; prioritize distinct source or distinct independently justified research question; no candidate automatically promoted",
+  "new_source_count": 0,
+  "certified_rounds_added": 0,
+  "limitations": "Only five filename-matched historical files were read in this bounded review, not all 186 or all semantically related files; V2 comparison based on current SHA-matched triage and prior full readings in this conversation; no fresh external original read or live testing."
+}
