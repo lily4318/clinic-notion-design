@@ -1,0 +1,61 @@
+{
+  "trace": "supervision-20261211-auto160-163",
+  "baseline_main": "c78e312e34ee93ffd6c8cd5f253cc07ac9f8c8f3",
+  "kind": "historical_index_only",
+  "coverage_before": 72,
+  "coverage_after_expected": 75,
+  "total": 186,
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261124-0036-retrieve-page-markdown.md",
+      "sha": "974e6c19e9821d880eb88d18d09419587f3723cb",
+      "urls": [
+        "https://developers.notion.com/reference/retrieve-page-markdown"
+      ],
+      "normalized_urls": [
+        "https://developers.notion.com/reference/retrieve-page-markdown"
+      ],
+      "title": "AUTO-160｜Retrieve a page as markdown：完整性與未知區塊風險（2026-11-24 00:36 Asia/Taipei）",
+      "reading_metadata": [
+        "部分閱讀1；完整深讀0；待驗反例8；unknown IDs 與截斷、權限、型別須區分",
+        "全域語義去重未完成；正式認列0"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261124-0142-update-page-markdown.md",
+      "sha": "9067632f4953a6c9047a84382087055a4f900f40",
+      "urls": [
+        "https://developers.notion.com/reference/update-page-markdown"
+      ],
+      "normalized_urls": [
+        "https://developers.notion.com/reference/update-page-markdown"
+      ],
+      "title": "AUTO-161｜Notion Markdown 更新 API：部分閱讀與反例研究",
+      "reading_metadata": [
+        "部分閱讀1；完整深讀0；待驗反例8；202 非同步與 warnings 不等於完整更新",
+        "全域語義去重未完成；正式認列0"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261124-0337-list-data-source-templates.md",
+      "sha": "8ad75661e8815318dcec672a4029956a3b636029",
+      "urls": [
+        "https://developers.notion.com/reference/list-data-source-templates"
+      ],
+      "normalized_urls": [
+        "https://developers.notion.com/reference/list-data-source-templates"
+      ],
+      "title": "AUTO-163｜List data source templates｜2026-11-24 03:37 Asia/Taipei",
+      "reading_metadata": [
+        "部分閱讀1；完整深讀0；待驗反例8；分頁、名稱篩選及可見性不等於完整清冊",
+        "全域語義去重未完成；正式認列0"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "Three historical documents read in full. Three distinct canonical endpoint URLs within batch; shared risk themes are not evidence of global novelty. No original-source full reading credited.",
+  "next": "Merge shard incrementally; continue next unindexed historical file."
+}
