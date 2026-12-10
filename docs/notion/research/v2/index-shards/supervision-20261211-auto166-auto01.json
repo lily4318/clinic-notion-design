@@ -1,0 +1,50 @@
+{
+  "trace": "supervision-20261211-auto166-auto01",
+  "baseline_main": "83e8b868e9fb5a80b9c18416f5e83eb55eb0952f",
+  "kind": "historical_index_only",
+  "coverage_before": 77,
+  "coverage_after_expected": 79,
+  "total": 186,
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261124-0640-query-data-source-cap-and-archive.md",
+      "sha": "78f42249ceb7af4bd5bf71efb4b98e92e8849ab3",
+      "title": "AUTO-166｜Query a data source 大型結果截斷與歸檔範圍複讀",
+      "urls": [
+        "https://developers.notion.com/reference/query-a-data-source"
+      ],
+      "normalized_urls": [
+        "https://developers.notion.com/reference/query-a-data-source"
+      ],
+      "reading_metadata": [
+        "歷史部分複讀1，完整深讀0，待驗反例8",
+        "歷史明載 AUTO-124 同 canonical URL，新增唯一來源0",
+        "10,000筆上限及 request_status、archive_status、filter_properties、Relation 計算限制；非本輪官方原文驗證"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-01-2026-10-25.md",
+      "sha": "aa3ef6a53a81d852d64aedaf3f5ba2497ae35e93",
+      "title": "Notion 深度學習｜排程獨立研究批次 AUTO-01",
+      "urls": [
+        "https://www.notion.com/help/forms",
+        "https://www.notion.com/help/boards",
+        "https://www.notion.com/nl/help/guides/verify-knowledge-your-teammates-can-trust-with-page-verification"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/forms",
+        "https://www.notion.com/help/boards",
+        "https://www.notion.com/help/guides/verify-knowledge-your-teammates-can-trust-with-page-verification"
+      ],
+      "reading_metadata": [
+        "歷史記載三篇文字主節閱讀及反例分析，媒體未完整核驗，嚴格深讀0",
+        "表單複製可能保留原回應目的地；Board拖曳可能改業務資料；知識驗證標章不證明公式正確",
+        "語系正規化為候選，未獨立驗證同文"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "Both historical documents read in full; local duplicate evidence from AUTO-166 historical record only; no global semantic certification. Next: automation-run-02."
+}
