@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-10",
+  "baseline": "9bc9c0f2071595d12dfba143e644e0da75f535f0",
+  "inputs": {
+    "v2/events/auto-20261210-1742-emoji-icon.md": "db0969b8567e48112626b9ea8de7edcb59e0579a",
+    "notion-deep-study-auto-20261122-0844-evidence-reconciliation.md": "576332de465d5778c0e53e3282be5740e688d19e",
+    "notion-deep-study-auto-20261123-1343-update-page-array-replacement.md": "56ec42729ce249a9796aac164264e0c8ed5959c0",
+    "notion-deep-study-auto-20261123-2036-update-block-field-replacement.md": "13f96b8f6d4c26b47f1ad5f3fe19bf81cafe0eb1",
+    "v2/protocol.md": "eecdbd9d3ed604cb1c91b247c759f30f76c710b9"
+  },
+  "status": "LOCAL_DIFFERENCE_PENDING_GLOBAL_DEDUP",
+  "candidate": "External built-in icon URL may read back as native icon; raw JSON equality can trigger false drift and repeated writes.",
+  "comparisons": [
+    {
+      "id": "AUTO-121",
+      "evidence": "A missing exact URL does not establish novelty",
+      "overlap": "Canonical equivalence as general audit principle",
+      "difference": "Source identity audit, not API object normalization or write/read drift"
+    },
+    {
+      "id": "AUTO-149",
+      "evidence": "陣列型屬性以提交的整個陣列取代原陣列",
+      "overlap": "PATCH readback and verification",
+      "difference": "Actual data loss from replacement, not semantically equivalent response with different shape"
+    },
+    {
+      "id": "AUTO-156",
+      "evidence": "已提交的欄位值整體取代",
+      "overlap": "Readback and update contract",
+      "difference": "Replacement and downstream correctness, not documented icon conversion"
+    }
+  ],
+  "boundary": "Only documented built-in icon conversion; unrelated external URLs must remain external. Candidate event remains PARTIAL; original source not reread in this run; no live or synthetic test executed.",
+  "formalRoundsAdded": 0,
+  "globalDedup": false,
+  "independentAcceptance": false,
+  "blockerFunctionsExecuted": false,
+  "limitations": "Seven core and triage recomputation not completed; three historical documents read in full, bounded comparison only."
+}
