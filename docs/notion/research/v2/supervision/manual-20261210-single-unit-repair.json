@@ -1,0 +1,54 @@
+{
+  "kind": "execution_repair_and_rollback",
+  "scope": "research only; no production redesign",
+  "prior_automation_settings": [
+    {
+      "id": "6addb26ab59c81919acd44ffd2b5f188",
+      "title": "Notion 深度學習續作",
+      "prompt": "【研究端】【V3.3 直接交付｜禁止以FETCH或completed結束】第一個動作直接實際呼叫GitHub fetch（個人lily4318連線），不要先列工具或寫進度報告；工具端用 const link_id=\"link_6af4523b429c8191a208fbfa3b1bac4c\",base=\"https://api.github.com/repos/lily4318/clinic-notion-design\"; const get=async p=>JSON.parse((await tools.mcp__GitHub__fetch({url:base+p,link_id})).result.content); const c=await get(\"/commits/main\"),t=await get(\"/git/trees/main?recursive=1\"); text({head:c.sha,truncated:t.truncated}); 。如果工具環境不同，僅找精確fetch schema一次並立即呼叫。禁止把上列程式當文字回覆。接著直接 fetch_file 固定commit讀取本輪必要檔，核對七核心及V2規約SHA，已驗證相同SHA重用、變動全讀；每次最多5份，工具端提取必要內容。讀 docs/notion/research/v2/supervision/manual-20261209-repair-v3-3-request-limits-review.json（已實測審查及舊prompt回退備份）、coverage-cache-active.json、incremental-control-v3-1-20261209.js、continuation-control-v3-2-20261209.js，按需要分批，與最新tree核對，禁止反覆全量重讀。把一次最小實質交付放在所有廣泛診斷與最終回覆之前；讀完證據即寫獨立新trace，寫前重新取得main及tree並核對相關輸入SHA/未占用路徑；create_file 新檔，已有檔須最新blob SHA條件更新；並行變動重算或合併非重複增量，禁止盲重送或覆寫，結果不明先查遠端。寫後重新取得commit、tree與固定commit fetch_file，比對blob SHA與全文相等；未驗證不得稱已保存。每輪優先完成一筆小單元，而非規劃多個未完成單元。若具體工具失敗，實際嘗試安全替代路徑；先保存已有真實證據並回讀，若連保存也不可行，報告確切失敗呼叫/錯誤/替代結果；沒有實際呼叫不稱工具故障，不以僅FETCH或completed冒充成果。兩輪零成果改策略，3h優先排障，6h同阻塞架構審查。維持原核准V2規約 docs/notion/research/v2/protocol.md：10,000篇真實去重來源×各10次獨立完整原文閱讀及全新反例；未完整、未全域語義去重、未獨立驗收不得認列；分開歷史索引、候選審查與研究成果。手動與自動互不等待，不新增重複任務；只准GitHub研究檔及原排程指令，不改Notion正式/TEST、GAS、Cloud Run、Session、部署、權限、個資、秘密或增加費用；未達標且未獲使用者確認不重新設計。\n實際單元：用最新tree核對research-triage-v3-1-20261209.json及新增/變動events，舊SHA重用；目前七筆候選須重算。Status codes五筆、Request limits一筆已發現重疊，不重複產生同類候選。選一個可讀短來源完整讀取所有實質正文/表格/媒體，或針對尚未審查候選實際比對1–3份相關歷史文件，逐項保留原文依據及重疊/差異。新閱讀立刻保存獨立events檔（PARTIAL或FULL_TEXT_PENDING_DEDUP）；候選新穎性/別名審查保存獨立supervision紀錄。依promotionBlockers及evidenceBlockers檢核，空陣列也不等於通過，不倒填R1–R10或重複計數。完成遠端回讀後才回報commit、實際閱讀、正式輪次、待核、缺口及下一步。",
+      "schedule": "BEGIN:VEVENT\nDTSTART:20261025T074026Z\nRRULE:FREQ=HOURLY\nEND:VEVENT",
+      "enabled": true,
+      "latest_run": "645caa2b-c8c0-8331-af69-9a700da08aa9",
+      "latest_actual_result": "本輪已實際讀取 GitHub 最新 main commit `05dfebea6187c6982952a7cddf0d1a29aac441f4`，完整檔案樹未截斷，並固定 commit 讀取五份研究控制及審查文件。\n\n確認一項具體問題：目前候選清冊僅包含六筆早期研究事件，但遠端已有十一筆事件，尚有五筆需要納入增量重算。現有 continuation-control 已提供 eventState 與 evidenceBlockers 函數，因此不需要重新設計控制架構，應優先實際執行既有函數並保存增量結果。\n\n本輪未完成新研究事件或獨立審查紀錄寫入，也未執行控制函數及遠端回讀驗證。新增已驗證實質交付：0；新增正式合格輪次：0。\n\n實際 GitHub 讀取成功，沒有工具故障證據。執行阻塞仍未解除，七核心完整核驗及策略修正亦未完成。未修改 GitHub、原排程、研究規約或正式系統，不認列研究進度。"
+    },
+    {
+      "id": "Automation_720b26acd9a88191ba0717fe6e67ded1",
+      "title": "研究監督與自主優化",
+      "prompt": "【監督端】【V3.3 直接交付｜禁止以FETCH或completed結束】第一個動作直接實際呼叫GitHub fetch（個人lily4318連線），不要先列工具或寫進度報告；工具端用 const link_id=\"link_6af4523b429c8191a208fbfa3b1bac4c\",base=\"https://api.github.com/repos/lily4318/clinic-notion-design\"; const get=async p=>JSON.parse((await tools.mcp__GitHub__fetch({url:base+p,link_id})).result.content); const c=await get(\"/commits/main\"),t=await get(\"/git/trees/main?recursive=1\"); text({head:c.sha,truncated:t.truncated}); 。如果工具環境不同，僅找精確fetch schema一次並立即呼叫。禁止把上列程式當文字回覆。接著直接 fetch_file 固定commit讀取本輪必要檔，核對七核心及V2規約SHA，已驗證相同SHA重用、變動全讀；每次最多5份，工具端提取必要內容。讀 docs/notion/research/v2/supervision/manual-20261209-repair-v3-3-request-limits-review.json（已實測審查及舊prompt回退備份）、coverage-cache-active.json、incremental-control-v3-1-20261209.js、continuation-control-v3-2-20261209.js，按需要分批，與最新tree核對，禁止反覆全量重讀。把一次最小實質交付放在所有廣泛診斷與最終回覆之前；讀完證據即寫獨立新trace，寫前重新取得main及tree並核對相關輸入SHA/未占用路徑；create_file 新檔，已有檔須最新blob SHA條件更新；並行變動重算或合併非重複增量，禁止盲重送或覆寫，結果不明先查遠端。寫後重新取得commit、tree與固定commit fetch_file，比對blob SHA與全文相等；未驗證不得稱已保存。每輪優先完成一筆小單元，而非規劃多個未完成單元。若具體工具失敗，實際嘗試安全替代路徑；先保存已有真實證據並回讀，若連保存也不可行，報告確切失敗呼叫/錯誤/替代結果；沒有實際呼叫不稱工具故障，不以僅FETCH或completed冒充成果。兩輪零成果改策略，3h優先排障，6h同阻塞架構審查。維持原核准V2規約 docs/notion/research/v2/protocol.md：10,000篇真實去重來源×各10次獨立完整原文閱讀及全新反例；未完整、未全域語義去重、未獨立驗收不得認列；分開歷史索引、候選審查與研究成果。手動與自動互不等待，不新增重複任務；只准GitHub研究檔及原排程指令，不改Notion正式/TEST、GAS、Cloud Run、Session、部署、權限、個資、秘密或增加費用；未達標且未獲使用者確認不重新設計。\n實際單元：先以coverageState對最新tree重算active cache，只讀變動/新增shard；unloaded清零後選下一批1–5份未掃描歷史文件，完整讀取、擷取URL與閱讀證據，以已核准normalized_urls overlay修正候選，未知別名保留，寫獨立index-shards檔並回讀。用最新SHA條件更新active cache；如果快取更新未完成，下輪從新shard自動補入，不重掃。當索引已全覆蓋，改做實際語義去重或獨立驗收候選，不把SHA覆蓋當語義去重。先交付再peek兩排程最近紀錄（研究任務6addb26ab59c81919acd44ffd2b5f188），核對自動端真實遠端commit/trace/全文，分辨手動與自動復原。若未交付確切記階段和錯誤並實測替代，不只修改prompt。每輪報告核實commit、覆蓋、正式認列、最後實質進展與尚未解除問題。",
+      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Asia/Taipei:20261207T221000\nRRULE:FREQ=HOURLY\nEND:VEVENT",
+      "enabled": true,
+      "latest_run": "1345c337-1124-8321-9eab-d1618547ed00",
+      "latest_actual_result": "本輪最低實質交付驗收未通過。已實際取得 GitHub 最新 main 與完整 tree，確認 AUTO-156 尚未出現對應名稱的索引 shard，但尚未完成全文讀取、索引寫入及回讀驗證。\n\n| 核驗項目 | 本輪結果 |\n|---|---|\n| 最新 main | `05dfebea6187c6982952a7cddf0d1a29aac441f4` |\n| Tree 完整性 | 未截斷 |\n| Active cache SHA | `34f73b1c43199bdd423f16ff7f71096b8830453f` |\n| 最近已報告歷史索引覆蓋 | 68/186（36.56%） |\n| 本輪覆蓋重新核算 | 未完成 |\n| 本輪新增已驗證索引 | 0 |\n| 本輪新增正式研究認列 | 0 |\n\n[查看本輪核實的 GitHub commit](https://github.com/lily4318/clinic-notion-design/commit/05dfebea6187c6982952a7cddf0d1a29aac441f4)\n\n**核心阻塞仍未解除。** 本輪實際 fetch 成功，亦取得固定版本讀取、新檔建立及條件更新的操作規格，但未執行後續讀寫。沒有收到工具錯誤，不能將此次未交付歸因於 GitHub 故障。\n\n目前已符合連續零成果的策略調整條件，但尚未實際完成策略調整、替代路徑測試、長期阻塞架構審查及雙排程獨立驗證。\n\n本輪未修改遠端檔案、排程指令、研究規約或正式系統。監督排程仍保留，未認列任何新增研究成果或阻塞修復成效。"
+    }
+  ],
+  "manual_pilot": {
+    "commit": "a24ecd3ff5780eae721af31578ec10761a3fa349",
+    "blob": "700f6137fda5dc66001585f7e3c82862e096e335",
+    "path": "docs/notion/research/v2/index-shards/manual-single-unit-13f96b8f6d4c.json",
+    "verified": true,
+    "autonomous_trial_count": 0
+  },
+  "cache": {
+    "commit": "611d711de4e62d3c3bc96dca061dd2bc0fb30b34",
+    "blob": "08f2548d7d2cc11aea8310d9a919c159c46b8e8b",
+    "coverage": 69,
+    "total": 186
+  },
+  "controller": {
+    "commit": "4695c6e49d4c7d52f518f238f04132acc4d41601",
+    "blob": "468cd022f59a942c824a1ea1705954140f398add",
+    "tests_passed": 12,
+    "tests_total": 12,
+    "live_plan_verified": true
+  },
+  "limitations": [
+    "Pure positive/negative tests and manual live pilot are not scheduled autonomous runs.",
+    "Scheduled tool environment and actual consecutive paired execution not yet verified.",
+    "No formal V2 reading credit."
+  ],
+  "trial": {
+    "required_consecutive_distinct_research_runs": 3,
+    "independent_review_required": true,
+    "accepted": 0
+  }
+}
