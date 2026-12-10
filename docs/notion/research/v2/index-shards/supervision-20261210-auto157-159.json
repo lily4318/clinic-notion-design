@@ -1,0 +1,62 @@
+{
+  "trace": "supervision-20261210-auto157-159",
+  "kind": "historical_index_only",
+  "baseline_main": "c3aafb269a15e1fffb485f33ac0e63c0ef256501",
+  "coverage_before": 69,
+  "coverage_after_expected": 72,
+  "total": 186,
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-2136-move-page-parent-type.md",
+      "sha": "b4c61c6ee726215fb9bc2c8e394ef1948c71689c",
+      "urls": [
+        "https://developers.notion.com/reference/move-page"
+      ],
+      "normalized_urls": [
+        "https://developers.notion.com/reference/move-page"
+      ],
+      "title": "AUTO-157｜Move a page",
+      "reading_metadata": [
+        "針對性部分閱讀1；完整深讀0；待驗反例8",
+        "父層型別、單來源相容例外及搬移後業務關聯不可推定"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-2243-delete-block-trash-semantics.md",
+      "sha": "9175fe1ab14ce22c6c9853c3ec733c9a56a8b702",
+      "urls": [
+        "https://developers.notion.com/reference/delete-a-block"
+      ],
+      "normalized_urls": [
+        "https://developers.notion.com/reference/delete-a-block"
+      ],
+      "title": "AUTO-158｜Delete a block",
+      "reading_metadata": [
+        "部分閱讀1；完整深讀0；待驗反例8",
+        "Trash 可復原不等於永久刪除"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-2344-block-children-partial-tree.md",
+      "sha": "c71e34b424166cc18d2cc1b45f2059d8495f9b89",
+      "urls": [
+        "https://developers.notion.com/reference/get-block-children"
+      ],
+      "normalized_urls": [
+        "https://developers.notion.com/reference/get-block-children"
+      ],
+      "title": "AUTO-159｜Retrieve block children",
+      "reading_metadata": [
+        "部分複讀1；完整深讀0；待驗反例8",
+        "歷史文件明載與 AUTO-117 同 canonical URL；非新來源",
+        "直接子層與分頁不等於完整樹"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "Three historical documents read in full; original external sources were historically partial reads. AUTO-159 explicitly duplicates AUTO-117 canonical URL; global semantic dedup remains pending.",
+  "next": "Merge shard into active cache; continue next unindexed historical documents."
+}
