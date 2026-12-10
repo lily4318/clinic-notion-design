@@ -1,0 +1,28 @@
+{
+  "trace": "supervision-20261210-auto154",
+  "baseline_main": "1975bc7c13d518c0b21bc01527e21ac906dcf471",
+  "kind": "historical_index_only",
+  "coverage_before": 67,
+  "coverage_after_expected": 68,
+  "total": 186,
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-1842-workspace-block-limits.md",
+      "sha": "15e0460852e6ae05d79b5311ccf7576bd1525087",
+      "urls": [
+        "https://developers.notion.com/reference/workspace-block-limits"
+      ],
+      "normalized_urls": [
+        "https://developers.notion.com/reference/workspace-block-limits"
+      ],
+      "title": "AUTO-154｜Notion Free workspace block limit 與背景模板部分成功風險",
+      "reading_metadata": [
+        "歷史記載部分閱讀1、嚴格完整深讀0、待驗反例8",
+        "全歷史語義去重未完成；唯一新增0"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "Historical file read in full. URL retained as stated canonical candidate; no alias merge or semantic certification; overlay review incomplete."
+}
