@@ -1,0 +1,44 @@
+{
+  "trace": "supervision-20261211-auto164-165",
+  "baseline_main": "53c4ea8a68bd484a02bc6906a74ef37df163e23c",
+  "kind": "historical_index_only",
+  "coverage_before": 75,
+  "coverage_after_expected": 77,
+  "total": 186,
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261124-0436-retrieve-data-source-schema-permissions.md",
+      "sha": "5879415dc8d9f95df3725d639789d7a7fa850a20",
+      "urls": [
+        "https://developers.notion.com/reference/retrieve-a-data-source"
+      ],
+      "normalized_urls": [
+        "https://developers.notion.com/reference/retrieve-a-data-source"
+      ],
+      "title": "AUTO-164｜Retrieve a data source",
+      "reading_metadata": [
+        "Historical targeted partial reading L323–358 and 560–655; eight untested scenarios; strict rounds 0",
+        "Schema may omit relation properties if target database not shared; 404 does not establish deletion"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261124-0539-sort-data-source-entries.md",
+      "sha": "9c1dcdfb760712c2afc6a871110db8347eb23d8b",
+      "urls": [
+        "https://developers.notion.com/reference/sort-data-source-entries"
+      ],
+      "normalized_urls": [
+        "https://developers.notion.com/reference/sort-data-source-entries"
+      ],
+      "title": "AUTO-165｜Sort data source entries",
+      "reading_metadata": [
+        "Historical targeted partial reading L109–157; eight untested scenarios; FULL_R1=0",
+        "Sort precedence documented; stable ties and concurrent pagination snapshot not guaranteed by cited document"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "Both historical files read in full; official originals not independently reread. No global semantic dedup or new formal knowledge credit. Next: remaining unindexed history."
+}
