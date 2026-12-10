@@ -1,0 +1,49 @@
+{
+  "trace": "AUTO-20261210-1544-FILE-OBJECT-LOCAL-REVIEW",
+  "baseline": "7a742dc5f1452a5bba590cc65b4f26023d3eff80",
+  "prewrite": "7a742dc5f1452a5bba590cc65b4f26023d3eff80",
+  "inputs": {
+    "v2/events/auto-20261210-0840-file-object.md": "269f36ef11fe08278d032d2808383c776c05cf40",
+    "notion-deep-study-auto-20261121-2240-retrieve-block.md": "0722161ef0186d088e573558e5b32b35deb2d253",
+    "notion-deep-study-auto-20261122-1438-retrieve-block.md": "2bfb1424fd2f952b3ad8309aeb1bc1eab73db801",
+    "notion-deep-study-auto-20261123-2344-block-children-partial-tree.md": "c71e34b424166cc18d2cc1b45f2059d8495f9b89",
+    "v2/protocol.md": "eecdbd9d3ed604cb1c91b247c759f30f76c710b9"
+  },
+  "review": [
+    {
+      "source": "AUTO-111",
+      "evidence": "回應可能有多種 Block 類型，包括 synced block、child database、table、image、file 等",
+      "overlap": "file subtype handling and completeness",
+      "difference": "No URL expiry or deferred retry mechanism in this record."
+    },
+    {
+      "source": "AUTO-127",
+      "evidence": "讀取部分區塊失敗仍標記整頁備份 PASS",
+      "overlap": "partial backup failure and false completeness",
+      "difference": "No distinction between stale hosted URL and stable resource locator."
+    },
+    {
+      "source": "AUTO-159",
+      "evidence": "Concurrent editing between cursor requests yields potentially inconsistent inventory",
+      "overlap": "time-dependent retrieval and completeness",
+      "difference": "Pagination consistency differs from expiring attachment URL; no stale URL retry in this record."
+    }
+  ],
+  "candidateEvidence": "File object event lines 67–95 as recorded: temporary hosted URLs and expiry_time; prior event remains PARTIAL; original not reread this run.",
+  "decision": "LOCAL_DIFFERENCE_PENDING_GLOBAL_DEDUP",
+  "hypothesis": "Deferred worker retries expired hosted URL despite attachment still existing; refresh metadata via stable locator. Do not generalize to external URLs.",
+  "blockers": [
+    "FULL_ORIGINAL",
+    "HISTORICAL_COVERAGE",
+    "SEMANTIC_DEDUP",
+    "NOVELTY",
+    "INDEPENDENT_READ",
+    "SLOT",
+    "INDEPENDENT_ACCEPTANCE",
+    "CONTROL_FUNCTIONS_NOT_EXECUTED"
+  ],
+  "formalRounds": 0,
+  "slot": null,
+  "tests": 0,
+  "scope": "research only; three historical records read in full; no original reread or live tests; no global novelty claim"
+}
