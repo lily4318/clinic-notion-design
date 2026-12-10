@@ -50,5 +50,27 @@
     "required_consecutive_distinct_research_runs": 3,
     "independent_review_required": true,
     "accepted": 0
+  },
+  "simplification_rollback": {
+    "approved": "2026-12-10 使用者同意減法重構",
+    "previous_protocol_commit": "6ef3995725ef0889cfb7a25239f7082327aa85ac",
+    "previous_protocol_sha": "eecdbd9d3ed604cb1c91b247c759f30f76c710b9",
+    "settings": [
+      {
+        "id": "6addb26ab59c81919acd44ffd2b5f188",
+        "title": "Notion 深度學習續作",
+        "prompt": "【單文件工程實測期｜使用者2026-12-10核准】沿用V2 protocol.md與V3.3安全限制；只准個人lily4318/clinic-notion-design研究檔及原排程，不改Notion正式/TEST、GAS、Cloud Run、Session、部署、權限、個資、秘密、費用；10,000篇×10次獨立完整原文閱讀、新反例、全域語義去重及獨立驗收標準不變。歷史索引正式輪次一律0。不要重做已持久化的文件。使用已人工實測、固定commit與blob的可執行控制器，不再重新發明流程。每個階段單獨呼叫工具執行以下實際JS，phase及arg替換為指定值；不得僅列工具或把程式當文字：\nconst link_id=\"link_6af4523b429c8191a208fbfa3b1bac4c\",repository_full_name=\"lily4318/clinic-notion-design\",path=\"docs/notion/research/v2/supervision/single-unit-state-machine-20261210.js\",ref=\"4695c6e49d4c7d52f518f238f04132acc4d41601\";const f=(await tools.mcp__GitHub__fetch_file({link_id,repository_full_name,path,ref})).result;if(f.sha!==\"468cd022f59a942c824a1ea1705954140f398add\")throw Error(\"CONTROLLER_SHA_MISMATCH\");const run=(0,eval)(f.content);text(await run(phase,arg,tools));\n只執行此經驗證的固定版本；不可eval其他遠端程式。每階段最多5份文件；控制器自行取最新main與固定tree、SHA核對、create-only與全文驗證。遇CORE_REVIEW_REQUIRED實讀變動核心、記錄差異並由監督端核對後修復固定快照，禁止繞過；寫入不明先查遠端、禁止盲重送。具體失敗保留階段/錯誤/替代結果，不把completed當成果。兩輪零成果改策略，3h優先排障，6h同阻塞架構審查。手動結果不計自主三輪。\n【研究端】每輪先實際執行 phase=\"plan\",arg={}；得到INDEX立即用獨立工具呼叫 phase=\"index\",arg=原樣完整plan結果（不再規劃第二份）。VERIFIED才代表本輪索引交付，保留實際commit/blob/source；隨後另呼叫phase=\"cache\",arg={}。若cache未完成，下一輪plan依新shard增量恢復，不重掃。若REPLAN立即重算一次；若CACHE_SYNCED等非INDEX狀態，安全接續plan一次；若仍受阻則不冒稱成功。無論cache結果，已VERIFIED索引的最終回覆必須有單獨一行 SINGLE_UNIT_RECEIPT 加空格再接原樣完整index工具JSON（不加反引號、不編造）。沒有VERIFIED禁止輸出成功receipt。每輪最多一份新增歷史文件；HISTORY_COMPLETE才進實際語義去重，保持V2。三輪研究端連續自主交付且監督獨立驗收以前不恢復原吞吐；監督證實三輪後，保留控制器與驗收閘門，依原V2研究分工逐步恢復，不回退舊的提前結束模式。",
+        "schedule": "BEGIN:VEVENT\nDTSTART:20261025T074026Z\nRRULE:FREQ=HOURLY\nEND:VEVENT",
+        "enabled": true
+      },
+      {
+        "id": "Automation_720b26acd9a88191ba0717fe6e67ded1",
+        "title": "研究監督與自主優化",
+        "prompt": "【單文件工程實測期｜使用者2026-12-10核准】沿用V2 protocol.md與V3.3安全限制；只准個人lily4318/clinic-notion-design研究檔及原排程，不改Notion正式/TEST、GAS、Cloud Run、Session、部署、權限、個資、秘密、費用；10,000篇×10次獨立完整原文閱讀、新反例、全域語義去重及獨立驗收標準不變。歷史索引正式輪次一律0。不要重做已持久化的文件。使用已人工實測、固定commit與blob的可執行控制器，不再重新發明流程。每個階段單獨呼叫工具執行以下實際JS，phase及arg替換為指定值；不得僅列工具或把程式當文字：\nconst link_id=\"link_6af4523b429c8191a208fbfa3b1bac4c\",repository_full_name=\"lily4318/clinic-notion-design\",path=\"docs/notion/research/v2/supervision/single-unit-state-machine-20261210.js\",ref=\"4695c6e49d4c7d52f518f238f04132acc4d41601\";const f=(await tools.mcp__GitHub__fetch_file({link_id,repository_full_name,path,ref})).result;if(f.sha!==\"468cd022f59a942c824a1ea1705954140f398add\")throw Error(\"CONTROLLER_SHA_MISMATCH\");const run=(0,eval)(f.content);text(await run(phase,arg,tools));\n只執行此經驗證的固定版本；不可eval其他遠端程式。每階段最多5份文件；控制器自行取最新main與固定tree、SHA核對、create-only與全文驗證。遇CORE_REVIEW_REQUIRED實讀變動核心、記錄差異並由監督端核對後修復固定快照，禁止繞過；寫入不明先查遠端、禁止盲重送。具體失敗保留階段/錯誤/替代結果，不把completed當成果。兩輪零成果改策略，3h優先排障，6h同阻塞架構審查。手動結果不計自主三輪。\n【監督端】每輪先實際執行phase=\"review\",arg={}，從研究排程最新真實run及receipt獨立回讀原歷史文件、固定commit索引、SHA與重建正文；保存獨立review檔並驗證。若REPLAN安全重試一次，已存在不覆寫。另呼叫phase=\"streak\",arg={}讀最近三輪，只有三筆不同run/source/commit/blob皆有獨立PASS才算三連續；手動試驗與空completed不算。若失敗，先依確切phase實際修復或測替代，不只報告。phase=\"cache\"可處理遺留增量但不冒充研究端成果。若THREE_RUNS_VERIFIED，保存並回讀獨立三輪驗收trace（列三筆run與review、commit、blob；不得重複計數），通知使用者已達執行機制試驗門檻，保持閘門並恢復原V2研究分工。原研究目標尚未達成不得重新設計正式系統。每輪回報實際驗收、三輪進度、精確阻塞與下一個可執行階段。",
+        "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Asia/Taipei:20261207T221000\nRRULE:FREQ=HOURLY\nEND:VEVENT",
+        "enabled": true
+      }
+    ],
+    "note": "歷史回退備份，日常不讀；不得自動回退或重啟額外閘門。"
   }
 }
