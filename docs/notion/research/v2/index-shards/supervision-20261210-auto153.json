@@ -1,0 +1,29 @@
+{
+  "trace": "supervision-20261210-auto153",
+  "baseline_main": "3b01d22636450bc7b70ccb0685bb26f817280794",
+  "kind": "historical_index_only",
+  "coverage_before": 66,
+  "coverage_after_expected": 67,
+  "total": 186,
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-1742-forms-schema-sharing.md",
+      "sha": "8947613aa351fffda3dab35ef16bb492f6a8b317",
+      "urls": [
+        "https://www.notion.com/help/forms"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/forms"
+      ],
+      "title": "AUTO-153｜Notion Forms：表單欄位同步與公開收件的資料治理邊界",
+      "reading_metadata": [
+        "既有 canonical notion-help:forms；AUTO-90 與 AUTO-01 已登錄",
+        "針對性部分複讀1；完整深讀0；待驗反例8",
+        "全歷史逐輪稽核尚未完成"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "Historical document read in full; not original source reading. No alias change; no semantic dedup certification."
+}
