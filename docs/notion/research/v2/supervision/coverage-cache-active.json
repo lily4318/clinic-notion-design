@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "baseline_main": "1e4ff54c047f00c9898de914054a8037ebcd637f",
+  "baseline_main": "42f1b61cd06f85c37a1eff4f0f10c890832c0e3f",
   "inputs": [
     {
       "path": "docs/notion/research/v2/bootstrap-2026-12-07.json",
@@ -331,17 +331,25 @@
           "sha": "de191b63c6894dd68e6041fd4ab4981e23b91ddd"
         }
       ]
+    },
+    {
+      "path": "docs/notion/research/v2/index-shards/supervision-20261210-auto153.json",
+      "sha": "306deb10634275b44d083a788eef6c021dbd379f",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261123-1742-forms-schema-sharing.md",
+          "sha": "8947613aa351fffda3dab35ef16bb492f6a8b317"
+        }
+      ]
     }
   ],
-  "coverage": 66,
+  "coverage": 67,
   "total": 186,
   "limits": "Derived SHA coverage only. Recompute against current tree; invalidate changed/deleted inputs, load new inputs. No certified rounds.",
   "recovery": {
-    "verified_shard": "docs/notion/research/v2/index-shards/manual-20261209-v3-2-recovery-04.json",
-    "old_cache_sha": "f8214411a680fbeecc35bd1c4efc8a5cb0e36a7f",
-    "missing_input_detected": true,
-    "duplicate_replay_no_increment": true,
-    "last_manual_unblock": "1e4ff54c047f00c9898de914054a8037ebcd637f",
-    "last_manual_unblock_coverage": 66
+    "verified_shards": [
+      "docs/notion/research/v2/index-shards/supervision-20261210-auto153.json"
+    ],
+    "old_cache_sha": "ca29c508a9a6a4b28fb2ca695d0d2e18c8380331"
   }
 }
