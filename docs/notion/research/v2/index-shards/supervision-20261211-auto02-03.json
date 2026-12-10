@@ -1,0 +1,60 @@
+{
+  "trace": "supervision-20261211-auto02-03",
+  "baseline_main": "9b4db21077f7e2f87abcd5af156989903e97ddcb",
+  "kind": "historical_index_only",
+  "coverage_before": 79,
+  "coverage_after_expected": 81,
+  "total": 186,
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-02-2026-10-25.md",
+      "sha": "afe47053b98056afc34fc5a8199c794cc0860565",
+      "title": "AUTO-02",
+      "urls": [
+        "https://www.notion.com/help/import-data-into-notion",
+        "https://www.notion.com/help/back-up-your-data",
+        "https://www.notion.com/en-gb/help/duplicate-public-pages"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/import-data-into-notion",
+        "https://www.notion.com/help/back-up-your-data",
+        "https://www.notion.com/help/duplicate-public-pages"
+      ],
+      "reading_metadata": [
+        "1 targeted, 2 text-only, 3 analytical passes; strict 0",
+        "CSV merge adds rows rather than upsert; export coverage differs from restore; duplicated pages may contain inaccessible blocks."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-03-2026-10-25.md",
+      "sha": "b55a62e1a378ce1637b5851586e896ed4c2eeffd",
+      "title": "AUTO-03",
+      "urls": [
+        "https://www.notion.com/nl/help/guides/assign-custom-database-permissions",
+        "https://www.notion.com/en-gb/help/guides/tasks-manageable-steps-sub-tasks-dependencies",
+        "https://www.notion.com/en-gb/help/feeds",
+        "https://www.notion.com/help/sharing-and-permissions",
+        "https://www.notion.com/help/database-property-access",
+        "https://www.notion.com/help/views-filters-and-sorts"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/guides/assign-custom-database-permissions",
+        "https://www.notion.com/help/guides/tasks-manageable-steps-sub-tasks-dependencies",
+        "https://www.notion.com/help/feeds",
+        "https://www.notion.com/help/sharing-and-permissions",
+        "https://www.notion.com/help/database-property-access",
+        "https://www.notion.com/help/views-filters-and-sorts"
+      ],
+      "reading_metadata": [
+        "3 text-only analytical passes; media not fully reviewed; strict 0",
+        "Last three URLs are cross references, not new primary sources; historical text explicitly identifies them as existing references.",
+        "Can edit content permits row deletion; self-relation does not enforce business constraints; feed visibility is not access control."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "Full historical files read; locale aliases normalized, cross references distinguished. No independent official full-text reading or global semantic certification.",
+  "next": "AUTO-04 historical batch"
+}
