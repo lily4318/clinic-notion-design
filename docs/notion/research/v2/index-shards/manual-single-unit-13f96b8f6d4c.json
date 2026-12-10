@@ -1,0 +1,30 @@
+{
+  "trace": "manual-single-unit-13f96b8f6d4c",
+  "actor": "manual",
+  "baseline_main": "05dfebea6187c6982952a7cddf0d1a29aac441f4",
+  "kind": "historical_index_only",
+  "coverage_before": 68,
+  "coverage_after_expected": 69,
+  "total": 186,
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-auto-20261123-2036-update-block-field-replacement.md",
+      "sha": "13f96b8f6d4c26b47f1ad5f3fe19bf81cafe0eb1",
+      "urls": [
+        "https://developers.notion.com/reference/update-a-block"
+      ],
+      "normalized_urls": [
+        "https://developers.notion.com/reference/update-a-block"
+      ],
+      "title": "AUTO-156｜Update a block：欄位完整取代與子區塊邊界",
+      "reading_metadata": [
+        "官方可讀候選1；本輪部分閱讀1；新增待驗反例8；嚴格完整深讀0",
+        "全歷史跨檔去重未完成，正式新增唯一來源暫記0",
+        "2026-11-23 官方正文約963行；聚焦第733–745行、範例及型別清單"
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "Full historical document read at pinned SHA. Known normalization overlay checked; no unknown alias merged. Manual pilot, not an autonomous trial."
+}
