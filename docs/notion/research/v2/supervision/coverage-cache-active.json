@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "baseline_main": "dfac0a793d5e1263edb90c75f81a3dce9809e035",
+  "baseline_main": "5afd818311b550bbd2778cb69e473c542d58a963",
   "inputs": [
     {
       "path": "docs/notion/research/v2/bootstrap-2026-12-07.json",
@@ -333,6 +333,16 @@
       ]
     },
     {
+      "path": "docs/notion/research/v2/index-shards/manual-single-unit-13f96b8f6d4c.json",
+      "sha": "700f6137fda5dc66001585f7e3c82862e096e335",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261123-2036-update-block-field-replacement.md",
+          "sha": "13f96b8f6d4c26b47f1ad5f3fe19bf81cafe0eb1"
+        }
+      ]
+    },
+    {
       "path": "docs/notion/research/v2/index-shards/supervision-20261210-auto153.json",
       "sha": "306deb10634275b44d083a788eef6c021dbd379f",
       "records": [
@@ -353,13 +363,8 @@
       ]
     }
   ],
-  "coverage": 68,
+  "coverage": 69,
   "total": 186,
   "limits": "Derived SHA coverage only. Recompute against current tree; invalidate changed/deleted inputs, load new inputs. No certified rounds.",
-  "recovery": {
-    "verified_shards": [
-      "docs/notion/research/v2/index-shards/supervision-20261210-auto154.json"
-    ],
-    "old_cache_sha": "9234246f5e1138938be39a28ee3bbef643bc46dd"
-  }
+  "recovery": "single-unit incremental state machine; coverage only"
 }
