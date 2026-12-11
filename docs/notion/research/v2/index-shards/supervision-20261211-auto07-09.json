@@ -1,0 +1,88 @@
+{
+  "trace": "supervision-20261211-auto07-09",
+  "baseline_main": "20b8669fa684fde83bc6fbeb898fa93a2f22c188",
+  "kind": "historical_index_only",
+  "coverage_before": 84,
+  "coverage_after_expected": 87,
+  "total": 186,
+  "core_shas": {
+    "README.md": "51c750119a207e195b675f0613f43cbde9956d67",
+    "AGENTS.md": "e541f9d79fcb7a28126f70ebafe290ad0bc349b6",
+    "docs/system/source-of-truth.md": "a26ac4c914f3e5e853464d9f0515033f2e3d62c0",
+    "docs/notion/AGENTS.md": "2ea2873a4a2d2930c68d5fb477c685f3ae01a462",
+    "docs/notion/sources.md": "4cb54a075ad9243054d899ec715ca2a68140dd80",
+    "docs/notion/decision-log.md": "042ed155b14ff07a512ef1bee80f625a25208a25",
+    "docs/notion/acceptance-status.md": "1d9ab9fe3842263d014465d94451515808f5130d"
+  },
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-07-2026-10-25.md",
+      "sha": "ca94f534564d66df752c33cf3994a390ff03f3f9",
+      "title": "AUTO-07",
+      "urls": [
+        "https://www.notion.com/nl/help/guides/simple-tables-vs-databases",
+        "https://www.notion.com/help/navigate-with-the-sidebar",
+        "https://www.notion.com/en-gb/help/wikis-and-verified-pages",
+        "https://www.notion.com/help/data-sources-and-linked-databases",
+        "https://www.notion.com/help/tables"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/guides/simple-tables-vs-databases",
+        "https://www.notion.com/help/navigate-with-the-sidebar",
+        "https://www.notion.com/help/wikis-and-verified-pages",
+        "https://www.notion.com/help/data-sources-and-linked-databases",
+        "https://www.notion.com/help/tables"
+      ],
+      "reading_metadata": [
+        "Historical document fully reviewed; original media incomplete; historical claims not independently reverified",
+        "Static table creates stale second truth; sidebar move changes access; verified document not verified business counts; linked source move permission internal tension; count unique not composite uniqueness. Last two URLs historical targeted rereads."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-08-2026-10-25.md",
+      "sha": "4d83c81caba83674459b431100ef9d47b9d950e4",
+      "title": "AUTO-08",
+      "urls": [
+        "https://www.notion.com/help/manage-sidebar-presets-for-your-workspace",
+        "https://www.notion.com/help/customize-your-sidebar",
+        "https://www.notion.com/help/layouts",
+        "https://www.notion.com/en-gb/help/dashboards"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/manage-sidebar-presets-for-your-workspace",
+        "https://www.notion.com/help/customize-your-sidebar",
+        "https://www.notion.com/help/layouts",
+        "https://www.notion.com/help/dashboards"
+      ],
+      "reading_metadata": [
+        "Historical document fully reviewed; original media incomplete; historical claims not independently reverified",
+        "Preset not enforced navigation; hiding not deletion; pinned view shared edits; layout applies all pages; global filter only matching widgets. Last two URLs targeted rereads. Historical redirect home-and-my-tasks → navigate-with-the-sidebar; not newly tested."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-09-2026-10-26.md",
+      "sha": "9ed262f6f19abc1c1a803b49fda6305227e373ab",
+      "title": "AUTO-09",
+      "urls": [
+        "https://www.notion.com/help/comments-mentions-and-reminders",
+        "https://www.notion.com/en-gb/help/suggested-edits",
+        "https://www.notion.com/help/create-links-and-backlinks"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/comments-mentions-and-reminders",
+        "https://www.notion.com/help/suggested-edits",
+        "https://www.notion.com/help/create-links-and-backlinks"
+      ],
+      "reading_metadata": [
+        "Historical document fully reviewed; original media incomplete; historical claims not independently reverified",
+        "Resolved comment not business approval; no access means mention may not notify; suggested edits not schema approval; backlinks visibility not proof of no dependency. Overlap with AUTO-04 notification and AUTO-07/08 navigation/access boundaries."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "Historical full documents read; locale and historical redirect aliases recorded; semantic overlap identified locally, global dedup not certified.",
+  "next": "AUTO-10 historical batch"
+}
