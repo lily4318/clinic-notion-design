@@ -1,0 +1,77 @@
+{
+  "trace": "supervision-20261211-auto22-24",
+  "baseline_main": "6a812bd1575c242b3a8c261219379de383f3a9c0",
+  "kind": "historical_index_only",
+  "core_shas": {
+    "README.md": "51c750119a207e195b675f0613f43cbde9956d67",
+    "AGENTS.md": "e541f9d79fcb7a28126f70ebafe290ad0bc349b6",
+    "docs/system/source-of-truth.md": "a26ac4c914f3e5e853464d9f0515033f2e3d62c0",
+    "docs/notion/AGENTS.md": "2ea2873a4a2d2930c68d5fb477c685f3ae01a462",
+    "docs/notion/sources.md": "4cb54a075ad9243054d899ec715ca2a68140dd80",
+    "docs/notion/decision-log.md": "f7bd5c93b9fa184b33a14e03a0c33606f05b0596",
+    "docs/notion/acceptance-status.md": "7a04c3452f913ee38262dd0c841538a8baf5ee98"
+  },
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-22-2026-10-26.md",
+      "sha": "02792aa6879530e93a6771bbe2ea2c3ad415676c",
+      "title": "AUTO-22",
+      "urls": [
+        "https://www.notion.com/en-gb/help/manage-your-library",
+        "https://www.notion.com/en-gb/help/people-profiles",
+        "https://www.notion.com/en-gb/help/notion-agent"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/manage-your-library",
+        "https://www.notion.com/help/people-profiles",
+        "https://www.notion.com/help/notion-agent"
+      ],
+      "reading_metadata": [
+        "Historical document fully reviewed; original media/interactive sections incomplete; historical reading 2026-10-26; Notion publication dates unknown; original claims not independently reverified.",
+        "Library visibility differs from deletion and permission (overlaps AUTO-17 sidebar); profile display is not role authorization and mobile/guest limits matter; personal Agent permission differs from Custom Agent AUTO-18. Historical formula creation wording internally ambiguous; do not resolve without current original."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-23-2026-10-26.md",
+      "sha": "1f887cb1592774faeafd518cc35d243599d9fb8b",
+      "title": "AUTO-23",
+      "urls": [
+        "https://www.notion.com/en-gb/help/guides/verify-knowledge-your-teammates-can-trust-with-page-verification",
+        "https://www.nngroup.com/articles/context-specific-cross-channel/",
+        "https://www.notion.com/en-gb/help/wikis-and-verified-pages"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/guides/verify-knowledge-your-teammates-can-trust-with-page-verification",
+        "https://www.nngroup.com/articles/context-specific-cross-channel/",
+        "https://www.notion.com/help/wikis-and-verified-pages"
+      ],
+      "reading_metadata": [
+        "Historical document fully reviewed; original media/interactive sections incomplete; historical reading 2026-10-26; Notion publication dates unknown; original claims not independently reverified.",
+        "Wiki source explicitly repeats AUTO-07, targeted review not strict R2. Verification badge is not current policy or business approval (overlaps AUTO-15 document validity). Cross-device consistency means same business truth, not identical layout; overlaps AUTO-21 mobile. NN/g author Kim Flaherty, 2017-02-26."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-24-2026-10-26.md",
+      "sha": "e8891c0e43a2cfa51f63be4717b1c3f7573707a9",
+      "title": "AUTO-24",
+      "urls": [
+        "https://www.notion.com/en-gb/help/guides/give-your-to-dos-a-home-with-task-databases",
+        "https://www.notion.com/en-gb/help/enterprise-search"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/guides/give-your-to-dos-a-home-with-task-databases",
+        "https://www.notion.com/help/enterprise-search"
+      ],
+      "reading_metadata": [
+        "Historical document fully reviewed; original media/interactive sections incomplete; historical reading 2026-10-26; Notion publication dates unknown; original claims not independently reverified.",
+        "Task aggregation cannot replace non-task financial records; filtered views are not confidentiality boundaries (overlaps AUTO-14). AI search citations do not establish correct calculation or authoritative source; model and plan constraints matter. No new paid feature authorized."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "Derived historical SHA coverage before write 99/186. Eight source references, one explicit repeat of AUTO-07. Global semantic dedup not certified.",
+  "next": "Continue AUTO-25; independently resolve personal Agent formula capability ambiguity if original evidence available."
+}
