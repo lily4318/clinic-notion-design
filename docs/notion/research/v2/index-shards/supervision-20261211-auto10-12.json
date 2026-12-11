@@ -1,0 +1,79 @@
+{
+  "trace": "supervision-20261211-auto10-12",
+  "baseline_main": "bfc59c6ef30b0a1b8770064a6542df714e2f39ff",
+  "kind": "historical_index_only",
+  "core_shas": {
+    "README.md": "51c750119a207e195b675f0613f43cbde9956d67",
+    "AGENTS.md": "e541f9d79fcb7a28126f70ebafe290ad0bc349b6",
+    "docs/system/source-of-truth.md": "a26ac4c914f3e5e853464d9f0515033f2e3d62c0",
+    "docs/notion/AGENTS.md": "2ea2873a4a2d2930c68d5fb477c685f3ae01a462",
+    "docs/notion/sources.md": "4cb54a075ad9243054d899ec715ca2a68140dd80",
+    "docs/notion/decision-log.md": "042ed155b14ff07a512ef1bee80f625a25208a25",
+    "docs/notion/acceptance-status.md": "1d9ab9fe3842263d014465d94451515808f5130d"
+  },
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-10-2026-10-26.md",
+      "sha": "31bf20658555b405bc9fdf6767b5b96d0cdc2bd2",
+      "title": "AUTO-10",
+      "urls": [
+        "https://www.notion.com/help/page-analytics",
+        "https://www.notion.com/help/whos-who-in-a-workspace",
+        "https://www.notion.com/help/add-members-admins-guests-and-groups"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/page-analytics",
+        "https://www.notion.com/help/whos-who-in-a-workspace",
+        "https://www.notion.com/help/add-members-admins-guests-and-groups"
+      ],
+      "reading_metadata": [
+        "Historical document fully reviewed; original media incomplete; historical claims not independently reverified; historical reading 2026-10-26, publication date unknown",
+        "Analytics opt-out and repeat views undermine comprehension inference; guest/member/restricted roles differ in scope and billing; invitation request not grant, parent share may inherit to children. Overlap AUTO-03 access and AUTO-07 navigation."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-11-2026-10-26.md",
+      "sha": "a9a2322dddf48df2e0faa08bbff2e888a80a315f",
+      "title": "AUTO-11",
+      "urls": [
+        "https://www.notion.com/help/manage-teamspaces",
+        "https://www.notion.com/help/browse-join-and-create-teamspaces",
+        "https://www.notion.com/en-gb/help/intro-to-teamspaces"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/manage-teamspaces",
+        "https://www.notion.com/help/browse-join-and-create-teamspaces",
+        "https://www.notion.com/help/intro-to-teamspaces"
+      ],
+      "reading_metadata": [
+        "Historical document fully reviewed; original media incomplete; historical claims not independently reverified; historical reading 2026-10-26, publication date unknown",
+        "Default changes membership, archive not deletion; closed discoverability not access; plan-specific security not universal. Internal ownerless-teamspace instructions inconsistent; overlap AUTO-10 membership and AUTO-07/08 hide vs delete."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-12-2026-10-26.md",
+      "sha": "161c7d3c94365b5cadb8dab4c2efa2224476d430",
+      "title": "AUTO-12",
+      "urls": [
+        "https://www.notion.com/help/export-your-content",
+        "https://www.notion.com/en-gb/help/use-pages-offline",
+        "https://www.notion.com/help/workspace-settings"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/export-your-content",
+        "https://www.notion.com/help/use-pages-offline",
+        "https://www.notion.com/help/workspace-settings"
+      ],
+      "reading_metadata": [
+        "Historical document fully reviewed; original media incomplete; historical claims not independently reverified; historical reading 2026-10-26, publication date unknown",
+        "Export current/default view not full restoration; offline first 50 rows and conflicting select updates not authoritative; search absence not security evidence. Export overlaps back-up-your-data (distinct historical article, semantic identity unresolved); workspace domains overlap AUTO-10."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "Three historical documents fully read; local semantic overlap and locale aliases recorded; global coverage not recalculated, global dedup not certified.",
+  "next": "AUTO-13 historical batch; merge this shard into existing coverage cache"
+}
