@@ -1,0 +1,83 @@
+{
+  "trace": "supervision-20261211-auto19-21",
+  "baseline_main": "d8dc34aa6d45de94c0bb9b333dceb3aa371d8778",
+  "kind": "historical_index_only",
+  "core_shas": {
+    "README.md": "51c750119a207e195b675f0613f43cbde9956d67",
+    "AGENTS.md": "e541f9d79fcb7a28126f70ebafe290ad0bc349b6",
+    "docs/system/source-of-truth.md": "a26ac4c914f3e5e853464d9f0515033f2e3d62c0",
+    "docs/notion/AGENTS.md": "2ea2873a4a2d2930c68d5fb477c685f3ae01a462",
+    "docs/notion/sources.md": "4cb54a075ad9243054d899ec715ca2a68140dd80",
+    "docs/notion/decision-log.md": "f7bd5c93b9fa184b33a14e03a0c33606f05b0596",
+    "docs/notion/acceptance-status.md": "7a04c3452f913ee38262dd0c841538a8baf5ee98"
+  },
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-19-2026-10-26.md",
+      "sha": "1706645c5fe2349b82de86e6f2e7e99859ca7683",
+      "title": "AUTO-19",
+      "urls": [
+        "https://www.notion.com/help/maps",
+        "https://www.notion.com/help/sprints",
+        "https://www.notion.com/help/customize-and-style-your-content",
+        "https://www.notion.com/help/synced-blocks"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/maps",
+        "https://www.notion.com/help/sprints",
+        "https://www.notion.com/help/customize-and-style-your-content",
+        "https://www.notion.com/help/synced-blocks"
+      ],
+      "reading_metadata": [
+        "Historical file fully reviewed; original articles/media not independently reread; historical reading 2026-10-26; publication dates unknown except historical NN/g date.",
+        "Map display cap and geocoding gaps mean pins are not a complete register; sprint lifecycle can delete relations and shift dates, not a statutory period model; styling scope and mobile readability overlap AUTO-08/15; synced-blocks already batch03 NEW02 and batch04 review, unsynced copies drift, not a new source."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-20-2026-10-26.md",
+      "sha": "8d6d9de1f4c49ff1609a5c604f61263d34ea5275",
+      "title": "AUTO-20",
+      "urls": [
+        "https://www.notion.com/help/guides/using-database-templates",
+        "https://www.notion.com/en-gb/help/guides/when-to-use-each-type-of-database-view",
+        "https://www.notion.com/nl/help/guides/charts-visualize-data-track-progress-in-notion",
+        "https://www.notion.com/help/views-filters-and-sorts"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/guides/using-database-templates",
+        "https://www.notion.com/help/guides/when-to-use-each-type-of-database-view",
+        "https://www.notion.com/help/guides/charts-visualize-data-track-progress-in-notion",
+        "https://www.notion.com/help/views-filters-and-sorts"
+      ],
+      "reading_metadata": [
+        "Historical file fully reviewed; original articles/media not independently reread; historical reading 2026-10-26; publication dates unknown except historical NN/g date.",
+        "Template guide overlaps N09 but distinct article, core three-minute video unread; calendar/timeline drag writes source dates; charts visualize erroneous formulas and cannot replace reconciliation, overlaps N08; views-filters-and-sorts already N02, personal filter differs from shared state. Locale aliases en-gb and nl normalized."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-21-2026-10-26.md",
+      "sha": "9975830c5f2797bcb346604febdf1442dd365076",
+      "title": "AUTO-21",
+      "urls": [
+        "https://www.notion.com/en-gb/help/workspaces-on-mobile",
+        "https://www.notion.com/help/add-and-manage-connections-with-the-api",
+        "https://www.nngroup.com/articles/hostile-error-messages/"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/workspaces-on-mobile",
+        "https://www.notion.com/help/add-and-manage-connections-with-the-api",
+        "https://www.nngroup.com/articles/hostile-error-messages/"
+      ],
+      "reading_metadata": [
+        "Historical file fully reviewed; original articles/media not independently reread; historical reading 2026-10-26; publication dates unknown except historical NN/g date.",
+        "Mobile navigation and sharing differ from desktop, overlaps AUTO-17 workspace and AUTO-18 access layers; API connection grants distinct from human sharing; premature error and warning fatigue distinguish incomplete input from actual conflict. NN/g Kate Kaplan 2022-10-30 as historically recorded, not independently checked."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "11 historical source references, including two explicitly existing sources; distinct guide URLs are not proof of semantic novelty. Global dedup and original media remain incomplete. Prior verified coverage 96/186; unchanged tree plus three records implies 99/186.",
+  "next": "Merge shard and continue AUTO-22."
+}
