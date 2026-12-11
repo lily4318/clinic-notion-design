@@ -1,0 +1,79 @@
+{
+  "trace": "supervision-20261211-auto13-15",
+  "baseline_main": "94dd55a4ada7b650f965ba660a7d1f52ce80a653",
+  "kind": "historical_index_only",
+  "core_shas": {
+    "README.md": "51c750119a207e195b675f0613f43cbde9956d67",
+    "AGENTS.md": "e541f9d79fcb7a28126f70ebafe290ad0bc349b6",
+    "docs/system/source-of-truth.md": "a26ac4c914f3e5e853464d9f0515033f2e3d62c0",
+    "docs/notion/AGENTS.md": "2ea2873a4a2d2930c68d5fb477c685f3ae01a462",
+    "docs/notion/sources.md": "4cb54a075ad9243054d899ec715ca2a68140dd80",
+    "docs/notion/decision-log.md": "042ed155b14ff07a512ef1bee80f625a25208a25",
+    "docs/notion/acceptance-status.md": "1d9ab9fe3842263d014465d94451515808f5130d"
+  },
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-13-2026-10-26.md",
+      "sha": "cc3973d255f95cf5b9ea0b5a1fccb7a84d2a02f2",
+      "title": "AUTO-13",
+      "urls": [
+        "https://www.notion.com/help/formula-syntax",
+        "https://www.notion.com/help/formulas",
+        "https://www.notion.com/help/guides/database-properties-help-organize-your-teams-information"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/formula-syntax",
+        "https://www.notion.com/help/formulas",
+        "https://www.notion.com/help/guides/database-properties-help-organize-your-teams-information"
+      ],
+      "reading_metadata": [
+        "Historical document fully reviewed; original media incomplete; historical claims not independently reverified; historical reading 2026-10-26, publication date unknown",
+        "empty(0) conflates confirmed zero and missing; unique list values do not enforce business composite uniqueness; preview is not branch coverage; hidden property is not access control. formulas already third batch NEW05 per AUTO-15."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-14-2026-10-26.md",
+      "sha": "fc5e43477d1ae051b25ae9dd0a5e2ed03d72fd46",
+      "title": "AUTO-14",
+      "urls": [
+        "https://www.notion.com/help/relations-and-rollups",
+        "https://www.notion.com/help/tasks-and-dependencies",
+        "https://www.notion.com/help/database-property-access"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/relations-and-rollups",
+        "https://www.notion.com/help/tasks-and-dependencies",
+        "https://www.notion.com/help/database-property-access"
+      ],
+      "reading_metadata": [
+        "Historical document fully reviewed; original media incomplete; historical claims not independently reverified; historical reading 2026-10-26, publication date unknown",
+        "Relation cardinality is not composite uniqueness; rollup count cannot encode cancellation/external usage; CSV cannot restore relations; sub-item deletion cascades and dependency shifts cannot change statutory dates; property access plan/role limits. relations-and-rollups and database-property-access already N04/N07 per AUTO-15."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-15-2026-10-26.md",
+      "sha": "efbeb14cefcb12fbe58e3a84ff31286b311d06a3",
+      "title": "AUTO-15",
+      "urls": [
+        "https://www.notion.com/help/guides/tips-to-keep-your-teams-notion-pages-up-to-date",
+        "https://www.notion.com/help/writing-and-editing-basics",
+        "https://www.notion.com/help/public-pages-and-web-publishing"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/guides/tips-to-keep-your-teams-notion-pages-up-to-date",
+        "https://www.notion.com/help/writing-and-editing-basics",
+        "https://www.notion.com/help/public-pages-and-web-publishing"
+      ],
+      "reading_metadata": [
+        "Historical document fully reviewed; original media incomplete; historical claims not independently reverified; historical reading 2026-10-26, publication date unknown",
+        "Last edited is not policy validity; archive/lock not deletion/access control; toggles and mobile interaction costs; publish/unpublish distinct from general access. Explicit historical correction of three duplicate URLs in AUTO-13/14."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "AUTO-15 explicitly identifies three previously misclassified new sources; preserve original historical evidence, do not count duplicate URLs as new. Global coverage and semantic dedup not certified.",
+  "next": "Merge outstanding shards; AUTO-16 onward."
+}
