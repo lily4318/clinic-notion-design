@@ -1,0 +1,75 @@
+{
+  "trace": "supervision-20261211-auto16-18",
+  "baseline_main": "e58796f3dd85cf8167c7f423eace18fcc9a91757",
+  "kind": "historical_index_only",
+  "core_shas": {
+    "README.md": "51c750119a207e195b675f0613f43cbde9956d67",
+    "AGENTS.md": "e541f9d79fcb7a28126f70ebafe290ad0bc349b6",
+    "docs/system/source-of-truth.md": "a26ac4c914f3e5e853464d9f0515033f2e3d62c0",
+    "docs/notion/AGENTS.md": "2ea2873a4a2d2930c68d5fb477c685f3ae01a462",
+    "docs/notion/sources.md": "4cb54a075ad9243054d899ec715ca2a68140dd80",
+    "docs/notion/decision-log.md": "f7bd5c93b9fa184b33a14e03a0c33606f05b0596",
+    "docs/notion/acceptance-status.md": "7a04c3452f913ee38262dd0c841538a8baf5ee98"
+  },
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-16-2026-10-26.md",
+      "sha": "a4d2025356ee0136e7cd09407fe0148239d7193a",
+      "title": "AUTO-16",
+      "urls": [
+        "https://www.notion.com/help/buttons",
+        "https://www.notion.com/help/feeds",
+        "https://www.notion.com/help/archive-pages"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/buttons",
+        "https://www.notion.com/help/feeds",
+        "https://www.notion.com/help/archive-pages"
+      ],
+      "reading_metadata": [
+        "Historical document fully reviewed; original article media incomplete; historical reading 2026-10-26; publication/update dates unverified; original claims not independently reverified.",
+        "Buttons UI is not transaction atomicity or business uniqueness; templates may override values; Feed does not optimize dense quota comparison; Archive does not delete or revoke access and has plan/child-page implications. AUTO-17 explicitly corrects buttons (AUTO-05) and feeds (AUTO-03) locale aliases; archive-pages remains only provisional distinct source."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-17-2026-10-26.md",
+      "sha": "8715001639b939597ed6fc19c39b702f61c42a1c",
+      "title": "AUTO-17",
+      "urls": [
+        "https://www.notion.com/help/webhook-actions",
+        "https://www.notion.com/help/intro-to-workspaces"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/webhook-actions",
+        "https://www.notion.com/help/intro-to-workspaces"
+      ],
+      "reading_metadata": [
+        "Historical document fully reviewed; original article media incomplete; historical reading 2026-10-26; publication/update dates unverified; original claims not independently reverified.",
+        "Webhook POST trigger does not ensure delivery or successful approval; payload and recipient authentication need separate review; failures may pause automation. Sidebar Private move changes access; workspace split has migration and billing boundaries. Explicit two historical duplicate corrections, not strict repeat reads."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-18-2026-10-26.md",
+      "sha": "fcdfdb480833a873081f4a90c559e94797e863ba",
+      "title": "AUTO-18",
+      "urls": [
+        "https://www.notion.com/help/custom-agents",
+        "https://www.notion.com/help/custom-agents-sharing-and-permissions"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/custom-agents",
+        "https://www.notion.com/help/custom-agents-sharing-and-permissions"
+      ],
+      "reading_metadata": [
+        "Historical document fully reviewed; original article media incomplete; historical reading 2026-10-26; publication/update dates unverified; original claims not independently reverified.",
+        "Page visibility, Agent interaction permission and Agent resource permission are distinct; direct revocation alone may not stop indirect output; embedding does not grant source access. Overlaps AUTO-10/11/17 on access and sharing; distinct URLs do not prove semantic novelty. No paid feature or real permission test."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "Existing cache plus 9 outstanding shard inputs yielded 93 SHA-matching historical documents before this shard. AUTO-17 explicitly identifies two locale aliases miscounted in AUTO-16. This is not global semantic dedup or certified original-source reading. Repair: finish previously unpersisted work as one create-only shard; no new control procedure.",
+  "next": "Merge this shard into derived coverage and continue AUTO-19; if batch fails save one complete eligible document instead."
+}
