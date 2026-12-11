@@ -1,0 +1,73 @@
+{
+  "trace": "supervision-20261211-auto04-06",
+  "baseline_main": "fdce389e8ba313ac89608467497065c3dd33242a",
+  "kind": "historical_index_only",
+  "coverage_before": 81,
+  "coverage_after_expected": 84,
+  "total": 186,
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-04-2026-10-25.md",
+      "sha": "5914c699343a6409d8947149a5b5f8c87c9f3a32",
+      "title": "AUTO-04",
+      "urls": [
+        "https://www.notion.com/en-gb/help/reminders",
+        "https://www.notion.com/en-gb/help/updates-and-notifications",
+        "https://www.notion.com/help/notification-settings"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/reminders",
+        "https://www.notion.com/help/updates-and-notifications",
+        "https://www.notion.com/help/notification-settings"
+      ],
+      "reading_metadata": [
+        "Historical full document reviewed; three primary sources; original main-text analytical pass only; embedded media incomplete; strict 0",
+        "Reminder vs recurring workflow; inbox filtering vs access; delivery vs completion; recipient vs property editor notification controls."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-05-2026-10-25.md",
+      "sha": "75df1d3c1ecee01ab602bc976235a8f327448a42",
+      "title": "AUTO-05",
+      "urls": [
+        "https://www.notion.com/en-gb/help/buttons",
+        "https://www.notion.com/help/duplicate-delete-and-restore-content",
+        "https://www.notion.com/help/custom-data-retention-settings"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/buttons",
+        "https://www.notion.com/help/duplicate-delete-and-restore-content",
+        "https://www.notion.com/help/custom-data-retention-settings"
+      ],
+      "reading_metadata": [
+        "Historical full document reviewed; three primary sources; original main-text analytical pass only; embedded media incomplete; strict 0",
+        "Buttons do not enforce authorization or atomicity; database restore does not restore all page bodies; retention is not legal compliance."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-06-2026-10-25.md",
+      "sha": "badf2592fdf94a5dcf52f2c7ef89962b96416daa",
+      "title": "AUTO-06",
+      "urls": [
+        "https://www.notion.com/help/calendars",
+        "https://www.notion.com/help/timelines",
+        "https://www.notion.com/help/galleries"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/calendars",
+        "https://www.notion.com/help/timelines",
+        "https://www.notion.com/help/galleries"
+      ],
+      "reading_metadata": [
+        "Historical full document reviewed; three primary sources; original main-text analytical pass only; embedded media incomplete; strict 0",
+        "Calendar single date projection; timeline load limit and missing ranges; gallery hidden names and preview exposure; visual absence is not data absence."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "Historical files fully read at fixed baseline; locale aliases normalized; semantic overlap themes recorded, global dedup not certified. Prior cache inputs and new shards merged by matching SHA.",
+  "next": "AUTO-07 historical batch"
+}
