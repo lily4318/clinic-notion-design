@@ -1,0 +1,40 @@
+{
+  "trace": "supervision-20261212-auto28",
+  "baseline_main": "625070001954fbbdaa6db4582b045295f205dc02",
+  "kind": "historical_index_only",
+  "core_shas": {
+    "README.md": "51c750119a207e195b675f0613f43cbde9956d67",
+    "AGENTS.md": "e541f9d79fcb7a28126f70ebafe290ad0bc349b6",
+    "docs/system/source-of-truth.md": "a26ac4c914f3e5e853464d9f0515033f2e3d62c0",
+    "docs/notion/AGENTS.md": "2ea2873a4a2d2930c68d5fb477c685f3ae01a462",
+    "docs/notion/sources.md": "4cb54a075ad9243054d899ec715ca2a68140dd80",
+    "docs/notion/decision-log.md": "f7bd5c93b9fa184b33a14e03a0c33606f05b0596",
+    "docs/notion/acceptance-status.md": "7a04c3452f913ee38262dd0c841538a8baf5ee98"
+  },
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-28-2026-10-26.md",
+      "sha": "abef4927d1455022dafbfe4e6d846904eecbd528",
+      "title": "AUTO-28",
+      "urls": [
+        "https://www.nngroup.com/articles/errors-forms-design-guidelines/",
+        "https://www.notion.com/en-gb/help/guides/make-work-more-efficient-database-button-property",
+        "https://www.notion.com/en-gb/help/guides/create-streamlined-project-management-workflow-using-database-automations"
+      ],
+      "normalized_urls": [
+        "https://www.nngroup.com/articles/errors-forms-design-guidelines",
+        "https://www.notion.com/help/guides/make-work-more-efficient-database-button-property",
+        "https://www.notion.com/help/guides/create-streamlined-project-management-workflow-using-database-automations"
+      ],
+      "reading_metadata": [
+        "Historical document fully read; original sources not independently read this round. NN/g Rachel Krause 2019-02-03 reviewed 2024-12-12 as recorded; Notion authors/dates unknown; historical reading 2026-10-26. Images, folded content and interactive examples incomplete.",
+        "S01: distinguish incomplete input, pending verification and actual errors; contextual messages rather than summary alone; native Notion inline customization unverified. S02: confirmation click is not eligibility verification; period-scoped filters needed for bulk edits; confirmation cost should match impact. S03: OR triggers do not enforce conjunctive eligibility; cross-database automation does not establish atomicity, idempotency or plan availability.",
+        "Local overlap with AUTO-27: period isolation in bulk edits and unknown versus confirmed zero. No global novelty or original-reading certification."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "Historical SHA index only; coverage cache not a gate.",
+  "next": "Merge outstanding shards into cache and select next uncovered historical file."
+}
