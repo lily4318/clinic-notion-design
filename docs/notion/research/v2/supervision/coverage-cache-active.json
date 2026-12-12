@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "baseline_main": "4c8c1641296df63dfa64a7625e49d2ab85db6dc1",
+  "baseline_main": "639712baa2f621b5ee945977e2b31ffdc3b046d3",
   "inputs": [
     {
       "path": "docs/notion/research/v2/bootstrap-2026-12-07.json",
@@ -465,9 +465,73 @@
           "sha": "efbeb14cefcb12fbe58e3a84ff31286b311d06a3"
         }
       ]
+    },
+    {
+      "path": "docs/notion/research/v2/index-shards/supervision-20261211-auto16-18.json",
+      "sha": "3ce8fee8f897accc82db47bf2258c06f2112ed82",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-16-2026-10-26.md",
+          "sha": "a4d2025356ee0136e7cd09407fe0148239d7193a"
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-17-2026-10-26.md",
+          "sha": "8715001639b939597ed6fc19c39b702f61c42a1c"
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-18-2026-10-26.md",
+          "sha": "fcdfdb480833a873081f4a90c559e94797e863ba"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/index-shards/supervision-20261211-auto160-163.json",
+      "sha": "198322d5406e5519b5f60df26516bc30eddda565",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261124-0036-retrieve-page-markdown.md",
+          "sha": "974e6c19e9821d880eb88d18d09419587f3723cb"
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261124-0142-update-page-markdown.md",
+          "sha": "9067632f4953a6c9047a84382087055a4f900f40"
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261124-0337-list-data-source-templates.md",
+          "sha": "8ad75661e8815318dcec672a4029956a3b636029"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/index-shards/supervision-20261211-auto164-165.json",
+      "sha": "d9e4f4c0c02c088ac411bad5ecfca0a600b0a170",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261124-0436-retrieve-data-source-schema-permissions.md",
+          "sha": "5879415dc8d9f95df3725d639789d7a7fa850a20"
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261124-0539-sort-data-source-entries.md",
+          "sha": "9c1dcdfb760712c2afc6a871110db8347eb23d8b"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/index-shards/supervision-20261211-auto166-auto01.json",
+      "sha": "cb5ae2e2ac92195a96112890e60acccc592661dc",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-auto-20261124-0640-query-data-source-cap-and-archive.md",
+          "sha": "78f42249ceb7af4bd5bf71efb4b98e92e8849ab3"
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-01-2026-10-25.md",
+          "sha": "aa3ef6a53a81d852d64aedaf3f5ba2497ae35e93"
+        }
+      ]
     }
   ],
-  "coverage": 86,
+  "coverage": 96,
   "total": 186,
   "limits": "Derived SHA coverage only. Recompute against current tree; invalidate changed/deleted inputs, load new inputs. No certified rounds.",
   "recovery": "single-unit incremental state machine; coverage only"
