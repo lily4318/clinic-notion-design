@@ -1,0 +1,39 @@
+{
+  "trace": "supervision-20261212-auto29-30",
+  "baseline_main": "462277f999d1ae551a725050f67f505d6e71c415",
+  "kind": "historical_index_only",
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-29-2026-10-26.md",
+      "sha": "55f227ade1f1b2ff28b081536ddeab34670cdeaf",
+      "title": "AUTO-29",
+      "urls": [
+        "https://www.notion.com/help/connected-properties",
+        "https://www.nngroup.com/articles/user-mistakes/"
+      ],
+      "reading_metadata": [
+        "Historical full file reviewed; 2026-10-26 main text only, images/video incomplete; Notion author/date unknown; NN/g Page Laubheimer 2015-09-07 as recorded.",
+        "Connected properties: plan limits, link visibility not external access or verified truth, automatic Unique ID not composite key. Mistakes: risk-tiered confirmation, preview and undo not guaranteed native features. Overlap AUTO-28 confirmation fatigue and AUTO-14 composite uniqueness."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-30-2026-10-26.md",
+      "sha": "87938aa588fa1dab8de93da103754734d51ac902",
+      "title": "AUTO-30",
+      "urls": [
+        "https://www.nngroup.com/articles/drag-drop/",
+        "https://www.nngroup.com/articles/designing-for-waits-and-interruptions/",
+        "https://www.notion.com/help/database-property-access"
+      ],
+      "reading_metadata": [
+        "Historical full file reviewed; 2026-10-26 main text only; images/video incomplete. NN/g Page Laubheimer 2020-02-23 and Kate Kaplan 2021-09-05 as recorded.",
+        "Drag may mutate business dates/status; accessible alternative and pre-drop feedback needed; overlaps AUTO-01/20. Waiting feedback must distinguish UI completion from business verification; avoid homepage clutter; overlaps AUTO-27/28. Property access targeted revisit explicitly duplicate AUTO-14/N07: historical claim that restoring older version retains current property access rules, not independently verified."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "16 outstanding shards read and checked against fixed tree; coverage cache not updated in this commit; no global novelty or original-source certification.",
+  "next": "Merge verified cache increments and continue uncovered historical files."
+}
