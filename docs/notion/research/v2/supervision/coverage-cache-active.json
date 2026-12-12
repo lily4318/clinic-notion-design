@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "baseline_main": "639712baa2f621b5ee945977e2b31ffdc3b046d3",
+  "baseline_main": "ed2b858c01ac989634fb5b00aa8f86830a5ca7d9",
   "inputs": [
     {
       "path": "docs/notion/research/v2/bootstrap-2026-12-07.json",
@@ -529,9 +529,65 @@
           "sha": "aa3ef6a53a81d852d64aedaf3f5ba2497ae35e93"
         }
       ]
+    },
+    {
+      "path": "docs/notion/research/v2/index-shards/supervision-20261211-auto19-21.json",
+      "sha": "bf413b0ab8bd57fb2dd646f4f628f4f64a9533d2",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-19-2026-10-26.md",
+          "sha": "1706645c5fe2349b82de86e6f2e7e99859ca7683"
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-20-2026-10-26.md",
+          "sha": "8d6d9de1f4c49ff1609a5c604f61263d34ea5275"
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-21-2026-10-26.md",
+          "sha": "9975830c5f2797bcb346604febdf1442dd365076"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/index-shards/supervision-20261211-auto22-24.json",
+      "sha": "a4e19ed4bbe2f865e9cf366e4c974ed9e800539e",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-22-2026-10-26.md",
+          "sha": "02792aa6879530e93a6771bbe2ea2c3ad415676c"
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-23-2026-10-26.md",
+          "sha": "1f887cb1592774faeafd518cc35d243599d9fb8b"
+        },
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-24-2026-10-26.md",
+          "sha": "e8891c0e43a2cfa51f63be4717b1c3f7573707a9"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/index-shards/supervision-20261211-auto25.json",
+      "sha": "5ca187e1b8d31cb13e3bac4b38a9a6201c7222af",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-25-2026-10-26.md",
+          "sha": "ce254f271ad507a80d669c88124b14eccfa67f85"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/index-shards/supervision-20261212-auto26.json",
+      "sha": "b195a3ad766d66f415386386436cddbd1ed20a7d",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-26-2026-10-26.md",
+          "sha": "ac93d77217b015e9e6998d5605e13a0510359f88"
+        }
+      ]
     }
   ],
-  "coverage": 96,
+  "coverage": 104,
   "total": 186,
   "limits": "Derived SHA coverage only. Recompute against current tree; invalidate changed/deleted inputs, load new inputs. No certified rounds.",
   "recovery": "single-unit incremental state machine; coverage only"
