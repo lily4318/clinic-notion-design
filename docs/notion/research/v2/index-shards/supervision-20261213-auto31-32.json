@@ -1,0 +1,55 @@
+{
+  "trace": "supervision-20261213-auto31-32",
+  "baseline_main": "cd5c1bc0fe9b72aefe10dbc2766552cdfda75b42",
+  "kind": "historical_index_only",
+  "core_shas": {
+    "README.md": "51c750119a207e195b675f0613f43cbde9956d67",
+    "AGENTS.md": "e541f9d79fcb7a28126f70ebafe290ad0bc349b6",
+    "docs/system/source-of-truth.md": "a26ac4c914f3e5e853464d9f0515033f2e3d62c0",
+    "docs/notion/AGENTS.md": "2ea2873a4a2d2930c68d5fb477c685f3ae01a462",
+    "docs/notion/sources.md": "4cb54a075ad9243054d899ec715ca2a68140dd80",
+    "docs/notion/decision-log.md": "f7bd5c93b9fa184b33a14e03a0c33606f05b0596",
+    "docs/notion/acceptance-status.md": "7a04c3452f913ee38262dd0c841538a8baf5ee98"
+  },
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-31-2026-10-26.md",
+      "sha": "3808f5c2c0007ddc5de73d70a3eb01b6688294a6",
+      "title": "AUTO-31",
+      "urls": [
+        "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/",
+        "https://www.nngroup.com/articles/gestalt-similarity/"
+      ],
+      "normalized_urls": [
+        "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/",
+        "https://www.nngroup.com/articles/gestalt-similarity/"
+      ],
+      "reading_metadata": [
+        "Historical document fully reviewed; original source text and figure captions were historically read on 2026-10-26; original figures not independently reviewed; authors/dates and current source claims not independently verified.",
+        "Kelley Gordon 2021-01-17; Aurora Harley 2020-09-06 as recorded. Visual hierarchy must follow task risk not size of monetary amount; similarity communicates semantic grouping, not merely decoration; distinguish unknown, confirmed zero, and not applicable without relying on color; overlaps AUTO-13/27 on zero semantics and AUTO-21/28 on warning overload. Historical document explicitly excludes already indexed charts/forms/dashboards/feeds."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    },
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-32-2026-10-26.md",
+      "sha": "5e40620b0c0402d5aa224eb382cf861b1040524e",
+      "title": "AUTO-32",
+      "urls": [
+        "https://www.nngroup.com/articles/tabs-used-right/",
+        "https://www.nngroup.com/articles/indicators-validations-notifications/"
+      ],
+      "normalized_urls": [
+        "https://www.nngroup.com/articles/tabs-used-right/",
+        "https://www.nngroup.com/articles/indicators-validations-notifications/"
+      ],
+      "reading_metadata": [
+        "Historical document fully reviewed; original source text and figure captions were historically read on 2026-10-26; original figures not independently reviewed; authors/dates and current source claims not independently verified.",
+        "Evan Sunwall 2024-08-02 (review 2026-09-02); Kim Flaherty 2024-01-17 as recorded. Tabs hide content and increase cross-group comparison effort but can separate low-frequency history; indicator vs input validation vs event notification must follow semantic urgency/action; toast cannot substitute persistent correction feedback. Overlaps AUTO-21/27/28 on state/validation and AUTO-25 on progressive disclosure."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "Direct branches/main then git/trees/{tree SHA}?recursive=1 succeeded, bypassing missing tree field in normalized commit response. Prior AUTO-29/30 shard read back and source SHAs match. Global semantic dedup not certified.",
+  "next": "Continue AUTO-33; merge outstanding shards into existing cache without making cache maintenance an execution gate."
+}
