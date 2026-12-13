@@ -1,0 +1,42 @@
+{
+  "trace": "supervision-20261213-auto36",
+  "baseline_main": "7f537e73578be40121d9e3548bd1b8708f98c983",
+  "kind": "historical_index_only",
+  "core_shas": {
+    "README.md": "51c750119a207e195b675f0613f43cbde9956d67",
+    "AGENTS.md": "e541f9d79fcb7a28126f70ebafe290ad0bc349b6",
+    "docs/system/source-of-truth.md": "a26ac4c914f3e5e853464d9f0515033f2e3d62c0",
+    "docs/notion/AGENTS.md": "2ea2873a4a2d2930c68d5fb477c685f3ae01a462",
+    "docs/notion/sources.md": "4cb54a075ad9243054d899ec715ca2a68140dd80",
+    "docs/notion/decision-log.md": "f7bd5c93b9fa184b33a14e03a0c33606f05b0596",
+    "docs/notion/acceptance-status.md": "7a04c3452f913ee38262dd0c841538a8baf5ee98"
+  },
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-36-2026-10-27.md",
+      "sha": "0d4d062d23c2e254d31ff156f033a552505cd5e0",
+      "title": "AUTO-36",
+      "urls": [
+        "https://www.notion.com/en-gb/help/guides/databases-reimagined-whats-changed",
+        "https://www.nngroup.com/articles/dropdown-list/",
+        "https://www.notion.com/en-gb/help/guides/three-key-databases-for-teams-and-how-to-use-them",
+        "https://www.nngroup.com/articles/4-principles-reduce-cognitive-load/"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/guides/databases-reimagined-whats-changed",
+        "https://www.nngroup.com/articles/dropdown-list/",
+        "https://www.notion.com/help/guides/three-key-databases-for-teams-and-how-to-use-them",
+        "https://www.nngroup.com/articles/4-principles-reduce-cognitive-load/"
+      ],
+      "reading_metadata": [
+        "Historical file fully read. Historical reading date 2026-10-27; S01 publication date unknown, S02 Huei-Hsin Wang 2026-07-17 as recorded, not independently verified. Original images/videos not fully reviewed.",
+        "S01: shared source identity differs from view filter scope; personal quick filters cannot certify shared eligibility totals; tabs can obstruct simultaneous comparison. S02: dropdown compactness trades off discovery and selection context; a valid default period can still be wrong for historical records. Do not infer custom combobox support in Notion. Related semantic overlaps with AUTO-33 progressive disclosure and AUTO-34 necessary context, AUTO-35 historical date/price and unknown-state distinctions; not global novelty.",
+        "R01 three-key-databases explicitly duplicate evidence-batch-03; generic team entities cannot replace distinct business entities. R02 4-principles-reduce-cognitive-load explicitly duplicate AUTO-25 (indexed path ce254f271ad507a80d669c88124b14eccfa67f85); selective disclosure cannot hide daily decision-critical values. Neither targeted revisit counts as R2. S01/S02 remain historical candidates, not certified new global sources."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "Scheduled supervision; baseline 113 valid historical paths including three unmerged shards. Core SHAs unchanged from prior verified snapshot. No original-source or global semantic certification.",
+  "next": "AUTO-37 if still uncovered; merge verified increments when practical."
+}
