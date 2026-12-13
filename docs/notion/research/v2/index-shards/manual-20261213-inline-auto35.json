@@ -1,0 +1,37 @@
+{
+  "trace": "manual-20261213-inline-auto35",
+  "baseline_main": "5ff4bf4a77d968df4de66a3e5851a552839a98ce",
+  "kind": "historical_index_only",
+  "core_shas": {
+    "README.md": "51c750119a207e195b675f0613f43cbde9956d67",
+    "AGENTS.md": "e541f9d79fcb7a28126f70ebafe290ad0bc349b6",
+    "docs/system/source-of-truth.md": "a26ac4c914f3e5e853464d9f0515033f2e3d62c0",
+    "docs/notion/AGENTS.md": "2ea2873a4a2d2930c68d5fb477c685f3ae01a462",
+    "docs/notion/sources.md": "4cb54a075ad9243054d899ec715ca2a68140dd80",
+    "docs/notion/decision-log.md": "f7bd5c93b9fa184b33a14e03a0c33606f05b0596",
+    "docs/notion/acceptance-status.md": "7a04c3452f913ee38262dd0c841538a8baf5ee98"
+  },
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-35-2026-10-27.md",
+      "sha": "4e2ad7ed6b3b75fce4ed322ba046468f1005ca88",
+      "title": "AUTO-35",
+      "urls": [
+        "https://www.nngroup.com/articles/date-input/",
+        "https://www.nngroup.com/articles/front-end-style-guides/"
+      ],
+      "normalized_urls": [
+        "https://www.nngroup.com/articles/date-input/",
+        "https://www.nngroup.com/articles/front-end-style-guides/"
+      ],
+      "reading_metadata": [
+        "Historical file fully reviewed; Angie Li 2017-01-22 and Page Laubheimer 2016-03-27 as recorded; original main text read 2026-10-27; original figures and product demonstrations not independently reviewed.",
+        "Date entry UX does not establish subsidy eligibility, actual date vs booking date, era/calendar format or immutable historical price. Component guides only cover actually needed UI; visual consistency must preserve unknown, zero, not applicable and unloaded distinctions; generic frontend capability is not Notion capability. Overlaps AUTO-13/27/31/34 on unknown and necessary context and AUTO-30 on date mutation; historical 40-file search does not establish global uniqueness."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "Immediate automation invocation ran inline in current conversation, not unattended. Separate from manual AUTO-34 environment test. Historical index only; no self-validation of research event. Latest tree rechecked after inline research event commit.",
+  "next": "Continue next uncovered historical AUTO-36; merge cache only as needed; independently review candidate evidence."
+}
