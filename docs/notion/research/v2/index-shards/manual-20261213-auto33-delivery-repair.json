@@ -1,0 +1,41 @@
+{
+  "trace": "manual-20261213-auto33-delivery-repair",
+  "baseline_main": "acd4c10a12e7de209bd0214021c932ab4e05d738",
+  "kind": "historical_index_only",
+  "core_shas": {
+    "README.md": "51c750119a207e195b675f0613f43cbde9956d67",
+    "AGENTS.md": "e541f9d79fcb7a28126f70ebafe290ad0bc349b6",
+    "docs/system/source-of-truth.md": "a26ac4c914f3e5e853464d9f0515033f2e3d62c0",
+    "docs/notion/AGENTS.md": "2ea2873a4a2d2930c68d5fb477c685f3ae01a462",
+    "docs/notion/sources.md": "4cb54a075ad9243054d899ec715ca2a68140dd80",
+    "docs/notion/decision-log.md": "f7bd5c93b9fa184b33a14e03a0c33606f05b0596",
+    "docs/notion/acceptance-status.md": "7a04c3452f913ee38262dd0c841538a8baf5ee98"
+  },
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-33-2026-10-27.md",
+      "sha": "d0ab470c0cf5eb064899ac1bd422d258d9e60230",
+      "title": "AUTO-33",
+      "urls": [
+        "https://www.nngroup.com/articles/category-names-suck/",
+        "https://www.nngroup.com/articles/content-dispersion-methodology/",
+        "https://www.nngroup.com/articles/progressive-disclosure/",
+        "https://www.nngroup.com/articles/recognition-and-recall/"
+      ],
+      "normalized_urls": [
+        "https://www.nngroup.com/articles/category-names-suck/",
+        "https://www.nngroup.com/articles/content-dispersion-methodology/",
+        "https://www.nngroup.com/articles/progressive-disclosure/",
+        "https://www.nngroup.com/articles/recognition-and-recall/"
+      ],
+      "reading_metadata": [
+        "Historical file fully read; original article figures, prototypes and external research materials not independently rechecked. Historical reading 2026-10-27; publication dates/author metadata are historical claims, not verified today.",
+        "Category names: labels must predict task content; brevity alone harms recognition. Content dispersion study: prototype element counts and whitespace are descriptive, not universal layout KPIs; confounding brand/image/price differences and small pilot/main sample constrain transfer. Progressive disclosure explicitly duplicate U01; recognition-and-recall explicitly duplicate batch-02/AUTO-22. Related semantic overlap AUTO-25/32 on cross-group comparison and progressive disclosure; no strict R2 or global novelty claimed."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "Manual execution test of direct branch/tree → fixed file → create-only shard → readback, not an autonomous run. Existing cache had 110 valid entries and no unmerged shards; concurrent research event detected, refreshed head and preserved it.",
+  "next": "AUTO-34 or independent candidate verification. Research side should pursue original-source gaps in parallel."
+}
