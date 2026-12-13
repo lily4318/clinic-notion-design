@@ -1,0 +1,37 @@
+{
+  "trace": "manual-20261213-auto34-environment-test",
+  "baseline_main": "05f9fa5f44576d1573f69a2e587d4d6a8011a7a5",
+  "kind": "historical_index_only",
+  "core_shas": {
+    "README.md": "51c750119a207e195b675f0613f43cbde9956d67",
+    "AGENTS.md": "e541f9d79fcb7a28126f70ebafe290ad0bc349b6",
+    "docs/system/source-of-truth.md": "a26ac4c914f3e5e853464d9f0515033f2e3d62c0",
+    "docs/notion/AGENTS.md": "2ea2873a4a2d2930c68d5fb477c685f3ae01a462",
+    "docs/notion/sources.md": "4cb54a075ad9243054d899ec715ca2a68140dd80",
+    "docs/notion/decision-log.md": "f7bd5c93b9fa184b33a14e03a0c33606f05b0596",
+    "docs/notion/acceptance-status.md": "7a04c3452f913ee38262dd0c841538a8baf5ee98"
+  },
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-34-2026-10-27.md",
+      "sha": "88cd54efe559e319973ce4bb96bdf86cfce74f58",
+      "title": "AUTO-34",
+      "urls": [
+        "https://www.nngroup.com/articles/complex-application-design/",
+        "https://www.nngroup.com/articles/usability-heuristics-complex-applications/"
+      ],
+      "normalized_urls": [
+        "https://www.nngroup.com/articles/complex-application-design/",
+        "https://www.nngroup.com/articles/usability-heuristics-complex-applications/"
+      ],
+      "reading_metadata": [
+        "Historical file fully reviewed. Kate Kaplan, historical publication dates 2020-11-08 and 2021-08-15, read 2026-10-27; original images and interactive/video material not independently reviewed. No formal reading credit.",
+        "Safe learning must not allow mutation of production records; contextual shortcuts must preserve eligibility checks. Preserve interruption context from existing state/history before adding mandatory notes. Progressive disclosure must not conceal necessary cross-period data. System save success is not business verification; generic undo guidelines do not guarantee atomic Notion recovery. Overlaps AUTO-25/32 on disclosure, AUTO-30 on interruption, AUTO-13/27/28 on zero and validation. Historical record distinguishes strategies-complex-application-design from complex-application-design; do not merge solely by title/topic."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "Manual environment test, not scheduled-run success. 110 cached historical paths plus verified AUTO-33 shard = 111 before this write; global semantic dedup and original media completeness unverified.",
+  "next": "Select next uncovered historical file AUTO-35; independent scheduled delivery must be verified separately."
+}
