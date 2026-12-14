@@ -1,0 +1,38 @@
+{
+  "trace": "supervision-20261214-auto37",
+  "baseline_main": "6c964289ac0fc77f44b25791766eb614a8761f66",
+  "kind": "historical_index_only",
+  "core_shas": {
+    "AGENTS.md": "e541f9d79fcb7a28126f70ebafe290ad0bc349b6",
+    "README.md": "51c750119a207e195b675f0613f43cbde9956d67",
+    "docs/notion/AGENTS.md": "2ea2873a4a2d2930c68d5fb477c685f3ae01a462",
+    "docs/notion/acceptance-status.md": "7a04c3452f913ee38262dd0c841538a8baf5ee98",
+    "docs/notion/decision-log.md": "f7bd5c93b9fa184b33a14e03a0c33606f05b0596",
+    "docs/notion/sources.md": "4cb54a075ad9243054d899ec715ca2a68140dd80",
+    "docs/system/source-of-truth.md": "a26ac4c914f3e5e853464d9f0515033f2e3d62c0"
+  },
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-37-2026-10-27.md",
+      "sha": "d0183aa5d81ff21d625ff121e72f5b34f7e49cb2",
+      "title": "AUTO-37",
+      "urls": [
+        "https://www.nngroup.com/articles/ui-accelerators/",
+        "https://www.nngroup.com/articles/alphabetical-sorting-must-mostly-die/"
+      ],
+      "normalized_urls": [
+        "https://www.nngroup.com/articles/ui-accelerators/",
+        "https://www.nngroup.com/articles/alphabetical-sorting-must-mostly-die/"
+      ],
+      "reading_metadata": [
+        "Historical document fully read 2026-12-14. Original historical reading 2026-10-27; Rachel Krause and Aurora Harley 2024-10-18; Jakob Nielsen 2010-10-03, as recorded, not independently verified. Original figures not fully reviewed.",
+        "Accelerators must preserve ordinary safe workflow, validation and recovery. High-frequency read-only shortcuts differ from cross-period batch mutations. New synthesis example (not original-source counterexample certification): a bulk confirmation shortcut that validates each row against a stale period snapshot can still commit wrong eligibility after a concurrent period revision; fewer clicks do not establish transactional correctness. Notion native support untested.",
+        "Natural temporal or business sorting is preferable to alphabetical sorting when order has meaning, but display rank is not effective-date selection. Local overlap with AUTO-35 historical date/price and AUTO-36 default period and shared eligibility scope; distinct emphasis on shortcut safety and separation of sort from rule. No global novelty claim."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "114 valid historical paths before this shard, derived from SHA-matched cache inputs plus all four unmerged shards. Seven core SHAs match AUTO-36. Historical index only; no independent original-source reading or global semantic certification.",
+  "next": "Select next uncovered historical file from current tree minus valid cache and shard records; AUTO-38 if still uncovered."
+}
