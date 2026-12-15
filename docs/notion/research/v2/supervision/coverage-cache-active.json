@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "baseline_main": "f3e42f8b487242cbdb9479244e352f444f1250d0",
+  "baseline_main": "65c3cd18de73cb3e647ba96aa678c0cd65e7bb0c",
   "inputs": [
     {
       "path": "docs/notion/research/v2/bootstrap-2026-12-07.json",
@@ -633,9 +633,49 @@
           "sha": "5e40620b0c0402d5aa224eb382cf861b1040524e"
         }
       ]
+    },
+    {
+      "path": "docs/notion/research/v2/index-shards/manual-20261213-auto33-delivery-repair.json",
+      "sha": "96ebda96b3b6c46a322ffc51796b97cac4801c58",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-33-2026-10-27.md",
+          "sha": "d0ab470c0cf5eb064899ac1bd422d258d9e60230"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/index-shards/manual-20261213-auto34-environment-test.json",
+      "sha": "25222bebbb07fb96ea5a4923d5f992537fdbea57",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-34-2026-10-27.md",
+          "sha": "88cd54efe559e319973ce4bb96bdf86cfce74f58"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/index-shards/manual-20261213-inline-auto35.json",
+      "sha": "d3e9a1dbf34d1e246501d38f2f1b4dc79d44c7f1",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-35-2026-10-27.md",
+          "sha": "4e2ad7ed6b3b75fce4ed322ba046468f1005ca88"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/index-shards/supervision-20261213-auto36.json",
+      "sha": "69224ef4a68bd8b65d40d7a706d09bb232057651",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-36-2026-10-27.md",
+          "sha": "0d4d062d23c2e254d31ff156f033a552505cd5e0"
+        }
+      ]
     }
   ],
-  "coverage": 110,
+  "coverage": 114,
   "total": 186,
   "limits": "Derived SHA coverage only. Recompute against current tree; invalidate changed/deleted inputs, load new inputs. No certified rounds.",
   "recovery": "single-unit incremental state machine; coverage only"
