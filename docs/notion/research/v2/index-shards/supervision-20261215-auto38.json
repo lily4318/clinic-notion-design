@@ -1,0 +1,38 @@
+{
+  "trace": "supervision-20261215-auto38",
+  "baseline_main": "5ad28b043d7fb57217b0155259c556d73ebac8d4",
+  "kind": "historical_index_only",
+  "core_shas": {
+    "AGENTS.md": "e541f9d79fcb7a28126f70ebafe290ad0bc349b6",
+    "README.md": "51c750119a207e195b675f0613f43cbde9956d67",
+    "docs/notion/AGENTS.md": "2ea2873a4a2d2930c68d5fb477c685f3ae01a462",
+    "docs/notion/acceptance-status.md": "7a04c3452f913ee38262dd0c841538a8baf5ee98",
+    "docs/notion/decision-log.md": "f7bd5c93b9fa184b33a14e03a0c33606f05b0596",
+    "docs/notion/sources.md": "4cb54a075ad9243054d899ec715ca2a68140dd80",
+    "docs/system/source-of-truth.md": "a26ac4c914f3e5e853464d9f0515033f2e3d62c0"
+  },
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-38-2026-10-27.md",
+      "sha": "55666356188d722a1d52f10715aec281eb0ff76f",
+      "title": "AUTO-38",
+      "urls": [
+        "https://www.notion.com/help/guides/using-database-templates-for-teams",
+        "https://www.notion.com/help/intro-to-databases"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/guides/using-database-templates-for-teams",
+        "https://www.notion.com/help/intro-to-databases"
+      ],
+      "reading_metadata": [
+        "Historical document fully read 2026-12-15; original historical reading 2026-10-27. Notion official; author/date not confirmed. Original images, videos, interactive templates and actual role tests not independently reviewed.",
+        "Template defaults standardize entry but do not establish effective-date eligibility or historical price. Local overlap with AUTO-35 date/price and AUTO-36 default period; do not certify novelty. Intro to databases explicitly duplicate DS-025/N15; historical summary-to-text upgrade is not R2. Can edit content distinguishes source schema/views from editable linked views; view locks prevent accidental edits rather than enforce authorization. Shared filter scope overlaps AUTO-36, but permission boundary is distinct.",
+        "New synthesis hypothesis: a reusable template embeds a linked view filtered to the current period; after a period rollover an authorized staff member duplicates an old page and changes the linked filter, exposing records outside the intended operational scope while the source view remains locked. Neither template nor lock enforces least privilege; actual access depends on source permissions. Test only in authorized synthetic environment; no native test or global novelty certification here. Hide only non-decision-critical fields."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "115 valid historical paths before write. All five unmerged shards read in batches 4+1; seven core SHAs match prior shard. Historical indexing only; no original-source independent reading or global semantic certification.",
+  "next": "Recompute coverage against current tree and select next uncovered historical file; AUTO-39 if still uncovered."
+}
