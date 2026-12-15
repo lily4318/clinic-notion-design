@@ -1,0 +1,29 @@
+{
+  "trace": "supervision-20261216-auto41",
+  "baseline_main": "f626a4404ae781da97375b0482fdf09efe0cd55b",
+  "kind": "historical_index_only",
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-41-2026-10-27.md",
+      "sha": "4ece4ea276a29308abf4fae21a0eaa61a9494e97",
+      "title": "AUTO-41",
+      "urls": [
+        "https://www.nngroup.com/articles/mobile-tables/",
+        "https://www.nngroup.com/articles/ai-data-prototype-testing/"
+      ],
+      "normalized_urls": [
+        "https://www.nngroup.com/articles/mobile-tables/",
+        "https://www.nngroup.com/articles/ai-data-prototype-testing/"
+      ],
+      "reading_metadata": [
+        "Historical document fully reviewed 2026-12-16. Historical original main-text reading 2026-10-27; Amy Schade 2017-09-17 and Evan Sunwall 2024-09-06, metadata as recorded, not independently verified. Original images and demonstrations not fully reviewed.",
+        "Mobile table design must preserve simultaneous comparison of decision-critical fields, rather than merely reduce column count. Local conceptual overlap with AUTO-39 on necessary visible fields and filtering, and AUTO-40 on unknown versus confirmed states. Mock data must satisfy relational and arithmetic constraints; visually plausible examples and AI assertions do not prove formula correctness or real eligibility. Historical C1 examples are not certified novel.",
+        "Untested synthesis hypothesis: a mobile comparison shows a current-period balance beside a historical session charge, both individually correct but referencing different periods. Require explicit period context for each value and test a deliberately mismatched-period fixture, including a valid zero balance. This extends historical C1, not a certified new counterexample. No native Notion test."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "Local comparison against AUTO-39 and AUTO-40 index summaries only. No independent original full reading, global semantic deduplication or formal acceptance. No fixed core SHA gate.",
+  "next": "Select next uncovered historical file using current index evidence; AUTO-42 if still uncovered."
+}
