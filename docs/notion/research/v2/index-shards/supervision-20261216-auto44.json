@@ -1,0 +1,29 @@
+{
+  "trace": "supervision-20261216-auto44",
+  "baseline_main": "2a47271ebbae12af666e0ebbe81e75af9764344b",
+  "kind": "historical_index_only",
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-44-2026-10-27.md",
+      "sha": "fec6ce5532399ee5e4fd03e579d15aa0ace55f7d",
+      "title": "AUTO-44",
+      "urls": [
+        "https://www.notion.com/en-gb/help/customize-your-database",
+        "https://www.notion.com/help/database-properties"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/customize-your-database",
+        "https://www.notion.com/help/database-properties"
+      ],
+      "reading_metadata": [
+        "Full historical record read. Both official Notion sources explicitly duplicate DS-023 and DS-022/N11; checked DS-022/023 rows and synthesis in evidence-batch-02. Historical targeted text reread 2026-10-27 is not complete R2; original publication dates and media not verified.",
+        "Database-wide layout/lock and view-specific color/visibility have distinct scope. Earlier batch already records shared schema/layout impact and text status versus color; do not claim these as novel. Historical record adds concrete formula/rollup property-comment limitation and distinguishes per-database property limit from aggregate count; current product capability and role interaction remain unverified.",
+        "Pending synthesis hypothesis: a reviewer records approval in a comment on an editable input amount, then another authorized user changes that input and recalculates the formula. Even if the comment persists, it may refer to a previous amount; a comment alone cannot establish approval of the current computed value. Test whether an existing approval record binds the reviewed amount and period before proposing any new field. No native test or global novelty certification."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "Historical indexing only. Local dedup against evidence-batch-02 DS-022/023 and its synthesis. AUTO-43 already indexed in previously unloaded shard, so skipped rather than duplicated. No original-source full media review or independent acceptance.",
+  "next": "Select next uncovered historical document, likely AUTO-45; reconcile pending shards opportunistically without blocking research."
+}
