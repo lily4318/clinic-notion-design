@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "baseline_main": "65c3cd18de73cb3e647ba96aa678c0cd65e7bb0c",
+  "baseline_main": "cbe81c8aa30924584bdf463af262a99635469982",
   "inputs": [
     {
       "path": "docs/notion/research/v2/bootstrap-2026-12-07.json",
@@ -673,9 +673,29 @@
           "sha": "0d4d062d23c2e254d31ff156f033a552505cd5e0"
         }
       ]
+    },
+    {
+      "path": "docs/notion/research/v2/index-shards/supervision-20261214-auto37.json",
+      "sha": "a87b89cacd0f5ca14eeba0ab42fd76de6816767b",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-37-2026-10-27.md",
+          "sha": "d0183aa5d81ff21d625ff121e72f5b34f7e49cb2"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/index-shards/supervision-20261215-auto38.json",
+      "sha": "7f2e7ca6931e98791e13166b76d978828bcc263d",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-38-2026-10-27.md",
+          "sha": "55666356188d722a1d52f10715aec281eb0ff76f"
+        }
+      ]
     }
   ],
-  "coverage": 114,
+  "coverage": 116,
   "total": 186,
   "limits": "Derived SHA coverage only. Recompute against current tree; invalidate changed/deleted inputs, load new inputs. No certified rounds.",
   "recovery": "single-unit incremental state machine; coverage only"
