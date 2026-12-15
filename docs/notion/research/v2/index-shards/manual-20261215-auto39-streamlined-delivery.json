@@ -1,0 +1,38 @@
+{
+  "trace": "manual-20261215-auto39-streamlined-delivery",
+  "baseline_main": "a3a4a6a0d6ecdbafb1364d99ef9b43f789ff3091",
+  "kind": "historical_index_only",
+  "core_shas": {
+    "AGENTS.md": "e541f9d79fcb7a28126f70ebafe290ad0bc349b6",
+    "README.md": "51c750119a207e195b675f0613f43cbde9956d67",
+    "docs/notion/AGENTS.md": "2ea2873a4a2d2930c68d5fb477c685f3ae01a462",
+    "docs/notion/acceptance-status.md": "7a04c3452f913ee38262dd0c841538a8baf5ee98",
+    "docs/notion/decision-log.md": "f7bd5c93b9fa184b33a14e03a0c33606f05b0596",
+    "docs/notion/sources.md": "4cb54a075ad9243054d899ec715ca2a68140dd80",
+    "docs/system/source-of-truth.md": "a26ac4c914f3e5e853464d9f0515033f2e3d62c0"
+  },
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-39-2026-10-27.md",
+      "sha": "a3ef1a0f72cf3815552ea624479f0dc3a8112b5e",
+      "title": "AUTO-39",
+      "urls": [
+        "https://www.nngroup.com/articles/filters-vs-facets/",
+        "https://www.nngroup.com/articles/find-navigation-desktop-not-hamburger/"
+      ],
+      "normalized_urls": [
+        "https://www.nngroup.com/articles/filters-vs-facets/",
+        "https://www.nngroup.com/articles/find-navigation-desktop-not-hamburger/"
+      ],
+      "reading_metadata": [
+        "Full historical document reviewed. Historical metadata: Kathryn Whitenton, 2014-03-16; Kara Pernice and Raluca Budiu, 2016-07-24. Historical main text read 2026-10-27, original images/graphs/screenshots and linked methods not fully reviewed; neither source gets a formal round.",
+        "Facets require task-relevant metadata and maintenance; zero filtered rows cannot establish absence or ineligibility. Local overlap AUTO-36 and AUTO-38 on view scope versus authority, AUTO-34 on progressive disclosure. Navigation discoverability depends on labeling, contrast and placement; old general website usage data not transferable directly to clinic or Notion. Avoid both hidden necessary entries and exhaustive navigation.",
+        "Concrete hypothesis, not globally novel or native-tested: an otherwise correct current-period filter silently excludes records with unknown period; a narrowly scoped exception list for missing period may reduce risk without adding six facets. Distinguish missing metadata from verified exclusion; this elaborates historical C1 and is not a new certified counterexample."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "Manual streamlined architecture test. Cache reconciled to 116 SHA-valid paths; zero unmerged inputs before selecting AUTO-39. No original-media review, global semantic certification or independent acceptance.",
+  "next": "Select next uncovered file by current SHA difference; merge verified increment into existing cache in bounded batch."
+}
