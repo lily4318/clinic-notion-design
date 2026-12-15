@@ -1,0 +1,29 @@
+{
+  "trace": "supervision-20261216-auto40",
+  "baseline_main": "a13650de27f5c753ac438191b963f71a900bad5d",
+  "kind": "historical_index_only",
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-40-2026-10-27.md",
+      "sha": "3859ceeb72f9d2ed6939da82bff4f3e951caf6f9",
+      "title": "AUTO-40",
+      "urls": [
+        "https://www.nngroup.com/articles/error-message-guidelines/",
+        "https://www.nngroup.com/articles/confirmation-dialog/"
+      ],
+      "normalized_urls": [
+        "https://www.nngroup.com/articles/error-message-guidelines/",
+        "https://www.nngroup.com/articles/confirmation-dialog/"
+      ],
+      "reading_metadata": [
+        "Historical document fully read 2026-12-16. Historical original main-text reading 2026-10-27; original images and demonstrations not independently reviewed. S01 Tim Neusesser and Evan Sunwall, 2023-05-14; S02 Jakob Nielsen, 2018-02-18, historical record reports review 2026-08-07. Metadata not independently verified against original.",
+        "Compared full AUTO-28 and AUTO-32 historical documents. S01 is a distinct canonical URL but its unknown-versus-error counterexample substantially overlaps AUTO28-S01 and AUTO32-S02; S02 warning fatigue and cross-period batch-edit counterexample overlap AUTO28-S02. Do not certify either as novel. S02 adds role-limited disclosure in confirmation text, not proof of native Notion capability.",
+        "Synthesis hypothesis: a concurrent update changes the affected set after a batch confirmation is displayed; confirmation alone cannot guarantee the executed set matches the preview. For consequential operations, bind confirmation to the actual affected set or re-preview only when that set materially changes; unrelated version changes should not block. This is an untested hypothesis, not globally novel or an independent original-source reading."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "Historical indexing only; local semantic overlap checked against AUTO-28 and AUTO-32. No original-source full reading or independent acceptance. No fixed core SHA gate.",
+  "next": "Select next uncovered historical file from current index evidence; AUTO-41 if still uncovered."
+}
