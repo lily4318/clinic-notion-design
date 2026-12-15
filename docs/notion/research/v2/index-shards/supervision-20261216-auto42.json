@@ -1,0 +1,29 @@
+{
+  "trace": "supervision-20261216-auto42",
+  "baseline_main": "53582fba6467489d1ac04494367c9630e8fc6247",
+  "kind": "historical_index_only",
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-42-2026-10-27.md",
+      "sha": "1dd69285f7e5ca07ec409c4b5b7221f7a3e5df82",
+      "title": "AUTO-42",
+      "urls": [
+        "https://www.nngroup.com/articles/listbox-dropdown/",
+        "https://www.nngroup.com/articles/info-tips-bad/"
+      ],
+      "normalized_urls": [
+        "https://www.nngroup.com/articles/listbox-dropdown/",
+        "https://www.nngroup.com/articles/info-tips-bad/"
+      ],
+      "reading_metadata": [
+        "Full historical document reviewed 2026-12-16. Historical main-text reading 2026-10-27; Anna Kaley 2020-04-12 and Kate Kaplan 2026-01-23 as recorded, not independently verified. Original images not individually reviewed.",
+        "Selection control visibility and valid options do not establish service-date eligibility; default latest period can corrupt historical entry. Local conceptual overlap with AUTO-41 period mismatch and AUTO-39 necessary visible information. Info tips must not hide decision-critical eligibility; overlaps AUTO-40 unknown versus error and AUTO-41 necessary comparison context. These are not certified novel.",
+        "Untested synthesis: distinguish an optional explanation of why a period is ineligible from a visible ineligibility state. A historical record with a valid archived period should remain interpretable even when that period is no longer selectable for new entries. Test historical display and new-entry selection separately; do not assume native Notion controls support this. No global novelty or native verification."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "Local comparison against AUTO-39–41 shard summaries only. No independent original-source full reading or global semantic certification. No cache write required.",
+  "next": "Select next uncovered historical file using current evidence; AUTO-43 if still uncovered."
+}
