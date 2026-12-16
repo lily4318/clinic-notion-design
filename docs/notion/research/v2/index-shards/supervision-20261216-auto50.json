@@ -1,0 +1,25 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-50-2026-10-27.md",
+      "sha": "c2f48f7401bc553357bb9527ff7032b798294079",
+      "title": "AUTO-50",
+      "urls": [
+        "https://design-system.service.gov.uk/components/summary-list/",
+        "https://design-system.service.gov.uk/components/tag/"
+      ],
+      "normalized_urls": [
+        "https://design-system.service.gov.uk/components/summary-list/",
+        "https://design-system.service.gov.uk/components/tag/"
+      ],
+      "reading_metadata": [
+        "Historical file fully read 2026-12-16; historical reading 2026-10-27; GOV.UK Design System team, publication dates unverified. Original examples, code and images not independently checked.",
+        "Local indexed URL matches: []. No global semantic uniqueness or slot claim.",
+        "Summary list distinguishes single-object review from cross-record comparison. Tag conveys status, not action; text semantics must survive color differences. Overlaps AUTO-49 status visibility and AUTO-44 color versus approval.",
+        "Pending synthetic hypothesis: two sessions have identical displayed remaining balance but different grant periods and different eligibility states. A summary card with generic status hides the distinction; compare existing table columns for period and eligibility against single-record detail. Positive: single-record review retains labeled period and eligibility without redundant inputs. Negative: equal balances must not imply interchangeable eligibility. This is an integration hypothesis, not proven globally novel; no native Notion capability claimed.",
+        "Next: independently inspect official examples and code, resolve source aliases and compare existing counterexamples before any slot credit."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
