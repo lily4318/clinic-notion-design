@@ -1,0 +1,25 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-55-2026-10-27.md",
+      "sha": "d75dab23104b15941b4f7d394331630c777bdc42",
+      "title": "AUTO-55",
+      "urls": [
+        "https://design-system.service.gov.uk/patterns/navigate-a-service/",
+        "https://design-system.service.gov.uk/patterns/step-by-step-navigation/"
+      ],
+      "normalized_urls": [
+        "https://design-system.service.gov.uk/patterns/navigate-a-service/",
+        "https://design-system.service.gov.uk/patterns/step-by-step-navigation/"
+      ],
+      "reading_metadata": [
+        "Historical document fully read 2026-12-16; historical reading 2026-10-27; GOV.UK Design System team; publication dates unverified. Original pages and examples not independently inspected this run.",
+        "Local indexed URL matches: []. Global semantic uniqueness and slots unverified.",
+        "Multi-task service navigation differs from ordered cross-service journeys; the historical record explicitly says step-by-step navigation is prototype-only in the design system and not a govuk-frontend component. AUTO-43 already covers navigation versus visible comparison space; AUTO-47 covers wizard sequencing; AUTO-53 covers flexible task order and completion versus approval. No novelty credit.",
+        "Pending synthetic boundary: external eligibility evidence is delayed while an unrelated session receipt is due. Positive: allow receipt recording independently while keeping eligibility pending; negative: block unrelated receipt because eligibility step is incomplete, or infer eligibility from receipt completion. If receipt amount actually depends on eligibility, do not treat it as independent. Prefer existing records and views, no native test or global novelty claim.",
+        "Next: independently verify the official step-by-step pattern scope and examples; compare dependency boundary against historical counterexamples before any slot credit."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
