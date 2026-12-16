@@ -1,0 +1,30 @@
+{
+  "trace": "supervision-20261216-auto46",
+  "baseline_main": "b2a88700c3b9765e96d1f7eb6eeef993c7e57216",
+  "kind": "historical_index_only",
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-46-2026-10-27.md",
+      "sha": "88281f80eb74609e22f9f9446c2f4618964477a4",
+      "title": "AUTO-46",
+      "urls": [
+        "https://www.notion.com/help/database-buttons",
+        "https://www.notion.com/help/database-automations"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/database-buttons",
+        "https://www.notion.com/help/database-automations"
+      ],
+      "reading_metadata": [
+        "Historical file fully read 2026-12-16; Notion Help, publication dates unspecified, historical targeted reading 2026-10-27. Original images and video not independently reviewed.",
+        "Historical aliases N12/batch-03 and MANUAL-01-02; exact URL matches in current index: . No new canonical source or slot claimed.",
+        "Confirmation action is not eligibility verification; button-to-automation does not establish atomicity or automation-to-automation chaining. Historical source reports silent formula/webhook failures; current official capability not independently verified.",
+        "Additional hypothesis: compare derived usage from eligible session records against incremented counters after duplicate confirmation, partial failure, and correction of a historical session. Expected derived total follows eligible records exactly; counter drift is a failure. Also test excluded/cancelled sessions and period boundaries. Not native-tested or globally novelty-certified."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "Historical index only; exact URL local comparison, not global semantic deduplication or independent original-source acceptance.",
+  "next": "Select next uncovered historical file; prioritize original-source gaps when feasible."
+}
