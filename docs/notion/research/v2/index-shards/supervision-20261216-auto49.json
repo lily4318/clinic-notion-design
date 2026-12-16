@@ -1,0 +1,25 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-49-2026-10-27.md",
+      "sha": "0a608406c28471cecb0e8dfe9602da677adcc4a1",
+      "title": "AUTO-49",
+      "urls": [
+        "https://www.nngroup.com/articles/accordions-complex-content/",
+        "https://www.nngroup.com/articles/visibility-system-status/"
+      ],
+      "normalized_urls": [
+        "https://www.nngroup.com/articles/accordions-complex-content/",
+        "https://www.nngroup.com/articles/visibility-system-status/"
+      ],
+      "reading_metadata": [
+        "Historical file fully read 2026-12-16; historical reading 2026-10-27; Hoa Loranger 2014-05-18 and Aurora Harley 2018-06-03 as reported by historical file. Original images, video and poster not independently inspected.",
+        "Local indexed URL matches: []. No global semantic uniqueness or slot claim.",
+        "Accordion tradeoffs overlap AUTO-48 contextual disclosure; status semantics overlap AUTO-46 operation versus downstream consistency. Distinguish action receipt, persistence and business approval; do not count overlapping principles as new.",
+        "Pending counterexample: an already approved synthetic grant record has a corrected service date, but its approval indicator remains unchanged. A collapsed audit section conceals the correction. Compare showing the approval applicability directly beside the corrected date versus showing a generic success indicator. Positive: unchanged approved records remain readable without expanding audit details. Negative: a correction affecting eligibility must not be treated as covered by the prior approval without evidence. Prefer existing history and views; no native capability or global novelty claim. Overlaps AUTO-44 approval invalidation, so this is a combined test hypothesis, not a new independent counterexample for credit.",
+        "Next: independently verify original media and compare approval applicability examples; otherwise index next uncovered historical file."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
