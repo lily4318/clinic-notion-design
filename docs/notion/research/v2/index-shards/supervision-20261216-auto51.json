@@ -1,0 +1,25 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-51-2026-10-27.md",
+      "sha": "bae6322ac235b76530b4c6cab38b0097d517e384",
+      "title": "AUTO-51",
+      "urls": [
+        "https://design-system.service.gov.uk/components/error-summary/",
+        "https://design-system.service.gov.uk/components/notification-banner/"
+      ],
+      "normalized_urls": [
+        "https://design-system.service.gov.uk/components/error-summary/",
+        "https://design-system.service.gov.uk/components/notification-banner/"
+      ],
+      "reading_metadata": [
+        "Historical file fully read 2026-12-16; historical reading 2026-10-27; GOV.UK Design System team; initial publication dates unverified. Original code, images and interactive examples not independently verified.",
+        "Local indexed URL matches: []. Global semantic uniqueness and slots unverified.",
+        "Distinguish correctable input errors from unresolved business eligibility; task-critical warnings belong in task context, not generic banners. Success must identify the completed stage. Overlaps AUTO-49 status visibility and AUTO-46 partial execution; not new credit.",
+        "Pending synthetic counterexample: a valid date and amount coexist with missing external eligibility evidence. A generic error summary that requires correcting every item may induce a false approval; a generic success banner after saving may conceal pending eligibility. Compare existing status text and field-level guidance without adding fields. Positive: save valid draft and clearly retain pending eligibility; negative: never label saved draft approved or force fabricated eligibility. If actual input is invalid, identify the correctable field instead. No native Notion validation or accessibility claim.",
+        "Next: independently inspect official examples and code, compare semantic aliases and counterexamples before slot credit."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
