@@ -1,0 +1,25 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-47-2026-10-27.md",
+      "sha": "2570816e62b4c18fe35b2e0005fa35dc7d747fb0",
+      "title": "AUTO-47",
+      "urls": [
+        "https://www.nngroup.com/articles/wizards/",
+        "https://www.nngroup.com/articles/reset-and-cancel-buttons/"
+      ],
+      "normalized_urls": [
+        "https://www.nngroup.com/articles/wizards/",
+        "https://www.nngroup.com/articles/reset-and-cancel-buttons/"
+      ],
+      "reading_metadata": [
+        "Historical document fully read 2026-12-16. Historical metadata: Raluca Budiu 2017-06-25; Jakob Nielsen 2000-04-15; historical reading 2026-10-27. Original articles and figures not independently read this run.",
+        "Exact normalized URL comparison against loaded current coverage records found no matches; global aliases and semantic uniqueness unresolved. No new canonical source or slot claimed.",
+        "Wizard tradeoff depends on frequency, branching and simultaneous comparison; reset of unsaved input differs from correction of persisted business data. AUTO-45 already covers stale period defaults and preservation of valid input; AUTO-46 covers partial automation failure and non-atomicity. These overlapping ideas are not new counterexamples.",
+        "Additional pending hypothesis: a low-frequency multi-step grant setup is interrupted after draft creation, then another administrator changes the effective period. On resume, compare preserving unrelated draft inputs while revalidating the changed period versus blindly restoring the entire draft or discarding it. Negative test: resuming must not silently submit an obsolete period or create a second grant record; positive test: unchanged period permits continuation without reentry. This combines prior ideas and is not certified semantically novel or native-tested. Prefer existing draft/record mechanisms if available; do not add a database solely for this hypothesis.",
+        "Next: index next uncovered historical file or independently verify original source and figures; compare interruption/resume hypothesis against remaining historical records before claiming novelty."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
