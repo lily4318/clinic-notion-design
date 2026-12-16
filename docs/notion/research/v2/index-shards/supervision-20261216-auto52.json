@@ -1,0 +1,25 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-52-2026-10-27.md",
+      "sha": "89b0a7f412eef53f8e9a0aecb9c568b51e6f3fc8",
+      "title": "AUTO-52",
+      "urls": [
+        "https://design-system.service.gov.uk/components/details/",
+        "https://design-system.service.gov.uk/components/warning-text/"
+      ],
+      "normalized_urls": [
+        "https://design-system.service.gov.uk/components/details/",
+        "https://design-system.service.gov.uk/components/warning-text/"
+      ],
+      "reading_metadata": [
+        "Historical document fully read 2026-12-16; historical reading 2026-10-27; GOV.UK Design System team; first publication dates unknown. Original examples, code and accessibility behavior not independently verified.",
+        "Local indexed URL matches: []. Global semantic uniqueness and slots unverified.",
+        "Details hides optional help, not decision-critical evidence. Warning text signals consequential risks, not unverified eligibility. Overlaps AUTO-48 disclosure and AUTO-51 pending eligibility; no new credit.",
+        "Pending synthetic counterexample: a confirmed deadline for submitting evidence approaches while eligibility remains unknown. Display the verified deadline and consequence separately from the unresolved eligibility status; optional instructions may be collapsed. Positive: warning identifies deadline without asserting ineligibility. Negative: hiding deadline in optional help or treating deadline as proof of rejection. Compare existing views and text before adding fields. No native Notion or accessibility validation.",
+        "Next: independently inspect official Details and Warning text examples and compare deadline counterexample with existing semantic index before slot credit."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
