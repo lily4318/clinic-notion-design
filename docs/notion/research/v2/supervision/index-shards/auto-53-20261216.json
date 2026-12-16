@@ -1,0 +1,25 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-53-2026-10-27.md",
+      "sha": "d8d58dcff8df17bb7792d6782e326136d2d20513",
+      "title": "AUTO-53",
+      "urls": [
+        "https://design-system.service.gov.uk/patterns/check-answers/",
+        "https://design-system.service.gov.uk/components/task-list/"
+      ],
+      "normalized_urls": [
+        "https://design-system.service.gov.uk/patterns/check-answers/",
+        "https://design-system.service.gov.uk/components/task-list/"
+      ],
+      "reading_metadata": [
+        "Historical document fully read 2026-12-16; historical reading 2026-10-27; GOV.UK Design System team; first publication dates unverified. Original examples, code and accessibility behavior not independently verified.",
+        "Local indexed URL matches: []. Global semantic uniqueness and slots unverified.",
+        "Check answers separates review from submission; Task list supports multi-session tasks with flexible ordering. Notion autosave is not a transactional submission boundary. Completion versus approval overlaps AUTO-49/51; no new credit.",
+        "Pending synthetic counterexample: two staff independently complete evidence collection and review while the underlying service date changes between those actions. A completed task list and a previously correct review do not establish that both refer to the same effective record. Positive: review current date/period and evidence before relying on approval; negative: infer approval solely from completed tasks. Compare existing evidence and views before adding fields; overlaps prior stale approval hypotheses, novelty not established. No native test.",
+        "Next: independently inspect official Check answers example and code; compare autosave and stale review boundaries with prior events before any slot credit."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
