@@ -1,0 +1,26 @@
+{
+  "trace": "SUP-AUTO54-20261216",
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-54-2026-10-27.md",
+      "sha": "0a77a2719a97889ab80b6c32784942da376a96ec",
+      "title": "AUTO-54",
+      "urls": [
+        "https://design-system.service.gov.uk/components/table/",
+        "https://design-system.service.gov.uk/components/pagination/"
+      ],
+      "normalized_urls": [
+        "https://design-system.service.gov.uk/components/table/",
+        "https://design-system.service.gov.uk/components/pagination/"
+      ],
+      "reading_metadata": [
+        "Historical document fully read 2026-12-16; historical reading 2026-10-27; GOV.UK Design System team; first publication dates unverified. Original examples, code, images and accessibility behavior not independently verified.",
+        "Local indexed URL matches: []. Global semantic uniqueness and slots unverified.",
+        "Table supports cross-record comparison; pagination is justified by usability or performance and filtering must apply to the whole collection. Display completeness is distinct from calculation completeness. Overlaps AUTO-50 comparison and AUTO-46 derived totals; no novelty credit.",
+        "Pending synthetic counterexample: 12 eligible sessions across two display pages of 10 and 2, quota 12; page-one count 10 must not yield remaining quota 2. Positive: whole-set eligible count 12, remaining 0 regardless of display page or sort; negative: page-local aggregation yields 2 or 10 remaining. Test filter change and page navigation without changing underlying records. Use existing relations and views before adding fields. Notion native behavior not tested; novelty unverified.",
+        "Next: independently read official Pagination examples and code, verify full-collection filtering boundary and compare prior counterexamples before any slot credit."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
