@@ -1,0 +1,30 @@
+{
+  "trace": "supervision-20261216-auto45",
+  "baseline_main": "ef392f3beaf4b1be06a04e519cc35350b7915ac3",
+  "kind": "historical_index_only",
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-45-2026-10-27.md",
+      "sha": "63744870ad2850f7b7864c5259f0d35921f2e91f",
+      "title": "AUTO-45",
+      "urls": [
+        "https://www.nngroup.com/articles/web-form-design/",
+        "https://www.nngroup.com/articles/recognition-and-recall/"
+      ],
+      "normalized_urls": [
+        "https://www.nngroup.com/articles/web-form-design/",
+        "https://www.nngroup.com/articles/recognition-and-recall/"
+      ],
+      "reading_metadata": [
+        "Historical document fully read 2026-12-16. Historical source metadata: Kathryn Whitenton, 2016-05-01; Raluca Budiu, 2024-01-15; historical reading 2026-10-27. Main text and captions only; original figures and cited studies not independently read this run.",
+        "Recognition and recall explicitly duplicates UX-018, independently confirmed against notion-deep-study-evidence-batch-02-2026-10-25.md. Historical targeted reread is not complete R2. Web form design remains a historical candidate, not certified globally unique.",
+        "Distinguish safe derived fields, historical snapshots and manual verification; recency-based options can mislead historical entry. Overlap with historical period/default and progressive disclosure themes; no new certified counterexample.",
+        "Additional test hypothesis: after validation rejects a historical service date, preserve other entered values but invalidate only the dependent period and price selection; compare against clearing the entire form and retaining a stale price. Verify historical amount remains unchanged on rejection and successful resubmission selects the correct period. Not native-tested or globally novelty-certified."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ],
+  "certified_rounds_added": 0,
+  "notes": "Loaded remaining two unmerged shards rather than repeating AUTO-43/44; 122 valid historical paths before delivery. Local duplicate check UX-018 only; no independent original-source full reading or global acceptance.",
+  "next": "Select next uncovered historical file from current records, likely AUTO-46; cache maintenance optional."
+}
