@@ -1,0 +1,25 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-48-2026-10-27.md",
+      "sha": "a6cb40f26db65122f875c584b4249030d0834514",
+      "title": "AUTO-48",
+      "urls": [
+        "https://www.nngroup.com/articles/progressive-disclosure/",
+        "https://www.nngroup.com/articles/slips/"
+      ],
+      "normalized_urls": [
+        "https://www.nngroup.com/articles/progressive-disclosure/",
+        "https://www.nngroup.com/articles/slips/"
+      ],
+      "reading_metadata": [
+        "Historical file fully read 2026-12-16; historical reading 2026-10-27; Jakob Nielsen 2006-12-03 and Page Laubheimer 2015-08-23. Original figures and linked PDF not independently read.",
+        "Local URL substring matches in current historical index: []. Global aliases and semantic uniqueness unresolved; no new source or slot claimed.",
+        "Progressive disclosure separates advanced options from core tasks; staged disclosure imposes sequence. Slips differ from mistaken goals. AUTO-47 already covers wizard tradeoffs and AUTO-45 covers stale defaults; do not claim these as new.",
+        "Pending counterexample: a rare retroactive grant exception is low-frequency but must be visible when reviewing a session whose date falls outside the normal period. Compare unconditional hiding of exception evidence versus contextual display only on affected rows. Positive case: ordinary rows need no extra maintenance input; negative case: reviewer must not approve an exceptional row without seeing the applicable authorization evidence. If no existing exception evidence exists, do not infer approval. This is a hypothesis, not globally novel or native-tested; prefer existing fields and views.",
+        "Next: compare against remaining historical exception/visibility examples or index next uncovered file; independently verify original figures before any slot claim."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
