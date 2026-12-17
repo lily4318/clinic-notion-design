@@ -1,0 +1,24 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-56-2026-10-27.md",
+      "sha": "69a28dfa1b81982870b393624ff7513610b3575f",
+      "title": "AUTO-56",
+      "urls": [
+        "https://design-system.service.gov.uk/components/checkboxes/",
+        "https://design-system.service.gov.uk/components/radios/"
+      ],
+      "normalized_urls": [
+        "https://design-system.service.gov.uk/components/checkboxes/",
+        "https://design-system.service.gov.uk/components/radios/"
+      ],
+      "reading_metadata": [
+        "Historical document fully read 2026-12-17; historical reading 2026-10-27, GOV.UK Design System team, publication dates unverified. Original pages and interactive examples not independently read this run.",
+        "Historical counterexamples: blank checkbox is not confirmed zero; mutually exclusive statuses are not multi-select; current default period may misprice historical sessions; unknown eligibility is not rejection. AUTO-55 concerns task dependencies and completion, not proof of eligibility. Prior reports flag AUTO-51/53 overlap; full semantic comparison pending.",
+        "Pending synthetic boundary: a previously confirmed zero external usage becomes stale when a later service is reported. Positive: use existing dated evidence and recompute affected period; negative: treat earlier explicit zero as permanent truth or default a historical session to current period. If no later evidence exists, do not invent usage. This is a proposed temporal-evidence counterexample, not verified novelty or native Notion behavior. Avoid new fields unless existing dated evidence is insufficient.",
+        "Next: independently inspect official checkbox and radio examples and compare temporal-evidence counterexample against AUTO-51/53 and all relevant events. No slot credit; historical index only."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
