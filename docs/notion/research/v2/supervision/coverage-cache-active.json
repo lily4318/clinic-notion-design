@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "baseline_main": "cbe81c8aa30924584bdf463af262a99635469982",
+  "baseline_main": "30e1e52f14db9276c9a7ccb2e0b43326506b7f53",
   "inputs": [
     {
       "path": "docs/notion/research/v2/bootstrap-2026-12-07.json",
@@ -693,9 +693,33 @@
           "sha": "55666356188d722a1d52f10715aec281eb0ff76f"
         }
       ]
+    },
+    {
+      "path": "docs/notion/research/v2/index-shards/supervision-20261216-auto43.json",
+      "sha": "7715e1bc4bbcf8ee207dfd60d594509ef01d3fed",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-43-2026-10-27.md",
+          "sha": "b243e99c8db5902a62273ceb8d0962f07a5c1c7b",
+          "title": "AUTO-43",
+          "urls": [
+            "https://www.nngroup.com/articles/sticky-headers/",
+            "https://www.nngroup.com/articles/vertical-nav/"
+          ],
+          "normalized_urls": [
+            "https://www.nngroup.com/articles/sticky-headers/",
+            "https://www.nngroup.com/articles/vertical-nav/"
+          ],
+          "reading_metadata": [
+            "Full historical record reviewed; Page Laubheimer, 2021-04-04 and 2021-05-16, NN/g. Historical main-text reading only; original images not verified. Sticky headers trade vertical content space against access; vertical navigation trades horizontal space against discoverability. Neither establishes Notion native capability.",
+            "Local conceptual overlap with AUTO-39 navigation discoverability and AUTO-41 mobile table comparison: preserve decision-critical visible fields, avoid treating more navigation as intrinsically better. Historical AUTO-43 itself identifies duplicate data-table and empty-state sources; do not count these. New synthesis hypothesis: compare a compact in-page jump link with persistent navigation during repeated cross-section reconciliation; measure task errors and simultaneous visibility of period/date/amount, not click count alone. This is an elaboration, not certified novel or native-tested."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
     }
   ],
-  "coverage": 116,
+  "coverage": 117,
   "total": 186,
   "limits": "Derived SHA coverage only. Recompute against current tree; invalidate changed/deleted inputs, load new inputs. No certified rounds.",
   "recovery": "single-unit incremental state machine; coverage only"
