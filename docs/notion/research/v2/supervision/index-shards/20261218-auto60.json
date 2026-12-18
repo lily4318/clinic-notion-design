@@ -1,0 +1,25 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-60-2026-10-28.md",
+      "sha": "fd62163fdb258f7fbe0be037e4c8f22297354db2",
+      "title": "AUTO-60",
+      "urls": [
+        "https://design-system.service.gov.uk/components/accordion/",
+        "https://design-system.service.gov.uk/components/tabs/"
+      ],
+      "normalized_urls": [
+        "https://design-system.service.gov.uk/components/accordion/",
+        "https://design-system.service.gov.uk/components/tabs/"
+      ],
+      "reading_metadata": [
+        "2026-12-18 independent full historical document read; historical 2026-10-28 AUTO60-S01/S02 cover accordion/tabs visibility, comparison, accessibility, fallback and state persistence. No complete R1.",
+        "2026-12-18 independent official textual check: https://design-system.service.gov.uk/components/accordion/ and https://design-system.service.gov.uk/components/accordion/nunjucks/ and https://design-system.service.gov.uk/components/accordion/history/. GOV.UK team; original publication date unverified; rememberExpanded introduced April 2023 v4.6.0; initial-open guidance April 2025. Default remembers state within page session; domain-unique accordion ID required when persistence enabled. Initial expanded option applies on first load, not a guarantee of visibility on return.",
+        "Candidate counterexample: two distinct synthetic case review pages reuse an accordion ID; a previously collapsed optional section may inherit state on another page, contrary to intended initial-open configuration. This is a risk inference from documented uniqueness requirement, not observed runtime behavior. Positive test: distinct IDs, navigate away and back in same session; negative: reused ID with conflicting initial states; control: rememberExpanded false and new session. Required review warnings remain visible outside collapsible content. Do not assume Notion Toggle implements this storage behavior; no additional database or field proposed.",
+        "Local comparison: AUTO60 accordion C1 concerns hiding mandatory warnings, C2 nested comparison; tabs C1 cross-tab comparison, C2 default order. Candidate concerns cross-page identity and persisted UI state, not merely default hiding. AUTO59 copied filter settings concern data selection, not UI state. Global semantic novelty unverified; no slot claimed. PARTIAL: examples/code not fully reread, visual/video/interactive and native tests not performed; no independent acceptance.",
+        "Next: select next uncovered history; compare state-identity candidate against prior persistence and navigation studies before formal acceptance."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
