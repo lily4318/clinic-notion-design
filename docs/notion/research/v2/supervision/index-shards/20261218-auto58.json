@@ -1,0 +1,24 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-58-2026-10-28.md",
+      "sha": "2f73091877d67af9c61cf0844b7ee9cf3ec2eee0",
+      "title": "AUTO-58",
+      "urls": [
+        "https://design-system.service.gov.uk/components/error-message/",
+        "https://design-system.service.gov.uk/components/text-input/"
+      ],
+      "normalized_urls": [
+        "https://design-system.service.gov.uk/components/error-message/",
+        "https://design-system.service.gov.uk/components/text-input/"
+      ],
+      "reading_metadata": [
+        "2026-12-18 full historical document read. Historical 2026-10-28 GOV.UK Design System team partial readings: Error message distinguishes correctable input from eligibility, permission and service failure; retain input; historical period conflicts require investigation. Text input distinguishes search labels from relation identity, numeric amounts from identifiers, and autocomplete convenience from shared-device privacy. Neither source has verified complete R1.",
+        "Independent 2026-12-18 Error message textual check including examples and change history https://design-system.service.gov.uk/components/error-message/history/ : Jan 2024 retention guidance, Nov 2023 label matching, Dec 2020 service vs input distinction. Current guidance also recommends tracking error frequency. Candidate boundary: counting repeated validation displays as distinct defective records can misdirect redesign. Synthetic example: one draft retried five times vs five drafts each failing once; both yield five displays but different affected-record counts. Positive: distinguish attempts and affected drafts when existing telemetry permits; negative: infer five defective records from five displays. Do not add tracking database by default or collect sensitive input. This is an inference, not a GOV.UK claim or Notion test.",
+        "Local comparison: AUTO-58 existing examples concern correctability, historical conflicts, identity, numeric representation and privacy, not measurement denominator. AUTO-57 concerns date precision and stable identity/version migration. Global semantic novelty unverified. Text input not independently reread this round; visual, interactive and accessibility checks incomplete; no independent slot acceptance. PARTIAL; no slot credit.",
+        "Next: select next uncovered historical document; compare error-frequency denominator against existing telemetry/retry research before any formal recognition."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
