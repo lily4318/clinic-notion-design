@@ -1,0 +1,22 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-59-2026-10-28.md",
+      "sha": "2f55470dfcb949d6373e10bc1ab83c04d162a5c5",
+      "title": "AUTO-59",
+      "urls": [
+        "https://www.notion.com/help/dashboards"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/dashboards"
+      ],
+      "reading_metadata": [
+        "2026-12-18 independent full historical document read; historical 2026-10-28 Notion Help AUTO59-S01-R1-MAIN-TEXT-C1 covers global filter scope, local versus shared filters, underlying view propagation, permissions, plan and performance. Historical images/video not verified; no complete R1.",
+        "2026-12-18 independent current official textual check of dashboard help: widget duplication retains view settings and layout; underlying view edits may propagate elsewhere depending on workspace settings. Global filters only affect widgets with relevant property. Candidate inference: copying a widget for a second reporting purpose can preserve a hidden local exclusion, even when both widgets correctly respond to the same global period filter. Synthetic example: duplicate a current-period unpaid billing widget to show all billing, change title only; paid records remain excluded. Positive: inspect inherited local filter and reconcile against source totals; negative: assume new title or global filter resets inherited conditions. No assertion that duplication shares view identity; native behavior untested. Prefer existing view settings rather than new database or field.",
+        "Local comparison against AUTO-59 C1 missing property, C2 local/shared persistence and propagation, C3 permissions, C4 performance: candidate concerns inherited predicate on duplication even when global filter applies, not missing property. AUTO-58 measurement denominator is adjacent but distinct; global semantic novelty not established. PARTIAL; visual examples and any video/interactive behavior not inspected, no independent slot acceptance. Source publication date unverified.",
+        "Next: select next uncovered historical document; before formal recognition compare inherited filter counterexample against existing view-copy and filter-composition research."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
