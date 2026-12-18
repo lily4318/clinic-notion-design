@@ -1,0 +1,24 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-63-2026-10-28.md",
+      "sha": "6ff6188bc3a2488522b4b88d8d7fb23289c27731",
+      "title": "AUTO-63",
+      "urls": [
+        "https://design-system.service.gov.uk/components/fieldset/",
+        "https://design-system.service.gov.uk/components/textarea/"
+      ],
+      "normalized_urls": [
+        "https://design-system.service.gov.uk/components/fieldset/",
+        "https://design-system.service.gov.uk/components/textarea/"
+      ],
+      "reading_metadata": [
+        "2026-12-19 historical full text read. Fieldset: visual grouping versus data ownership, over-grouping; Textarea: structured status versus narrative, loss of context. No full R1.",
+        "Independent textual check: GOV.UK Design System team, Fieldset main page, https://design-system.service.gov.uk/components/fieldset/nunjucks/ and https://design-system.service.gov.uk/components/fieldset/history/; component introduced June 2018, publication date unverified. describedBy added May 2019 v2.12.0; references element IDs for assistive description. Error message example https://design-system.service.gov.uk/components/error-message/ links group hint and error together.",
+        "Candidate: repeated form groups can retain a stale description reference after copying, so correct visible labels and correct business relations coexist with an incorrect accessible description. Synthetic positive: group A references A hint, B references B hint; negative: B references A hint or missing ID; expected check resolves each reference to the intended group-specific text. Distinct from AUTO63 visual grouping/data ownership and excessive grouping; related to AUTO60 duplicate identifier and AUTO62 accessibility communication, global novelty unverified. Prefer correcting existing references rather than adding fields. Applies to HTML forms, not evidence of Notion native behavior.",
+        "PARTIAL: Textarea not independently reread, visual/interactive and assistive technology tests absent, global semantic dedup and independent acceptance missing; no slot claimed. Next: independently check Textarea or next uncovered history."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
