@@ -1,0 +1,24 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-57-2026-10-28.md",
+      "sha": "99fb98b14c6da9304c96bdc6ef8848a140f1d548",
+      "title": "AUTO-57",
+      "urls": [
+        "https://design-system.service.gov.uk/components/date-input/",
+        "https://design-system.service.gov.uk/components/select/"
+      ],
+      "normalized_urls": [
+        "https://design-system.service.gov.uk/components/date-input/",
+        "https://design-system.service.gov.uk/components/select/"
+      ],
+      "reading_metadata": [
+        "2026-12-18 historical full document read; historical source reading 2026-10-28, GOV.UK Design System team, initial publication dates unverified. Date input: valid format differs from business chronology; UK split fields not necessarily suitable for Taiwan. Select: active-only options hide valid historical periods; settings defaults do not justify billing defaults.",
+        "Independent current check 2026-12-18: Select main text, HTML/Nunjucks examples and change history plus macro options https://design-system.service.gov.uk/components/select/nunjucks/ and https://design-system.service.gov.uk/components/select/history/. Dec 2023 v5.0.0 omission of option value changed from empty string to display text. Candidate: migration of a form with omitted values can silently change submitted identifiers without user action; positive explicit stable identifiers before/after migration, negative label-derived values or treating blank sentinel as valid. Notion Relation behavior not tested.",
+        "Local dedup: historical AUTO-57 already calls for stable instance ID; do not count label/ID distinction as novel. Migration-specific boundary remains pending global comparison. Existing date precision review docs/notion/research/v2/supervision/20261218-auto57-date-precision-review.md not independently validated. AUTO-56 shard concerns blank vs zero and exclusive states, not version migration. No slot credit. Video, live interaction, accessibility, full date source reread and global dedup missing.",
+        "Next: advance to next uncovered historical document; independently compare migration boundary against existing events before any slot recognition."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
