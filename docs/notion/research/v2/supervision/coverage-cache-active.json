@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "baseline_main": "30e1e52f14db9276c9a7ccb2e0b43326506b7f53",
+  "baseline_main": "481427142b4e17f5cf4b1247d95e80d342a15626",
   "inputs": [
     {
       "path": "docs/notion/research/v2/bootstrap-2026-12-07.json",
@@ -768,9 +768,404 @@
           "strict_rounds_status": "NOT_RECONSTRUCTED"
         }
       ]
+    },
+    {
+      "path": "docs/notion/research/v2/index-shards/manual-20261215-auto39-streamlined-delivery.json",
+      "sha": "df20afa3ee412c51cdb76c67912ea71e6c8ee286",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-39-2026-10-27.md",
+          "sha": "a3ef1a0f72cf3815552ea624479f0dc3a8112b5e",
+          "title": "AUTO-39",
+          "urls": [
+            "https://www.nngroup.com/articles/filters-vs-facets/",
+            "https://www.nngroup.com/articles/find-navigation-desktop-not-hamburger/"
+          ],
+          "normalized_urls": [
+            "https://www.nngroup.com/articles/filters-vs-facets/",
+            "https://www.nngroup.com/articles/find-navigation-desktop-not-hamburger/"
+          ],
+          "reading_metadata": [
+            "Full historical document reviewed. Historical metadata: Kathryn Whitenton, 2014-03-16; Kara Pernice and Raluca Budiu, 2016-07-24. Historical main text read 2026-10-27, original images/graphs/screenshots and linked methods not fully reviewed; neither source gets a formal round.",
+            "Facets require task-relevant metadata and maintenance; zero filtered rows cannot establish absence or ineligibility. Local overlap AUTO-36 and AUTO-38 on view scope versus authority, AUTO-34 on progressive disclosure. Navigation discoverability depends on labeling, contrast and placement; old general website usage data not transferable directly to clinic or Notion. Avoid both hidden necessary entries and exhaustive navigation.",
+            "Concrete hypothesis, not globally novel or native-tested: an otherwise correct current-period filter silently excludes records with unknown period; a narrowly scoped exception list for missing period may reduce risk without adding six facets. Distinguish missing metadata from verified exclusion; this elaborates historical C1 and is not a new certified counterexample."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/index-shards/supervision-20261216-auto40.json",
+      "sha": "edbc9610df8bd8cbfcf1906e9b73366a37fb8457",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-40-2026-10-27.md",
+          "sha": "3859ceeb72f9d2ed6939da82bff4f3e951caf6f9",
+          "title": "AUTO-40",
+          "urls": [
+            "https://www.nngroup.com/articles/error-message-guidelines/",
+            "https://www.nngroup.com/articles/confirmation-dialog/"
+          ],
+          "normalized_urls": [
+            "https://www.nngroup.com/articles/error-message-guidelines/",
+            "https://www.nngroup.com/articles/confirmation-dialog/"
+          ],
+          "reading_metadata": [
+            "Historical document fully read 2026-12-16. Historical original main-text reading 2026-10-27; original images and demonstrations not independently reviewed. S01 Tim Neusesser and Evan Sunwall, 2023-05-14; S02 Jakob Nielsen, 2018-02-18, historical record reports review 2026-08-07. Metadata not independently verified against original.",
+            "Compared full AUTO-28 and AUTO-32 historical documents. S01 is a distinct canonical URL but its unknown-versus-error counterexample substantially overlaps AUTO28-S01 and AUTO32-S02; S02 warning fatigue and cross-period batch-edit counterexample overlap AUTO28-S02. Do not certify either as novel. S02 adds role-limited disclosure in confirmation text, not proof of native Notion capability.",
+            "Synthesis hypothesis: a concurrent update changes the affected set after a batch confirmation is displayed; confirmation alone cannot guarantee the executed set matches the preview. For consequential operations, bind confirmation to the actual affected set or re-preview only when that set materially changes; unrelated version changes should not block. This is an untested hypothesis, not globally novel or an independent original-source reading."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/index-shards/supervision-20261216-auto41.json",
+      "sha": "01438fe988ecf04f857d59b3eb588075cff76a61",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-41-2026-10-27.md",
+          "sha": "4ece4ea276a29308abf4fae21a0eaa61a9494e97",
+          "title": "AUTO-41",
+          "urls": [
+            "https://www.nngroup.com/articles/mobile-tables/",
+            "https://www.nngroup.com/articles/ai-data-prototype-testing/"
+          ],
+          "normalized_urls": [
+            "https://www.nngroup.com/articles/mobile-tables/",
+            "https://www.nngroup.com/articles/ai-data-prototype-testing/"
+          ],
+          "reading_metadata": [
+            "Historical document fully reviewed 2026-12-16. Historical original main-text reading 2026-10-27; Amy Schade 2017-09-17 and Evan Sunwall 2024-09-06, metadata as recorded, not independently verified. Original images and demonstrations not fully reviewed.",
+            "Mobile table design must preserve simultaneous comparison of decision-critical fields, rather than merely reduce column count. Local conceptual overlap with AUTO-39 on necessary visible fields and filtering, and AUTO-40 on unknown versus confirmed states. Mock data must satisfy relational and arithmetic constraints; visually plausible examples and AI assertions do not prove formula correctness or real eligibility. Historical C1 examples are not certified novel.",
+            "Untested synthesis hypothesis: a mobile comparison shows a current-period balance beside a historical session charge, both individually correct but referencing different periods. Require explicit period context for each value and test a deliberately mismatched-period fixture, including a valid zero balance. This extends historical C1, not a certified new counterexample. No native Notion test."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/index-shards/supervision-20261216-auto42.json",
+      "sha": "8836b03bfe7e470f47d59c1ee3f26bdabb86d7b0",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-42-2026-10-27.md",
+          "sha": "1dd69285f7e5ca07ec409c4b5b7221f7a3e5df82",
+          "title": "AUTO-42",
+          "urls": [
+            "https://www.nngroup.com/articles/listbox-dropdown/",
+            "https://www.nngroup.com/articles/info-tips-bad/"
+          ],
+          "normalized_urls": [
+            "https://www.nngroup.com/articles/listbox-dropdown/",
+            "https://www.nngroup.com/articles/info-tips-bad/"
+          ],
+          "reading_metadata": [
+            "Full historical document reviewed 2026-12-16. Historical main-text reading 2026-10-27; Anna Kaley 2020-04-12 and Kate Kaplan 2026-01-23 as recorded, not independently verified. Original images not individually reviewed.",
+            "Selection control visibility and valid options do not establish service-date eligibility; default latest period can corrupt historical entry. Local conceptual overlap with AUTO-41 period mismatch and AUTO-39 necessary visible information. Info tips must not hide decision-critical eligibility; overlaps AUTO-40 unknown versus error and AUTO-41 necessary comparison context. These are not certified novel.",
+            "Untested synthesis: distinguish an optional explanation of why a period is ineligible from a visible ineligibility state. A historical record with a valid archived period should remain interpretable even when that period is no longer selectable for new entries. Test historical display and new-entry selection separately; do not assume native Notion controls support this. No global novelty or native verification."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/index-shards/supervision-20261216-auto46.json",
+      "sha": "7a7800a61de2d5df5b698d44d01cd3bf058cb2c3",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-46-2026-10-27.md",
+          "sha": "88281f80eb74609e22f9f9446c2f4618964477a4",
+          "title": "AUTO-46",
+          "urls": [
+            "https://www.notion.com/help/database-buttons",
+            "https://www.notion.com/help/database-automations"
+          ],
+          "normalized_urls": [
+            "https://www.notion.com/help/database-buttons",
+            "https://www.notion.com/help/database-automations"
+          ],
+          "reading_metadata": [
+            "Historical file fully read 2026-12-16; Notion Help, publication dates unspecified, historical targeted reading 2026-10-27. Original images and video not independently reviewed.",
+            "Historical aliases N12/batch-03 and MANUAL-01-02; exact URL matches in current index: . No new canonical source or slot claimed.",
+            "Confirmation action is not eligibility verification; button-to-automation does not establish atomicity or automation-to-automation chaining. Historical source reports silent formula/webhook failures; current official capability not independently verified.",
+            "Additional hypothesis: compare derived usage from eligible session records against incremented counters after duplicate confirmation, partial failure, and correction of a historical session. Expected derived total follows eligible records exactly; counter drift is a failure. Also test excluded/cancelled sessions and period boundaries. Not native-tested or globally novelty-certified."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/index-shards/supervision-20261216-auto47.json",
+      "sha": "1efee4479240b33f2e9267800fa46dd676ba38b9",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-47-2026-10-27.md",
+          "sha": "2570816e62b4c18fe35b2e0005fa35dc7d747fb0",
+          "title": "AUTO-47",
+          "urls": [
+            "https://www.nngroup.com/articles/wizards/",
+            "https://www.nngroup.com/articles/reset-and-cancel-buttons/"
+          ],
+          "normalized_urls": [
+            "https://www.nngroup.com/articles/wizards/",
+            "https://www.nngroup.com/articles/reset-and-cancel-buttons/"
+          ],
+          "reading_metadata": [
+            "Historical document fully read 2026-12-16. Historical metadata: Raluca Budiu 2017-06-25; Jakob Nielsen 2000-04-15; historical reading 2026-10-27. Original articles and figures not independently read this run.",
+            "Exact normalized URL comparison against loaded current coverage records found no matches; global aliases and semantic uniqueness unresolved. No new canonical source or slot claimed.",
+            "Wizard tradeoff depends on frequency, branching and simultaneous comparison; reset of unsaved input differs from correction of persisted business data. AUTO-45 already covers stale period defaults and preservation of valid input; AUTO-46 covers partial automation failure and non-atomicity. These overlapping ideas are not new counterexamples.",
+            "Additional pending hypothesis: a low-frequency multi-step grant setup is interrupted after draft creation, then another administrator changes the effective period. On resume, compare preserving unrelated draft inputs while revalidating the changed period versus blindly restoring the entire draft or discarding it. Negative test: resuming must not silently submit an obsolete period or create a second grant record; positive test: unchanged period permits continuation without reentry. This combines prior ideas and is not certified semantically novel or native-tested. Prefer existing draft/record mechanisms if available; do not add a database solely for this hypothesis.",
+            "Next: index next uncovered historical file or independently verify original source and figures; compare interruption/resume hypothesis against remaining historical records before claiming novelty."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/index-shards/supervision-20261216-auto48.json",
+      "sha": "65fd93ad0f347dbaabee7bf7557e88d28b8c9b0b",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-48-2026-10-27.md",
+          "sha": "a6cb40f26db65122f875c584b4249030d0834514",
+          "title": "AUTO-48",
+          "urls": [
+            "https://www.nngroup.com/articles/progressive-disclosure/",
+            "https://www.nngroup.com/articles/slips/"
+          ],
+          "normalized_urls": [
+            "https://www.nngroup.com/articles/progressive-disclosure/",
+            "https://www.nngroup.com/articles/slips/"
+          ],
+          "reading_metadata": [
+            "Historical file fully read 2026-12-16; historical reading 2026-10-27; Jakob Nielsen 2006-12-03 and Page Laubheimer 2015-08-23. Original figures and linked PDF not independently read.",
+            "Local URL substring matches in current historical index: []. Global aliases and semantic uniqueness unresolved; no new source or slot claimed.",
+            "Progressive disclosure separates advanced options from core tasks; staged disclosure imposes sequence. Slips differ from mistaken goals. AUTO-47 already covers wizard tradeoffs and AUTO-45 covers stale defaults; do not claim these as new.",
+            "Pending counterexample: a rare retroactive grant exception is low-frequency but must be visible when reviewing a session whose date falls outside the normal period. Compare unconditional hiding of exception evidence versus contextual display only on affected rows. Positive case: ordinary rows need no extra maintenance input; negative case: reviewer must not approve an exceptional row without seeing the applicable authorization evidence. If no existing exception evidence exists, do not infer approval. This is a hypothesis, not globally novel or native-tested; prefer existing fields and views.",
+            "Next: compare against remaining historical exception/visibility examples or index next uncovered file; independently verify original figures before any slot claim."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/index-shards/supervision-20261216-auto49.json",
+      "sha": "9e12dc563026ee404ef76a19395ce1cbde2dfcb0",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-49-2026-10-27.md",
+          "sha": "0a608406c28471cecb0e8dfe9602da677adcc4a1",
+          "title": "AUTO-49",
+          "urls": [
+            "https://www.nngroup.com/articles/accordions-complex-content/",
+            "https://www.nngroup.com/articles/visibility-system-status/"
+          ],
+          "normalized_urls": [
+            "https://www.nngroup.com/articles/accordions-complex-content/",
+            "https://www.nngroup.com/articles/visibility-system-status/"
+          ],
+          "reading_metadata": [
+            "Historical file fully read 2026-12-16; historical reading 2026-10-27; Hoa Loranger 2014-05-18 and Aurora Harley 2018-06-03 as reported by historical file. Original images, video and poster not independently inspected.",
+            "Local indexed URL matches: []. No global semantic uniqueness or slot claim.",
+            "Accordion tradeoffs overlap AUTO-48 contextual disclosure; status semantics overlap AUTO-46 operation versus downstream consistency. Distinguish action receipt, persistence and business approval; do not count overlapping principles as new.",
+            "Pending counterexample: an already approved synthetic grant record has a corrected service date, but its approval indicator remains unchanged. A collapsed audit section conceals the correction. Compare showing the approval applicability directly beside the corrected date versus showing a generic success indicator. Positive: unchanged approved records remain readable without expanding audit details. Negative: a correction affecting eligibility must not be treated as covered by the prior approval without evidence. Prefer existing history and views; no native capability or global novelty claim. Overlaps AUTO-44 approval invalidation, so this is a combined test hypothesis, not a new independent counterexample for credit.",
+            "Next: independently verify original media and compare approval applicability examples; otherwise index next uncovered historical file."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/index-shards/supervision-20261216-auto50.json",
+      "sha": "97f9d42a84b15167cf49c5fc48ad894f9d6ea7dc",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-50-2026-10-27.md",
+          "sha": "c2f48f7401bc553357bb9527ff7032b798294079",
+          "title": "AUTO-50",
+          "urls": [
+            "https://design-system.service.gov.uk/components/summary-list/",
+            "https://design-system.service.gov.uk/components/tag/"
+          ],
+          "normalized_urls": [
+            "https://design-system.service.gov.uk/components/summary-list/",
+            "https://design-system.service.gov.uk/components/tag/"
+          ],
+          "reading_metadata": [
+            "Historical file fully read 2026-12-16; historical reading 2026-10-27; GOV.UK Design System team, publication dates unverified. Original examples, code and images not independently checked.",
+            "Local indexed URL matches: []. No global semantic uniqueness or slot claim.",
+            "Summary list distinguishes single-object review from cross-record comparison. Tag conveys status, not action; text semantics must survive color differences. Overlaps AUTO-49 status visibility and AUTO-44 color versus approval.",
+            "Pending synthetic hypothesis: two sessions have identical displayed remaining balance but different grant periods and different eligibility states. A summary card with generic status hides the distinction; compare existing table columns for period and eligibility against single-record detail. Positive: single-record review retains labeled period and eligibility without redundant inputs. Negative: equal balances must not imply interchangeable eligibility. This is an integration hypothesis, not proven globally novel; no native Notion capability claimed.",
+            "Next: independently inspect official examples and code, resolve source aliases and compare existing counterexamples before any slot credit."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/index-shards/supervision-20261216-auto51.json",
+      "sha": "710c66f305d03dae07afb214dabb69182964a5bf",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-51-2026-10-27.md",
+          "sha": "bae6322ac235b76530b4c6cab38b0097d517e384",
+          "title": "AUTO-51",
+          "urls": [
+            "https://design-system.service.gov.uk/components/error-summary/",
+            "https://design-system.service.gov.uk/components/notification-banner/"
+          ],
+          "normalized_urls": [
+            "https://design-system.service.gov.uk/components/error-summary/",
+            "https://design-system.service.gov.uk/components/notification-banner/"
+          ],
+          "reading_metadata": [
+            "Historical file fully read 2026-12-16; historical reading 2026-10-27; GOV.UK Design System team; initial publication dates unverified. Original code, images and interactive examples not independently verified.",
+            "Local indexed URL matches: []. Global semantic uniqueness and slots unverified.",
+            "Distinguish correctable input errors from unresolved business eligibility; task-critical warnings belong in task context, not generic banners. Success must identify the completed stage. Overlaps AUTO-49 status visibility and AUTO-46 partial execution; not new credit.",
+            "Pending synthetic counterexample: a valid date and amount coexist with missing external eligibility evidence. A generic error summary that requires correcting every item may induce a false approval; a generic success banner after saving may conceal pending eligibility. Compare existing status text and field-level guidance without adding fields. Positive: save valid draft and clearly retain pending eligibility; negative: never label saved draft approved or force fabricated eligibility. If actual input is invalid, identify the correctable field instead. No native Notion validation or accessibility claim.",
+            "Next: independently inspect official examples and code, compare semantic aliases and counterexamples before slot credit."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/index-shards/supervision-20261216-auto52.json",
+      "sha": "6e90864b8011e533b1a1675c2d9f4833e518468d",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-52-2026-10-27.md",
+          "sha": "89b0a7f412eef53f8e9a0aecb9c568b51e6f3fc8",
+          "title": "AUTO-52",
+          "urls": [
+            "https://design-system.service.gov.uk/components/details/",
+            "https://design-system.service.gov.uk/components/warning-text/"
+          ],
+          "normalized_urls": [
+            "https://design-system.service.gov.uk/components/details/",
+            "https://design-system.service.gov.uk/components/warning-text/"
+          ],
+          "reading_metadata": [
+            "Historical document fully read 2026-12-16; historical reading 2026-10-27; GOV.UK Design System team; first publication dates unknown. Original examples, code and accessibility behavior not independently verified.",
+            "Local indexed URL matches: []. Global semantic uniqueness and slots unverified.",
+            "Details hides optional help, not decision-critical evidence. Warning text signals consequential risks, not unverified eligibility. Overlaps AUTO-48 disclosure and AUTO-51 pending eligibility; no new credit.",
+            "Pending synthetic counterexample: a confirmed deadline for submitting evidence approaches while eligibility remains unknown. Display the verified deadline and consequence separately from the unresolved eligibility status; optional instructions may be collapsed. Positive: warning identifies deadline without asserting ineligibility. Negative: hiding deadline in optional help or treating deadline as proof of rejection. Compare existing views and text before adding fields. No native Notion or accessibility validation.",
+            "Next: independently inspect official Details and Warning text examples and compare deadline counterexample with existing semantic index before slot credit."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/index-shards/20261216-auto55.json",
+      "sha": "3cf73fc9bfbdfa927a3e5032a6dd564cffdef341",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-55-2026-10-27.md",
+          "sha": "d75dab23104b15941b4f7d394331630c777bdc42",
+          "title": "AUTO-55",
+          "urls": [
+            "https://design-system.service.gov.uk/patterns/navigate-a-service/",
+            "https://design-system.service.gov.uk/patterns/step-by-step-navigation/"
+          ],
+          "normalized_urls": [
+            "https://design-system.service.gov.uk/patterns/navigate-a-service/",
+            "https://design-system.service.gov.uk/patterns/step-by-step-navigation/"
+          ],
+          "reading_metadata": [
+            "Historical document fully read 2026-12-16; historical reading 2026-10-27; GOV.UK Design System team; publication dates unverified. Original pages and examples not independently inspected this run.",
+            "Local indexed URL matches: []. Global semantic uniqueness and slots unverified.",
+            "Multi-task service navigation differs from ordered cross-service journeys; the historical record explicitly says step-by-step navigation is prototype-only in the design system and not a govuk-frontend component. AUTO-43 already covers navigation versus visible comparison space; AUTO-47 covers wizard sequencing; AUTO-53 covers flexible task order and completion versus approval. No novelty credit.",
+            "Pending synthetic boundary: external eligibility evidence is delayed while an unrelated session receipt is due. Positive: allow receipt recording independently while keeping eligibility pending; negative: block unrelated receipt because eligibility step is incomplete, or infer eligibility from receipt completion. If receipt amount actually depends on eligibility, do not treat it as independent. Prefer existing records and views, no native test or global novelty claim.",
+            "Next: independently verify the official step-by-step pattern scope and examples; compare dependency boundary against historical counterexamples before any slot credit."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/index-shards/20261217-auto56.json",
+      "sha": "d83c7318b8c62eb4692bd741e06ff5041901be00",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-56-2026-10-27.md",
+          "sha": "69a28dfa1b81982870b393624ff7513610b3575f",
+          "title": "AUTO-56",
+          "urls": [
+            "https://design-system.service.gov.uk/components/checkboxes/",
+            "https://design-system.service.gov.uk/components/radios/"
+          ],
+          "normalized_urls": [
+            "https://design-system.service.gov.uk/components/checkboxes/",
+            "https://design-system.service.gov.uk/components/radios/"
+          ],
+          "reading_metadata": [
+            "Historical document fully read 2026-12-17; historical reading 2026-10-27, GOV.UK Design System team, publication dates unverified. Original pages and interactive examples not independently read this run.",
+            "Historical counterexamples: blank checkbox is not confirmed zero; mutually exclusive statuses are not multi-select; current default period may misprice historical sessions; unknown eligibility is not rejection. AUTO-55 concerns task dependencies and completion, not proof of eligibility. Prior reports flag AUTO-51/53 overlap; full semantic comparison pending.",
+            "Pending synthetic boundary: a previously confirmed zero external usage becomes stale when a later service is reported. Positive: use existing dated evidence and recompute affected period; negative: treat earlier explicit zero as permanent truth or default a historical session to current period. If no later evidence exists, do not invent usage. This is a proposed temporal-evidence counterexample, not verified novelty or native Notion behavior. Avoid new fields unless existing dated evidence is insufficient.",
+            "Next: independently inspect official checkbox and radio examples and compare temporal-evidence counterexample against AUTO-51/53 and all relevant events. No slot credit; historical index only."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/index-shards/auto-53-20261216.json",
+      "sha": "3153d5802a2a4be972b632d006d35e31223ba952",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-53-2026-10-27.md",
+          "sha": "d8d58dcff8df17bb7792d6782e326136d2d20513",
+          "title": "AUTO-53",
+          "urls": [
+            "https://design-system.service.gov.uk/patterns/check-answers/",
+            "https://design-system.service.gov.uk/components/task-list/"
+          ],
+          "normalized_urls": [
+            "https://design-system.service.gov.uk/patterns/check-answers/",
+            "https://design-system.service.gov.uk/components/task-list/"
+          ],
+          "reading_metadata": [
+            "Historical document fully read 2026-12-16; historical reading 2026-10-27; GOV.UK Design System team; first publication dates unverified. Original examples, code and accessibility behavior not independently verified.",
+            "Local indexed URL matches: []. Global semantic uniqueness and slots unverified.",
+            "Check answers separates review from submission; Task list supports multi-session tasks with flexible ordering. Notion autosave is not a transactional submission boundary. Completion versus approval overlaps AUTO-49/51; no new credit.",
+            "Pending synthetic counterexample: two staff independently complete evidence collection and review while the underlying service date changes between those actions. A completed task list and a previously correct review do not establish that both refer to the same effective record. Positive: review current date/period and evidence before relying on approval; negative: infer approval solely from completed tasks. Compare existing evidence and views before adding fields; overlaps prior stale approval hypotheses, novelty not established. No native test.",
+            "Next: independently inspect official Check answers example and code; compare autosave and stale review boundaries with prior events before any slot credit."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/index-shards/auto-54-20261216.json",
+      "sha": "79c93cf59e9f21f7378bdb50d505097affc93eab",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-54-2026-10-27.md",
+          "sha": "0a77a2719a97889ab80b6c32784942da376a96ec",
+          "title": "AUTO-54",
+          "urls": [
+            "https://design-system.service.gov.uk/components/table/",
+            "https://design-system.service.gov.uk/components/pagination/"
+          ],
+          "normalized_urls": [
+            "https://design-system.service.gov.uk/components/table/",
+            "https://design-system.service.gov.uk/components/pagination/"
+          ],
+          "reading_metadata": [
+            "Historical document fully read 2026-12-16; historical reading 2026-10-27; GOV.UK Design System team; first publication dates unverified. Original examples, code, images and accessibility behavior not independently verified.",
+            "Local indexed URL matches: []. Global semantic uniqueness and slots unverified.",
+            "Table supports cross-record comparison; pagination is justified by usability or performance and filtering must apply to the whole collection. Display completeness is distinct from calculation completeness. Overlaps AUTO-50 comparison and AUTO-46 derived totals; no novelty credit.",
+            "Pending synthetic counterexample: 12 eligible sessions across two display pages of 10 and 2, quota 12; page-one count 10 must not yield remaining quota 2. Positive: whole-set eligible count 12, remaining 0 regardless of display page or sort; negative: page-local aggregation yields 2 or 10 remaining. Test filter change and page navigation without changing underlying records. Use existing relations and views before adding fields. Notion native behavior not tested; novelty unverified.",
+            "Next: independently read official Pagination examples and code, verify full-collection filtering boundary and compare prior counterexamples before any slot credit."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
     }
   ],
-  "coverage": 117,
+  "coverage": 134,
   "total": 186,
   "limits": "Derived SHA coverage only. Recompute against current tree; invalidate changed/deleted inputs, load new inputs. No certified rounds.",
   "recovery": "single-unit incremental state machine; coverage only"
