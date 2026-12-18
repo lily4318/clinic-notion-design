@@ -1,0 +1,30 @@
+{
+  "trace": "SUP-20261219-AUTO64",
+  "date": "2026-12-19",
+  "status": "PARTIAL",
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-64-2026-10-28.md",
+      "sha": "62309f629a28154fcd4b9dbf2c37bdb52f0b9bf0",
+      "status": "PARTIAL",
+      "sources": [
+        "govuk-design-system:components/service-navigation",
+        "govuk-design-system:components/skip-link"
+      ],
+      "formal_credit": 0
+    }
+  ],
+  "review": {
+    "canonical_id": "govuk-design-system:components/skip-link",
+    "url": "https://design-system.service.gov.uk/components/skip-link/",
+    "history": "https://design-system.service.gov.uk/components/skip-link/history/",
+    "author": "GOV.UK Design System team",
+    "scope": "官方搜尋回傳正文、HTML/Nunjucks及變更表；未操作示例。",
+    "evidence": "2021-12 v4.0.0 增加目標焦點移動；2026-01 v5.14.0 修正強制色彩模式焦點樣式裁切。自動稽核可能誤報 skip link 未位於 landmark，官方明示不應因此移入 nav/header。",
+    "counterexample": "合成：行政前台為消除自動稽核警告，把跳至主內容連結移入 header；報表警告減少，卻違反元件位置指引。應先辨別工具誤報與真實障礙，而非增加包裝層。正測：保留正確位置並驗證鍵盤焦點；反測：只看稽核分數不認定可及性。",
+    "boundary": "僅適用可控制 HTML 的前台，不推定 Notion 支援。未做原生測試。",
+    "local_dedup": "AUTO64 原反例為鍵盤路徑過長與重要訊息遭跳過；本候選為自動稽核誤報引發錯誤修正，失效機制不同。相關路徑檢查未發現其他同名索引；全域語義仍待核。",
+    "slot": "未占用，非正式R1"
+  },
+  "next": "補 Service navigation 原文，並比對既有可及性稽核研究；視覺互動、全域去重及獨立驗收仍缺。"
+}
