@@ -1,0 +1,24 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-62-2026-10-28.md",
+      "sha": "fcd3cccd2a774f90e2213c03771b66b904558388",
+      "title": "AUTO-62",
+      "urls": [
+        "https://design-system.service.gov.uk/components/file-upload/",
+        "https://design-system.service.gov.uk/components/character-count/"
+      ],
+      "normalized_urls": [
+        "https://design-system.service.gov.uk/components/file-upload/",
+        "https://design-system.service.gov.uk/components/character-count/"
+      ],
+      "reading_metadata": [
+        "2026-12-19 independent historical full text read; historical S01 file reuse/privacy and upload versus validity; S02 excessive limits and Unicode mismatch; no full R1.",
+        "Independent textual check 2026-12-19 GOV.UK Design System team, Character count main page, /history/, /nunjucks/, and auxiliary https://frontend.design-system.service.gov.uk/javascript-api-reference/ ; first publication date unverified; component introduced Oct 2018. Oct 2026 v6.6.0 deprecated maxwords in favor of maxlength plus countType words. Threshold changes visibility, not validation; no JS static message. Macro and JS API describe different option surfaces.",
+        "Candidate counterexample: migration of a 150-word limit from legacy maxwords to maxlength alone silently changes unit to default length, rejecting valid submissions even when frontend and backend agree on the new incorrect limit. Distinct from AUTO62 historical UI/backend disagreement and arbitrary narrow limits: both layers can agree yet violate unchanged business policy. Positive synthetic case: 100 words of 4 letters plus spaces (499 characters) passes 150-word rule; negative migration: same input rejected under 150-length rule; control: 151 words rejected under original policy. Preserve explicit units in existing configuration; no extra database. Do not infer Notion native behavior. Global novelty unverified; local comparison limited to AUTO62 and prior AUTO57 migration concept (related, possible overlap); no slot claimed.",
+        "PARTIAL: file upload not independently reread this run; visual/interactive examples, native tests and global semantic dedup/independent acceptance missing. Next: compare migration-unit counterexample with existing events, then next uncovered history."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
