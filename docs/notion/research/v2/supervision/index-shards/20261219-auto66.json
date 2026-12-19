@@ -1,0 +1,29 @@
+{
+  "trace": "SUP-20261219-AUTO66",
+  "date": "2026-12-19",
+  "status": "PARTIAL",
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-66-2026-10-28.md",
+      "sha": "dfa48f099d9868f9c4b5a591537e3477eec660d3",
+      "status": "PARTIAL",
+      "sources": [
+        "notion-help:keyboard-shortcuts",
+        "govuk-design-system:components/breadcrumbs"
+      ],
+      "formal_credit": 0
+    }
+  ],
+  "review": {
+    "canonical_id": "govuk-design-system:components/breadcrumbs",
+    "url": "https://design-system.service.gov.uk/components/breadcrumbs/",
+    "author": "GOV.UK Design System team",
+    "scope": "官方主文、HTML/Nunjucks文字範例、參數表及完整變更表的搜尋抽取；未操作視覺範例。首發文章日期未核實。",
+    "evidence": "2020-06 v3.7.0 移除包含當前頁名稱的指引；現行路徑止於父層。2023-01 v4.5.0 修正箭頭未隨文字縮放。2024-07 v5.4.1 改用 nav 與 aria-label。參數 labelText 用於地標識別。",
+    "counterexample": "合成：頁面標題為第二期補助，麵包屑末項為補助管理；若將末項當成當前頁識別值，可能誤判頁面。正測：父層導覽與當前頁標題分開；反測：兩個同父層的期別頁不可僅靠末項辨識。",
+    "boundary": "適用多層網站導覽，不適用線性流程；不推定 Notion 原生支援相同元件。使用既有頁面標題與關聯，不新增欄位。",
+    "local_dedup": "AUTO66 已有導覽與資料來源鏈混淆；本例是同一原則的具體化，不認列新穎性。與 AUTO65 返回操作不同。未完成全域去重。",
+    "slot": null
+  },
+  "next": "補 Keyboard shortcuts 原文，優先查明中文輸入與批次操作的適用邊界；視覺互動及獨立驗收待補。"
+}
