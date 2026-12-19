@@ -1,0 +1,26 @@
+{
+  "trace": "SUP-20261220-AUTO70-INDEX",
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-70-2026-10-28.md",
+      "sha": "99d7e8cd3de8bdd3e3e41a21059def3f21968500",
+      "title": "AUTO-70",
+      "urls": [
+        "https://design-system.service.gov.uk/patterns/addresses/",
+        "https://design-system.service.gov.uk/patterns/phone-numbers/"
+      ],
+      "normalized_urls": [
+        "https://design-system.service.gov.uk/patterns/addresses/",
+        "https://design-system.service.gov.uk/patterns/phone-numbers/"
+      ],
+      "reading_metadata": [
+        "2026-12-20 historical full document read; original 2026-10-28, GOV.UK Design System team, publication/revision unknown. Original main text and code only; no complete R1.",
+        "Addresses: choose lookup, structured fields or free text by actual postal task; preserve manual fallback; UK UPRN not Taiwan standard. Phone: accept formatting variation, preserve leading zeros and text semantics, distinguish format, reachability, ownership and permission; collect only when needed. View filtering is not access isolation.",
+        "Local comparison AUTO-69: mutable display attributes cannot replace stable identity; historical snapshots and unknown data overlap. AUTO-68: identity and authorization separation overlaps. Existing indexed URL matches: . No global novelty credit.",
+        "Synthetic boundary: a previously authorized reminder number is reassigned to another person; even a successful delivery does not establish current recipient identity or permission. Do not automatically send sensitive details based on successful delivery; use existing authorized contact verification process where required. No new database presumed; not native tested. This is a candidate extension, not verified novel.",
+        "Next: earliest uncovered historical document; global semantic dedup, complete original visual/interactive reading and independent acceptance remain outstanding."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
