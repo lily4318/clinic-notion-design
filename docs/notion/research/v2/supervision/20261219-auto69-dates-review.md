@@ -1,0 +1,9 @@
+# AUTO-69 S01 — Dates independent partial review
+- Date: 2026-12-19; status PARTIAL; no slot awarded.
+- Historical evidence: docs/notion/research/notion-deep-study-automation-run-69-2026-10-28.md at d140a13de87dae153153145953f69b32db81eb01.
+- Canonical: govuk-design-system:patterns/dates; https://design-system.service.gov.uk/patterns/dates/ ; GOV.UK Design System team; publication date and exact page revision unverified.
+- Independently read official extracted lines 52–179, including date types, HTML/Nunjucks example, document formats, approximate/relative dates, calendar restrictions, example formatting and research gap. Rendered example, visual and interaction not verified. Auxiliary date-input component not counted.
+- Evidence: relative dates may refer to today or another date; calendar controls need a text alternative; document input should match source format.
+- Distillation: relative input is not a stable historical fact unless its reference date is fixed. Synthetic case: a reminder entered as tomorrow on Dec 19 should resolve to Dec 20; reopening on Dec 21 must not silently shift it to Dec 22. Conversely an explicitly rolling dashboard filter should change with today. For a one-time deadline use existing absolute date field after resolving the reference, rather than adding a new database; preserve original wording only if audit needs justify it. Unknown reference date must not be guessed.
+- Local dedup: AUTO-69 A/B/C cover approximate precision, eligibility, calendar validity and era conversion; the temporal re-evaluation example extends B but global novelty not established. AUTO-61 covers status semantics, not this specific temporal example. No independent acceptance of a new slot; no native Notion test.
+- Next: verify rendered example and relevant historical semantic matches, then independent acceptance only if complete. No formal/TEST changes.
