@@ -1,0 +1,29 @@
+{
+  "trace": "SUP-20261219-AUTO65",
+  "date": "2026-12-19",
+  "status": "PARTIAL",
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-65-2026-10-28.md",
+      "sha": "8f80201b46e269d11d42052c77f471ea9b1bcbcb",
+      "status": "PARTIAL",
+      "sources": [
+        "govuk-design-system:components/button",
+        "govuk-design-system:components/back-link"
+      ],
+      "formal_credit": 0
+    }
+  ],
+  "review": {
+    "canonical_id": "govuk-design-system:components/button",
+    "url": "https://design-system.service.gov.uk/components/button/",
+    "author": "GOV.UK Design System team",
+    "scope": "2026-12-19 官方正文抽取417行，含用途、各樣式、群組、防雙擊、研究及近期變更；未讀完整歷史附頁、未操作視覺示例。",
+    "evidence": "官方近期變更表：2026-02 v6.0.0 移除 element 參數；預設 button，設定 href 時改為 a。開始按鈕通常不提交表單。",
+    "counterexample": "合成：升級後保留舊設定 element=button 與 href=下一頁，原本預期提交的核定額度表單可能變成導覽連結，未觸發表單提交。正測：提交操作渲染為正確表單按鈕且資料保存；反測：只驗證跳頁與外觀不算保存成功。未執行遷移或原生測試。",
+    "boundary": "僅適用使用該 macro 且存在不相容舊設定的前台；純導覽使用連結合理。先修正既有操作設定，不新增資料庫。",
+    "local_dedup": "AUTO65 原反例為雙擊、未知狀態禁用及過度確認；相關事件 auto-20261218-2140-button-notification-fanout 為通知收件人數量上限，非元素語義遷移。與 AUTO61 跳頁不等於保存及 AUTO62 版本遷移原則有概念重疊，不能認定全新反例。",
+    "slot": null
+  },
+  "next": "補 Back link 原文，並比對既有遷移及保存語義研究；全域去重、視覺互動及獨立驗收仍缺。"
+}
