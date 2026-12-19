@@ -1,0 +1,25 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-71-2026-10-28.md",
+      "sha": "7a9c24b4980375ae493865f5bad67fc0bf68558b",
+      "title": "AUTO-71",
+      "urls": [
+        "https://design-system.service.gov.uk/patterns/email-addresses/",
+        "https://design-system.service.gov.uk/patterns/bank-details/"
+      ],
+      "normalized_urls": [
+        "https://design-system.service.gov.uk/patterns/email-addresses/",
+        "https://design-system.service.gov.uk/patterns/bank-details/"
+      ],
+      "reading_metadata": [
+        "2026-12-20 historical full document read; original 2026-10-28, GOV.UK Design System team, publication/revision unknown. Original main text and code only; no complete R1.",
+        "Email: allow paste, support length and nonblocking typo suggestions; verification burden depends on purpose. Bank details: secure collection, country-specific formats, preserve leading zeros, role/task-based disclosure; original pattern reports research limitations. Neither format nor delivery establishes authority or settlement.",
+        "Local comparison AUTO-70: contact ownership and permission overlap; AUTO-61: saved versus completed overlap. Exact URL matches in loaded historical index: []. Not global semantic dedup.",
+        "Synthetic boundary: a corrected payout destination is verified after a payment instruction was issued but before settlement. Updating the master record does not prove the already-issued instruction changed; reconcile against actual instruction and settlement evidence, do not silently reroute or issue a duplicate payment. Use existing transaction references where sufficient. Not native tested; novelty pending.",
+        "Next: earliest uncovered historical document; global semantic dedup and independent full original acceptance remain outstanding."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
