@@ -1,0 +1,24 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-69-2026-10-28.md",
+      "sha": "aa4410b4efce733d9ff56712bc01174ef5de0538",
+      "title": "AUTO-69",
+      "urls": [
+        "https://design-system.service.gov.uk/patterns/dates/",
+        "https://design-system.service.gov.uk/patterns/names/"
+      ],
+      "normalized_urls": [
+        "https://design-system.service.gov.uk/patterns/dates/",
+        "https://design-system.service.gov.uk/patterns/names/"
+      ],
+      "reading_metadata": [
+        "2026-12-20 historical full document read; original 2026-10-28 GOV.UK Design System team; first publication unknown; main text and preview only, not complete R1.",
+        "Dates: precision depends on purpose; approximate recollection cannot drive exact billing; format validity differs from eligibility; unknown first service date must not default to today; calendar era ambiguity requires explicit resolution. Names: stable IDs rather than names for relations; preserve legitimate characters; single field cannot reliably split names; current display name differs from historical document identity.",
+        "Local comparison AUTO-61: valid input versus business approval overlaps; AUTO-68: temporal eligibility and identity/authorization separation overlap. No novelty credit. Synthetic boundary: two distinct cases with identical names and identical service dates must remain distinct during import; stable verified identifiers, not a composite of display name and date, determine linkage. If identifier missing, leave linkage unresolved rather than auto-merge. No new database presumed. Global novelty unverified; no native test.",
+        "Existing Dates and Names reviews do not occupy new slots. Visual/interactive completeness, global semantic dedup and independent acceptance remain missing. Next index earliest uncovered history after AUTO-69."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
