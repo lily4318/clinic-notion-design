@@ -1,0 +1,24 @@
+{
+  "trace": "SUP-20261221-AUTO86-FILE-INPUT-ACCESSIBILITY",
+  "status": "PARTIAL",
+  "date": "2026-12-21",
+  "canonical_id": "uswds:components/file-input",
+  "slot": "R1 candidate only; no slot claimed",
+  "formal_slots": 0,
+  "prior": "docs/notion/research/v2/supervision/index-shards/20261221-auto86.json",
+  "sources": [
+    "https://designsystem.digital.gov/components/file-input/",
+    "https://designsystem.digital.gov/components/file-input/accessibility-tests/"
+  ],
+  "author": "USWDS/GSA",
+  "publication_date": "unknown",
+  "evidence": [
+    "Accessibility checklist reports 13 passed and 2 passed with exceptions, both exceptions last tested v3.8.0: focus encompasses drag and choose actions; invalid type error not announced.",
+    "Component changelog records invalid-type announcement fix in v3.11.0 (2024-12-18), and mobile drag wording and reinitialization guard changes in v3.14.0 (2026-08-18)."
+  ],
+  "distillation": "Version-specific test evidence and later fix records must not be collapsed into either a current failure or a current pass. Retest the specific installed version; native fallback guidance is not proof of runtime behavior.",
+  "counterexample": "Synthetic: an attachment form is upgraded, but a historical accessibility checklist still reports an announcement failure. Rejecting the upgrade solely on that checklist or certifying it solely on the fix note are both unjustified. Test invalid file type announcement with the deployed version and keyboard/screen reader; retain existing attachment model.",
+  "dedup": "Compared with AUTO86 shard: prior example concerns preview failure and submission; this concerns stale version-specific test evidence. Global novelty and other aliases not established. No independent acceptance of own research.",
+  "scope": "Official search-returned guidance, checklist excerpts and changelog read; not all examples or original code, no runtime tests.",
+  "next": "Inspect v3.11.0 fix and current implementation, then compare version-specific counterexamples globally; no formal slot until independent acceptance."
+}
