@@ -1,0 +1,24 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-80-2026-10-28.md",
+      "sha": "10f45cff121d3acc1189d398efdfcc730c39a99a",
+      "title": "AUTO-80",
+      "urls": [
+        "https://design-system.service.gov.uk/components/task-list/",
+        "https://design-system.service.gov.uk/components/summary-list/"
+      ],
+      "normalized_urls": [
+        "https://design-system.service.gov.uk/components/task-list/",
+        "https://design-system.service.gov.uk/components/summary-list/"
+      ],
+      "reading_metadata": [
+        "2026-12-20 full historical file read; GOV.UK Design System team, historical reading 2026-10-28, publication dates unknown. Task list current official text and code examples checked; summary list historical evidence only; media and interactive examples not verified.",
+        "Task list component excludes strictly sequential services, but linked complete-multiple-tasks pattern explicitly permits individual blocked tasks with non-linked Cannot start yet status. Thus mixed dependency workflows differ from entirely fixed sequence; historical AUTO-80 blanket interpretation needs this qualification. Supporting source https://design-system.service.gov.uk/patterns/complete-multiple-tasks/ not counted as new candidate.",
+        "Synthetic counterexample: independent preparation of billing evidence and service-date review can proceed in either order, while final subsidy confirmation remains unavailable until both are verified. Positive: preserve parallel work and enforce existing prerequisite facts at final action; negative: impose global sequential workflow or permit final confirmation solely because a checklist is checked. No extra database assumed. Overlap with AUTO-80 prerequisite and false completion, AUTO-61 saved/approved/posted distinction, AUTO-79 pending transaction outcome; novelty not claimed.",
+        "19 unloaded shards at preparation; related named shards checked before create, arbitrary-name duplicates and global semantic uniqueness not excluded. No independent full original acceptance. Next: verify summary list original and resolve remaining semantic overlap or continue uncovered history."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
