@@ -1,0 +1,24 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-77-2026-10-28.md",
+      "sha": "d98ff4b38e2520b225a80bbdd79dc01e21867750",
+      "title": "AUTO-77",
+      "urls": [
+        "https://www.notion.com/help/charts",
+        "https://www.notion.com/help/search"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/charts",
+        "https://www.notion.com/help/search"
+      ],
+      "reading_metadata": [
+        "2026-12-20 full historical document read; original main text read historically 2026-10-28; publication dates unknown. Current targeted public excerpts checked 2026-12-20, not full original reread.",
+        "Chart aggregation is not transaction evidence; search scope differs from existence. Current official charts page still describes omit-zero toggle in a manner contrary to its label; English UK and Chinese versions repeat this, so translation is not independent corroboration. Current search page distinguishes database property/title search from workspace page contents. Native behavior untested.",
+        "Local comparison AUTO-61 save versus approval and AUTO-76 historical evidence: overlap. Synthetic counterexample: a reimbursement period has no eligible sessions yet, while another has sessions with missing approval amounts. Both may appear absent in a chart, but zero eligible sessions and unknown approved amount require different interpretations. Compare underlying existing period/session records before reporting zero; no new database needed. Novelty pending global comparison; overlaps AUTO-77 aggregation and missing-data boundaries.",
+        "Latest main a1cc975 checked source and named shard target; 16 unloaded shards, arbitrary-name duplicates not excluded. No independent full original acceptance. Next: continue uncovered history or resolve original media and zero-value behavior gap without touching Notion."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
