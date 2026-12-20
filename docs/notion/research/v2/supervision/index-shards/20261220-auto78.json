@@ -1,0 +1,24 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-78-2026-10-28.md",
+      "sha": "9bd48d00a9c5ab5285ede78dc4e80bbe427c04d9",
+      "title": "AUTO-78",
+      "urls": [
+        "https://design-system.service.gov.uk/patterns/start-using-a-service/",
+        "https://design-system.service.gov.uk/patterns/confirmation-pages/"
+      ],
+      "normalized_urls": [
+        "https://design-system.service.gov.uk/patterns/start-using-a-service/",
+        "https://design-system.service.gov.uk/patterns/confirmation-pages/"
+      ],
+      "reading_metadata": [
+        "2026-12-20 full historical document read; historical main text 2026-10-28, publication dates unknown. Current confirmation-pages text and code excerpt checked; example interaction and media not verified, not full original reread.",
+        "Start/resume/update have distinct effects; public entry guidance is not a reason to insert steps in a high-frequency internal workspace. Confirmation guidance includes reference, next steps, saved evidence and helpful bookmark return. AUTO-61 already covers confirmation semantics and cites confirmation-pages as auxiliary; AUTO-78 is not evidence of a new unique source. AUTO-77 distinguishes visible summaries from transaction evidence.",
+        "Synthetic counterexample: a saved confirmation link for an application that was subsequently refunded is reopened. Preserve original receipt and show current refund status separately; never initiate a new application merely on revisit. Positive case: original transaction ID resolves existing record; negative case: stale link creates duplicate or implies current approval. Use existing transaction identifier and status if sufficient; no new database assumed. Overlaps AUTO-78 historical revisit and duplicate creation; novelty not claimed.",
+        "Latest main c4b0ed40e2c4694dd9c0a0994e1434e937bd08ac checked source and named shard target; 17 unloaded shards at preparation, arbitrary-name duplicates not excluded. No independent full original acceptance. Next: continue uncovered history or resolve original example/semantic alias gaps."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
