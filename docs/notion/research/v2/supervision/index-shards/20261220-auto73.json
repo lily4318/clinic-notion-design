@@ -1,0 +1,25 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-73-2026-10-28.md",
+      "sha": "4cb787b0463b9b2a5a0699c8b7c4579742c48d1a",
+      "title": "AUTO-73",
+      "urls": [
+        "https://design-system.service.gov.uk/patterns/confirm-an-email-address/",
+        "https://design-system.service.gov.uk/patterns/confirm-a-phone-number/"
+      ],
+      "normalized_urls": [
+        "https://design-system.service.gov.uk/patterns/confirm-an-email-address/",
+        "https://design-system.service.gov.uk/patterns/confirm-a-phone-number/"
+      ],
+      "reading_metadata": [
+        "2026-12-20 complete historical document read; original 2026-10-28; GOV.UK Design System team; original publication/revision dates unverified. Historical main text and code reading only; no new original reading or R1.",
+        "Email confirmation proves access at a point in time, not identity or recipient authorization. Phone confirmation is a risk-dependent additional control; UI error feedback does not establish backend enforcement. Expiry, resend, replacement and recovery are distinct.",
+        "Local comparison AUTO-69 stable identity, AUTO-70 reassigned phone and purpose-specific authorization, AUTO-61 unnecessary interruption: shared-channel identity and blanket blocking are overlapping mechanisms, not novel. Exact URL matches in loaded historical index: [].",
+        "Synthetic boundary: an email confirmation link issued for address A is redeemed after the record changes to address B. Do not mark B verified based on proof for A; bind proof to the address and request version, invalidate superseded requests. This is an application of AUTO-73's explicit replacement/change invalidation rule, not a novel counterexample. Use existing verification state if available; no new database or native capability claim.",
+        "Next: earliest uncovered historical document; global semantic dedup and independent full original acceptance outstanding."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
