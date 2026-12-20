@@ -1,0 +1,29 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-81-2026-10-29.md",
+      "sha": "c7efef060f1364f44e9d71f48eccf4597bb2d8ad",
+      "sources": [
+        "https://design-system.service.gov.uk/patterns/question-pages/",
+        "https://design-system.service.gov.uk/patterns/contact-a-department-or-service-team/"
+      ],
+      "canonical_ids": [
+        "govuk-design-system:patterns/question-pages",
+        "govuk-design-system:patterns/contact-a-department-or-service-team"
+      ],
+      "knowledge": [
+        "Only collect necessary information; reuse answers without treating unknown as zero; related questions may be grouped for high-frequency internal tasks.",
+        "Support channels must reflect actual service capacity and avoid public disclosure of personal information."
+      ],
+      "counterexample": "A carried-forward subsidy eligibility answer from a prior period may be convenient but stale; present it as a candidate for confirmation rather than silently treating it as current. Reuse stable identifiers, not unverified period-dependent decisions. This overlaps AUTO-76 historical validity and AUTO-81 answer reuse; novelty pending.",
+      "local_dedup": "Compared AUTO-61 and AUTO-81 historical texts and prior AUTO-76/78/80 summaries; repeated transaction and visibility principles not novel. Named AUTO-81 shard absent in latest tree checked before write; other naming aliases not excluded.",
+      "source_check": "2026-12-20 public GOV.UK search excerpts confirm answer reuse, internal grouping, support channel ordering and privacy. Not full original media or examples.",
+      "status": "PARTIAL",
+      "formal_credit": 0,
+      "next": "Check existing pending source for full original examples and independent global semantic dedup; merge cache increment when feasible."
+    }
+  ],
+  "date": "2026-12-20",
+  "trace": "supervision-auto81",
+  "formal_credit": 0
+}
