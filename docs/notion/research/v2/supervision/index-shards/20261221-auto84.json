@@ -1,0 +1,27 @@
+{
+  "trace": "SUP-20261221-AUTO84",
+  "status": "PARTIAL",
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-84-2026-10-29.md",
+      "sha": "1f6b35a40550da3e4cffc98e51f36cf70e71fb6f",
+      "canonical_ids": [
+        "uswds:components/table",
+        "uswds:components/in-page-navigation"
+      ],
+      "status": "PARTIAL",
+      "formal_slots": 0
+    }
+  ],
+  "review": {
+    "date": "2026-12-21",
+    "historical_full_read": true,
+    "official_source": "https://designsystem.digital.gov/components/table/",
+    "support": "https://designsystem.digital.gov/components/table/accessibility-tests/",
+    "scope": "Current retrieved guidance, variants, settings, update history and selected accessibility test statements; not all code or interactive previews. Navigation source historical only.",
+    "distillation": "Sorting is incompatible with merged cells and mobile stacked variants in USWDS. Sticky headers also cannot be combined with scrollable or stacked variants. Accessibility evidence for the component does not establish accessibility of a particular implementation.",
+    "counterexample": "A mobile subsidy worklist may visually group several sessions under one merged period header. Sorting individual session rows could detach the period context or fail. Preserve explicit period association per record and avoid merged presentation when sorting is required; no new database is implied. This is a synthetic inference, not a Notion test.",
+    "dedup": "Compared against AUTO84 T1–T3/N1–N3: related to sorting and mobile layout, but specifically concerns grouped row context; global novelty pending. Filename check only, no global source/slot dedup. No slot claimed.",
+    "next": "Read remaining table examples and compare grouped-row counterexample against historical semantic index; independently validate before R1."
+  }
+}
