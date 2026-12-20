@@ -1,0 +1,31 @@
+{
+  "trace": "SUP-20261221-AUTO86",
+  "status": "PARTIAL",
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-86-2026-10-29.md",
+      "sha": "b10a62071b806b1302540de68d987cc4b4eb2c07",
+      "canonical_ids": [
+        "uswds:components/file-input",
+        "uswds:components/validation"
+      ],
+      "status": "PARTIAL",
+      "formal_slots": 0
+    }
+  ],
+  "review": {
+    "date": "2026-12-21",
+    "historical_full_read": true,
+    "official_source": "https://designsystem.digital.gov/components/validation/",
+    "support": [
+      "https://designsystem.digital.gov/components/status/",
+      "https://designsystem.digital.gov/components/lifecycle/",
+      "https://designsystem.digital.gov/components/file-input/"
+    ],
+    "scope": "USWDS/GSA; first publication unknown. Retrieved official main guidance, known issues and update excerpts, status table and lifecycle excerpts; no interactive or full code verification. Validation deprecation note dated 2025-03-26; file input update 2026-08-18.",
+    "distillation": "Validation page announces end of support after 3.12.0 while status table still lists Stable. Lifecycle defines deprecated as no active maintenance; prioritize specific explicit warning over aggregate status, without claiming removal. File input submits files with form, not asynchronously; progressive enhancement preserves standard input if initialization fails. Mobile drag instructions changed in 3.14.0.",
+    "counterexample": "Synthetic: after an enhancement fails, a plain file input remains usable but a custom preview-dependent workflow may wrongly prevent submission of an otherwise valid attachment. Separate necessary business evidence from optional preview; verify actual saved attachment rather than UI state. No additional database required; not a Notion native test.",
+    "dedup": "Compared with AUTO86 F1-F3 and V1-V3: fallback example overlaps F1/F3 on UI versus actual evidence, but isolates initialization failure; novelty pending. Deprecation distinction overlaps V2. Related filename check found no AUTO86 shard; aliases and global semantic dedup pending. No formal slot or independent acceptance claimed.",
+    "next": "Verify original file input fallback implementation and accessibility exceptions, compare fallback counterexamples across existing events; incrementally merge relevant shards."
+  }
+}
