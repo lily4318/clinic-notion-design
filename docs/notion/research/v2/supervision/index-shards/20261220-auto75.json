@@ -1,0 +1,24 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-75-2026-10-28.md",
+      "sha": "60a5c635acb6067b790c80ea2c617827fe46dda2",
+      "title": "AUTO-75",
+      "urls": [
+        "https://www.notion.com/help/boards",
+        "https://www.notion.com/help/lists"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/boards",
+        "https://www.notion.com/help/lists"
+      ],
+      "reading_metadata": [
+        "2026-12-20 historical full document read; original 2026-10-28 Notion Help Center; publication dates unverified. Main text and FAQ historically read; images/video and native interaction not verified. No new original reading.",
+        "Board grouping and dragging may affect schema or business state; List reduces visible properties but not access. Historical report of contradictory Relation grouping documentation remains unverified.",
+        "Local comparison AUTO-74 layout visibility and AUTO-61 save versus approval: these are overlapping principles, not new findings. Synthetic boundary: dragging a card for workload organization may change a status used by a downstream eligibility calculation; separate display intent from authorized business transition, preferably with existing views and properties. Overlaps AUTO-75 drag counterexample; novelty not claimed.",
+        "Coverage partial; other shards not fully loaded, global source/semantic dedup and independent original acceptance pending. Next: earliest verifiable uncovered history or resolve Board documentation discrepancy."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
