@@ -1,0 +1,31 @@
+{
+  "trace": "SUP-20261221-AUTO83",
+  "status": "PARTIAL",
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-83-2026-10-29.md",
+      "sha": "7ce81c65e53f2fc01e06e94e1511247a4f02c55f",
+      "canonical_ids": [
+        "govuk-design-system:patterns/interruption-pages",
+        "govuk-design-system:patterns/page-not-found-pages"
+      ],
+      "sources": [
+        "https://design-system.service.gov.uk/patterns/interruption-pages/",
+        "https://design-system.service.gov.uk/patterns/page-not-found-pages/"
+      ],
+      "findings": [
+        "Historical full document read: interruption is a selective pre-decision safeguard, not proof of authorization or transaction completion. Missing resource/navigation error is distinct from eligibility, access or transaction state.",
+        "2026-12-21 official page-not-found search excerpt confirms missing page/wrong address scope, link testing, concise non-blaming text, relevant contact route and remaining user research gaps. Validation guidance separately excludes eligibility and permission checks."
+      ],
+      "evidence": [
+        "https://design-system.service.gov.uk/patterns/page-not-found-pages/",
+        "https://design-system.service.gov.uk/patterns/validation/"
+      ],
+      "counterexample": "An authorized administrator follows a stale billing bookmark after a record moves; a generic missing-page message should not trigger automatic creation or expose a restricted record title. Resolve via existing authorized record identifier or support route; only create after authoritative absence and business eligibility are established. Synthetic, not native test.",
+      "dedup": "AUTO61 full historical text already cites interruption-pages as auxiliary source; AUTO83 cannot count it as independently unique. AUTO83 itself already covers missing-page recreation and sensitive title leakage; extension is overlapping, not a novel counterexample. AUTO82 shard overlaps effective access distinction. Latest tree checked source SHA and related AUTO83 shard names; other naming and unloaded shards not excluded.",
+      "gaps": "22 shards unloaded at preparation; external page-not-found search excerpt only, interruption original not reread, code/media/interactive examples and dates not verified, global dedup and independent validation pending.",
+      "formal_credit": 0,
+      "next": "Check existing page-not-found candidate full original and examples; resolve interruption-pages alias against AUTO61 before any formal slot; no live writes."
+    }
+  ]
+}
