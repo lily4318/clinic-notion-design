@@ -1,0 +1,27 @@
+{
+  "trace": "SUP-20261221-AUTO85",
+  "status": "PARTIAL",
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-85-2026-10-29.md",
+      "sha": "24831dd0a71c59644239e27b592498a7df162b2c",
+      "canonical_ids": [
+        "uswds:components/date-picker",
+        "uswds:components/time-picker"
+      ],
+      "status": "PARTIAL",
+      "formal_slots": 0
+    }
+  ],
+  "review": {
+    "date": "2026-12-21",
+    "historical_full_read": true,
+    "official_source": "https://designsystem.digital.gov/components/time-picker/",
+    "support": "https://designsystem.digital.gov/components/time-picker/accessibility-tests/",
+    "scope": "Retrieved main text including example markup, initialization properties, procedures, package and update table; supporting checklist all 11 criteria and instructions. Date picker guidance excerpt only. No interactive preview or media verification. Author USWDS/GSA; first publication unknown; latest listed update 2026-08-18 v3.14.0.",
+    "distillation": "Initialization-only bounds and step differ from runtime filter and enable/disable procedures. Changing a scheduling policy after initialization cannot be assumed to refresh available options. Two conditional accessibility checks concern instructions and focus-triggered context change, not generic component failure.",
+    "counterexample": "Synthetic: an administrator changes the available appointment interval from 30 to 15 minutes while a scheduling form remains open. The old picker may still offer the old grid if only initialization attributes are changed. Recheck selected time against current business policy at submission; do not rewrite historical actual service timestamps. No extra database required. Not a Notion native test.",
+    "dedup": "Compared against AUTO85 D1-D3/T1-T3: runtime policy refresh is narrower than T3 dependent options and T2 submission validation, overlap possible; previous 14:07 rounding example duplicates T1. No global novelty claim. Latest tree filename check only; no formal slot claimed.",
+    "next": "Independently verify dynamic initialization behavior in source documentation and compare with existing policy-change counterexamples; load relevant shards incrementally."
+  }
+}
