@@ -1,0 +1,27 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-74-2026-10-28.md",
+      "sha": "25c3add7b230df2ee3c817a17e885dd1bc506fd4",
+      "title": "AUTO-74",
+      "urls": [
+        "https://www.notion.com/help/guides/use-forms-to-collect-organize-and-act-on-responses-in-notion",
+        "https://www.notion.com/help/guides/build-the-perfect-workflow-with-customizable-layouts",
+        "https://www.notion.com/help/layouts"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/guides/use-forms-to-collect-organize-and-act-on-responses-in-notion",
+        "https://www.notion.com/help/guides/build-the-perfect-workflow-with-customizable-layouts",
+        "https://www.notion.com/help/layouts"
+      ],
+      "reading_metadata": [
+        "2026-12-20 historical full document read; original 2026-10-28. Notion Help Guides; publication/revision dates unverified. Forms guide candidate main text only; layouts guide targeted reread of AUTO-26, layouts reference auxiliary. No new original reading.",
+        "Multiple forms can feed one source, but shared intake does not prove shared entity, lifecycle or access requirements. Anonymous feedback and identifiable eligibility have different purposes. Layout visibility is not access control.",
+        "Local dedup against historical AUTO-74 explicit AUTO-01 forms and AUTO-26 layouts overlap; against AUTO-73 verification versus authorization and AUTO-61 save versus approval: do not count these as novel. Historical report of four versus fifteen pinned properties is a version conflict, not current verified capability.",
+        "Synthetic boundary: two intake forms share a database and use different question labels for the same property; if a later form changes the meaning of that property, earlier responses become ambiguous even without a permission change. Preserve semantic meaning or separate incompatible inputs using existing structures where possible. This overlaps AUTO-74 field mapping risk; novelty pending, not claimed. No native test.",
+        "Next: earliest uncovered historical document; reconcile active cache incrementally; global semantic dedup and independent full original acceptance outstanding."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
