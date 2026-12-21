@@ -1163,6 +1163,33 @@
           "strict_rounds_status": "NOT_RECONSTRUCTED"
         }
       ]
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/index-shards/20261218-auto61.json",
+      "sha": "b47fa5cd69098e6f6af9065f11a2995cf60c58f8",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-61-2026-10-28.md",
+          "sha": "f1a9424a13d2db2128495c559f1fb44e700987fe",
+          "title": "AUTO-61",
+          "urls": [
+            "https://design-system.service.gov.uk/components/inset-text/",
+            "https://design-system.service.gov.uk/components/panel/"
+          ],
+          "normalized_urls": [
+            "https://design-system.service.gov.uk/components/inset-text/",
+            "https://design-system.service.gov.uk/components/panel/"
+          ],
+          "reading_metadata": [
+            "2026-12-18 independent full historical document read; historical 2026-10-28 AUTO61 S01/S02 distinguish supplemental information from transaction outcome and interruption; no complete R1.",
+            "Independent textual check 2026-12-18: https://design-system.service.gov.uk/components/panel/ ; https://design-system.service.gov.uk/components/panel/nunjucks/ ; https://design-system.service.gov.uk/components/panel/history/ ; auxiliary https://design-system.service.gov.uk/patterns/interruption-pages/ . GOV.UK Design System team; first publication date unverified (component introduced June 2018); July 2026 v6.4.0 interruption variant. Macro actions support button or link, with href yielding link; button type can be button or submit. Example uses placeholder href. This is interface configuration, not proof of persistence or validation.",
+            "Candidate counterexample: synthetic subsidy exception review shows a correctly worded interruption with Continue rendered as navigation link; reviewer clicks it and reaches next screen, but the underlying exception acknowledgment was never persisted. Distinct from historical false success label and excessive interruption: even correct wording and necessary interruption cannot establish durable acknowledgment. Positive test: required acknowledgment persisted and tied to current exception before continuation; negative: navigation-only action, reload or revisit shows acknowledgment absent; control: informational warning without business requirement for acknowledgment should not require persistence. Use existing status/history if sufficient; no new database proposed. Do not infer Notion native button behavior from GOV.UK macro.",
+            "Local comparison against AUTO61 S01/S02 and AUTO60: concerns durable business evidence rather than visual salience, wording, frequency or UI state persistence. Global semantic novelty not verified; no slot claimed. PARTIAL: inset text not independently reread, visual/interactive examples and native tests not performed, no independent acceptance.",
+            "Next: next uncovered history; compare acknowledgment evidence against earlier button/confirmation research before formal acceptance."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
     }
   ],
   "coverage": 134,
