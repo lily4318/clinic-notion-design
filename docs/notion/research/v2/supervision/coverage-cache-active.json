@@ -1242,6 +1242,22 @@
           "strict_rounds_status": "NOT_RECONSTRUCTED"
         }
       ]
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/index-shards/20261219-auto64.json",
+      "sha": "e615f26bf9fc05cd882ddd1d807a95833713c9e7",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-64-2026-10-28.md",
+          "sha": "62309f629a28154fcd4b9dbf2c37bdb52f0b9bf0",
+          "status": "PARTIAL",
+          "sources": [
+            "govuk-design-system:components/service-navigation",
+            "govuk-design-system:components/skip-link"
+          ],
+          "formal_credit": 0
+        }
+      ]
     }
   ],
   "coverage": 136,
