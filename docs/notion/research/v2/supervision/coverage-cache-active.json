@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "baseline_main": "be333b2607c80750ba27dfd27ed608bf7c063ca5",
+  "baseline_main": "e9f1610d7cba856bd10e7484fdf3f8e8137a13cc",
   "inputs": [
     {
       "path": "docs/notion/research/v2/bootstrap-2026-12-07.json",
@@ -1274,9 +1274,25 @@
           "formal_credit": 0
         }
       ]
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/index-shards/20261219-auto66.json",
+      "sha": "3cc0cf53e0f968e1eb86fcef5de93dd9768c0bad",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-66-2026-10-28.md",
+          "sha": "dfa48f099d9868f9c4b5a591537e3477eec660d3",
+          "status": "PARTIAL",
+          "sources": [
+            "notion-help:keyboard-shortcuts",
+            "govuk-design-system:components/breadcrumbs"
+          ],
+          "formal_credit": 0
+        }
+      ]
     }
   ],
-  "coverage": 136,
+  "coverage": 140,
   "total": 186,
   "limits": "Derived SHA coverage only. Recompute against current tree; invalidate changed/deleted inputs, load new inputs. No certified rounds.",
   "recovery": "single-unit incremental state machine; coverage only"
