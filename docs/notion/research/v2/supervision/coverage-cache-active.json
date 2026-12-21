@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "baseline_main": "3b5977780eefe7d7b0d5ed406b850c8820067fee",
+  "baseline_main": "14569a2374161fdbe0f0638d5328946d17cc0be8",
   "inputs": [
     {
       "path": "docs/notion/research/v2/bootstrap-2026-12-07.json",
@@ -1316,9 +1316,35 @@
           "strict_rounds_status": "NOT_RECONSTRUCTED"
         }
       ]
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/index-shards/20261220-auto68.json",
+      "sha": "7c5027c8e867ce3976e5b0d2c4a0d6b412a9ce5a",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-68-2026-10-28.md",
+          "sha": "46532659a0c91b1abedbfcbb94565319c6e34647",
+          "title": "AUTO-68",
+          "urls": [
+            "https://design-system.service.gov.uk/patterns/check-a-service-is-suitable/",
+            "https://design-system.service.gov.uk/patterns/create-accounts/"
+          ],
+          "normalized_urls": [
+            "https://design-system.service.gov.uk/patterns/check-a-service-is-suitable/",
+            "https://design-system.service.gov.uk/patterns/create-accounts/"
+          ],
+          "reading_metadata": [
+            "2026-12-20 historical full document read; original 2026-10-28 GOV.UK Design System team, first publication dates unknown. Both main-text readings only, not complete R1. Check before you start is an alias of Check a service is suitable.",
+            "Eligibility preview differs from authoritative approval; service date and plan period determine applicable conditions; unknown is not zero or eligible. Existing manual confirmation should not be replaced by redundant questionnaires. Account necessity, authentication strength, authorization and friction are separate; hidden views are not access controls.",
+            "Local comparison with AUTO-61: saved versus approved and unnecessary interruption overlap; no novelty credit. AUTO-68 adds temporal eligibility and cross-system authorization boundaries as historical candidates, not new external readings. Synthetic boundary: an eligibility preview can remain accurate for its original service date while a later service falls outside that period; preserve original decision context, evaluate the new service separately, do not create a duplicate database. Global novelty unverified.",
+            "Existing AUTO-68 reviews are not new slots. Visual/interactive, global semantic dedup and independent acceptance remain missing. Next: index AUTO-69 if still uncovered."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
     }
   ],
-  "coverage": 141,
+  "coverage": 142,
   "total": 186,
   "limits": "Derived SHA coverage only. Recompute against current tree; invalidate changed/deleted inputs, load new inputs. No certified rounds.",
   "recovery": "single-unit incremental state machine; coverage only"
