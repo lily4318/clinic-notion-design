@@ -1319,7 +1319,7 @@
     }
   ],
   "coverage": 141,
-  "total": 105,
+  "total": 186,
   "limits": "Derived SHA coverage only. Recompute against current tree; invalidate changed/deleted inputs, load new inputs. No certified rounds.",
   "recovery": "single-unit incremental state machine; coverage only"
 }
