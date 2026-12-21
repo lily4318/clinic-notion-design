@@ -1,0 +1,27 @@
+{
+  "trace": "SUP-20261221-AUTO86-V314-RECOVERY",
+  "date": "2026-12-21",
+  "status": "PARTIAL",
+  "canonical_id": "uswds:components/file-input",
+  "slot": "R1 candidate only; no slot claimed",
+  "formal_slots": 0,
+  "prior": "docs/notion/research/v2/supervision/20261221-auto86-file-input-pr6168-review.json",
+  "sources": [
+    "https://github.com/uswds/uswds/blob/v3.14.0/packages/usa-file-input/src/index.js",
+    "https://designsystem.digital.gov/components/file-input/"
+  ],
+  "author": "USWDS/GSA",
+  "publication_date": "v3.14.0 released 2026-08-18; original component publication unknown",
+  "source_blob": "655d4388019dafa6c963a12d8a4b7fe2ff79996f",
+  "scope": "Full index.js read at v3.14.0, official guidance and changelog excerpts; no runtime, dependency, visual or assistive technology tests.",
+  "evidence": [
+    "preventInvalidFiles sets module-level TYPE_IS_VALID false on rejection and clears input; a matching accepted type sets it true. handleUpload calls handleChange only if gate true.",
+    "handleChange removes old previews/error and sets new selection heading and aria-label; updateStatusMessage schedules text update after 1000ms.",
+    "Without accept attribute preventInvalidFiles does not reset TYPE_IS_VALID. Static hypothesis: rejection in restricted input A can suppress handleChange for unrestricted input B, since gate is shared at module scope. Not reproduced in browser.",
+    "updateVisibleInstructions also stores default aria-label at module scope and may replace label when instructions visible; separate hypothesis not tested."
+  ],
+  "distillation": "Validation state must be scoped to the relevant input or operation, not shared across independent controls. A successful retry in one field is distinct from recovery of another field.",
+  "counterexample": "Synthetic: two attachment fields on one form, A accepts PDF only, B unrestricted. Reject an invalid file in A, then choose valid file in B. Static code suggests B may retain native selection without preview/status update because shared gate remains false. Compare B alone, A rejection then B selection, A rejection then A valid retry. Verify native file list, preview, accessible status and submission separately. Do not add databases; isolate field state. Not a Notion native claim.",
+  "dedup": "Compared AUTO86 shard and both related review files at main 88d39328b05738b8aab06f88471a657a5951ef8b; prior examples address fallback, stale evidence and announcement, not cross-control shared gate. Related path check found no matching recovery trace. Global aliases/novelty and independent acceptance pending.",
+  "next": "Read existing upstream tests for multiple controls and retry; seek existing issue for shared gate; distinguish static hypothesis from reproduced behavior. No formal slot until full source and independent global dedup."
+}
