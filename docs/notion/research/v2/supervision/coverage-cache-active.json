@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "baseline_main": "e0df72a6d83178aa648f23399d1aad8db9d2de41",
+  "baseline_main": "cea90dd174631d01c59b0f3d97167782225848f3",
   "inputs": [
     {
       "path": "docs/notion/research/v2/bootstrap-2026-12-07.json",
@@ -1422,9 +1422,36 @@
           "strict_rounds_status": "NOT_RECONSTRUCTED"
         }
       ]
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/index-shards/20261220-auto72.json",
+      "sha": "5c0ea8d4d6cf396ac89ecc4ed615b3453b7d7965",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-72-2026-10-28.md",
+          "sha": "ae04185da043c211fd793ba08f73cfb42e4e9a18",
+          "title": "AUTO-72",
+          "urls": [
+            "https://design-system.service.gov.uk/components/phase-banner/",
+            "https://design-system.service.gov.uk/patterns/exit-a-page-quickly/"
+          ],
+          "normalized_urls": [
+            "https://design-system.service.gov.uk/components/phase-banner/",
+            "https://design-system.service.gov.uk/patterns/exit-a-page-quickly/"
+          ],
+          "reading_metadata": [
+            "2026-12-20 historical full document read; original 2026-10-28; GOV.UK Design System team. Phase banner introduced 2018-06, guidance change 2026-07 per historical report; exit pattern publication date unknown. Original text and code only, not complete R1.",
+            "Phase banner describes service maturity, not data isolation or case-level eligibility. Quick exit reduces immediate screen exposure but does not establish logout, history deletion or transactional recovery. Original report explicitly excludes native Notion testing.",
+            "Local comparison AUTO-61: visible labels do not establish underlying business facts; AUTO-71: transaction outcome requires independent evidence. Exact source matches in loaded historical index: []. Global semantic dedup not established.",
+            "Synthetic boundary: a quick-exit action interrupts a payment recording operation after external payment succeeds. On return, reconcile existing transaction reference before retrying; neither screen disappearance nor draft deletion proves payment reversal. This combines privacy and transaction recovery, overlaps AUTO-71 settlement uncertainty and AUTO-72 C3, so not claimed as novel. Use existing references where sufficient; no new database or native test.",
+            "Next: earliest uncovered historical document; global semantic dedup and independent full original acceptance outstanding."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
     }
   ],
-  "coverage": 145,
+  "coverage": 146,
   "total": 186,
   "limits": "Derived SHA coverage only. Recompute against current tree; invalidate changed/deleted inputs, load new inputs. No certified rounds.",
   "recovery": "single-unit incremental state machine; coverage only"
