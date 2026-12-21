@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "baseline_main": "e9f1610d7cba856bd10e7484fdf3f8e8137a13cc",
+  "baseline_main": "3b5977780eefe7d7b0d5ed406b850c8820067fee",
   "inputs": [
     {
       "path": "docs/notion/research/v2/bootstrap-2026-12-07.json",
@@ -1290,10 +1290,36 @@
           "formal_credit": 0
         }
       ]
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/index-shards/20261220-auto67.json",
+      "sha": "b4798c0f85ae6ba2536ab22a01a2a7196ae814c9",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-67-2026-10-28.md",
+          "sha": "8be50af872a6467fdaca75d9bdc3bbae9da4b252",
+          "title": "AUTO-67",
+          "urls": [
+            "https://design-system.service.gov.uk/patterns/validation/",
+            "https://design-system.service.gov.uk/patterns/complete-multiple-tasks/"
+          ],
+          "normalized_urls": [
+            "https://design-system.service.gov.uk/patterns/validation/",
+            "https://design-system.service.gov.uk/patterns/complete-multiple-tasks/"
+          ],
+          "reading_metadata": [
+            "2026-12-20 full historical document read; original 2026-10-28 GOV.UK Design System team, publication/update dates unverified; main text and example code only, not full R1.",
+            "Validation: distinguish unusable input from eligibility, authorization and failure; preserve original valid date when plan period conflicts; IME timing and backend enforcement are separate concerns.",
+            "Complete multiple tasks: simplify before adding task list; distinguish completion from approval/payment; allow evidence supplementation without prematurely approving. Local comparison AUTO-61: saved versus approved and excessive interruptions overlap; do not count as novel. Distinct candidate boundary is safe evidence supplementation while approval remains blocked, pending global comparison.",
+            "Existing partial reviews for validation and complete-multiple-tasks are not new slots. This is historical indexing, not fresh external source reading or independent slot acceptance. Next: index next uncovered historical document; compare evidence supplementation boundary globally."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
     }
   ],
-  "coverage": 140,
-  "total": 186,
+  "coverage": 141,
+  "total": 105,
   "limits": "Derived SHA coverage only. Recompute against current tree; invalidate changed/deleted inputs, load new inputs. No certified rounds.",
   "recovery": "single-unit incremental state machine; coverage only"
 }
