@@ -1,0 +1,16 @@
+{
+  "trace": "SUP-20261221-AUTO86-ACCEPTS-TEST-GAP",
+  "date": "2026-12-21",
+  "status": "PARTIAL",
+  "canonical_id": "uswds:components/file-input",
+  "slot": "unclaimed",
+  "formal_slots": 0,
+  "source": "https://github.com/uswds/uswds/blob/v3.14.0/packages/usa-file-input/src/test/file-input-accepts.spec.js",
+  "source_blob": "63a8d6997cba0d19a956197a1c21b5502e1aae75",
+  "scope": "Full accepts spec read; official guidance and release excerpts checked; other specs and runtime not verified this run.",
+  "evidence": "The suite repeats tests for body and individual input initialization, but addFiles always targets file-input-specific with the same JPEG. beforeEach replaces body markup; afterEach removes listeners and markup. Assertions cover rejection and default/custom error labels, not sequential cross-field operations or successful retry.",
+  "distillation": "Two initialization scopes do not constitute two independent input state tests. Fixture teardown can hide persistent module state; test sequential actions in one mounted form.",
+  "counterexample": "Synthetic A restricted PDF, B unrestricted. Compare B alone, A rejects JPEG then B selects DOCX without teardown, and A rejects JPEG then A accepts PDF. Assert native files, preview, status and submission separately. No runtime result claimed.",
+  "dedup": "Compared prior recovery trace; same cross-field hypothesis, new test-coverage evidence only, not new counterexample. Related filenames checked at latest main; global dedup pending.",
+  "next": "Use a verified isolated test harness if available; otherwise review remaining upstream specs and record limits. No formal slot."
+}
