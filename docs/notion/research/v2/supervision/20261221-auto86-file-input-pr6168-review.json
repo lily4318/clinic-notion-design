@@ -1,0 +1,25 @@
+{
+  "trace": "SUP-20261221-AUTO86-PR6168",
+  "date": "2026-12-21",
+  "status": "PARTIAL",
+  "canonical_id": "uswds:components/file-input",
+  "slot": "R1 candidate; no slot claimed",
+  "formal_slots": 0,
+  "prior": "docs/notion/research/v2/supervision/20261221-auto86-file-input-accessibility-review.json",
+  "sources": [
+    "https://github.com/uswds/uswds/pull/6168/files",
+    "https://designsystem.digital.gov/components/file-input/"
+  ],
+  "author": "USWDS/GSA",
+  "publication_date": "component first publication unknown; fix released 2024-12-18",
+  "evidence": [
+    "GitHub PR files API returned nine file patches. index.js preventInvalidFiles clears input, sets visible error aria-hidden and prepends error text to input aria-label; custom text comes from dataset.errormessage.",
+    "file-input-accepts.spec.js adds default and custom error tests asserting visible text and aria-label prefix; no actual assistive technology output asserted in these additions.",
+    "Twig and story changes separate error hint and invalid-file text."
+  ],
+  "distillation": "DOM assertions verify a necessary implementation property, not actual announcement or successful business submission.",
+  "counterexample": "Synthetic: custom translated error passes prefix assertion but is not announced during a user's focus transition. Test actual announcement and correction flow on deployed version; retain existing attachment model. Novelty pending; overlaps prior accessibility review.",
+  "dedup": "Compared prior accessibility review and related path names on latest tree; global semantic dedup and independent acceptance not established; no formal slot claimed.",
+  "scope": "Read all nine returned PR patches, official changelog excerpts; not entire current implementation, no executed tests or screen reader validation.",
+  "next": "Compare v3.14.0 implementation and recovery after invalid then valid selection; verify actual assistive technology behavior when authorized."
+}
