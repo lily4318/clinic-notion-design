@@ -1,0 +1,11 @@
+# AUTO-80 S02 independent review — 2026-12-23
+Status: PARTIAL; no slot claimed; formal increment 0.
+Historical source: docs/notion/research/notion-deep-study-automation-run-80-2026-10-28.md at 0e2f27dc4283e61a179f0992dcfd0740b1a3849f.
+Canonical ID: govuk-design-system:components/summary-list
+Original: https://design-system.service.gov.uk/components/summary-list/
+Maintainer: GOV.UK Design System team; publication date unknown; latest listed change March 2026 (alignment fix).
+Independent reading on 2026-12-23: retrieved official text and selected HTML/Nunjucks examples covering use, missing information, row actions, card titles/actions, research and changes. Not all previews, external research or interactive accessibility tested.
+Evidence: Adding actions to each row requires contextual accessible labels and prepopulation of previous answers. Adding card actions permits consolidation when repeated row links lead to the same destination; serious or irreversible actions may require warning or confirmation. Showing missing information directs users to the relevant question rather than pretending an existing answer can be changed.
+Distillation: consolidate actions only when their actual destination and scope match, not merely because labels match. Synthetic case: a grant-period summary has amount and validity dates edited on the same existing record form, while posting a reimbursement affects a distinct transaction. Positive: one edit action for the shared form, separate posting action with appropriate confirmation. Negative: merge edit and posting into one generic action, obscuring transaction scope. No additional database assumed. This is a design inference, not Notion native test.
+Local comparison: AUTO-80 S02 already covers ambiguous card actions and cross-record errors; this example focuses on action consolidation and distinct side effects but overlaps scope semantics. Existing 20261220-auto80.json covers task-list dependency, not current summary-list original review. No global novelty claimed; seven shards remained unloaded during preparation. No independent full-original acceptance or formal R1.
+Next: incorporate existing AUTO-80 index into coverage cache and move to next uncovered historical source; do not repeat this summary review unless closing a concrete original-content gap.
