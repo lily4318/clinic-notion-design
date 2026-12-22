@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "baseline_main": "9fda90945ab9c0fe4909da0396771c0dbdca788c",
+  "baseline_main": "1242727d1888bea3c37c0ff77edb6ff1c27b7fea",
   "inputs": [
     {
       "path": "docs/notion/research/v2/bootstrap-2026-12-07.json",
@@ -1593,9 +1593,35 @@
           "strict_rounds_status": "NOT_RECONSTRUCTED"
         }
       ]
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/index-shards/20261220-auto79.json",
+      "sha": "ad4dad21eb719729e39de37f04ecc886fb800e63",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-79-2026-10-28.md",
+          "sha": "71c300c947e5cedf59d4ef37403f46171abf305b",
+          "title": "AUTO-79",
+          "urls": [
+            "https://design-system.service.gov.uk/patterns/service-unavailable-pages/",
+            "https://design-system.service.gov.uk/patterns/problem-with-the-service-pages/"
+          ],
+          "normalized_urls": [
+            "https://design-system.service.gov.uk/patterns/service-unavailable-pages/",
+            "https://design-system.service.gov.uk/patterns/problem-with-the-service-pages/"
+          ],
+          "reading_metadata": [
+            "2026-12-20 full historical file read; GOV.UK Design System team, historical reading 2026-10-28, publication dates unknown. Current official text and code examples checked for both URLs; independent interactive examples and media not verified, not full R1.",
+            "Intentional closure and unexpected failure require distinct communication; prolonged unexpected failure can transition to deliberate closure. Recovery guidance must reflect actual data retention and available alternatives; sample 30-day retention is not a product guarantee. Both guidelines report five-user research and unresolved questions.",
+            "Synthetic counterexample: during a planned billing freeze, a previously submitted payment is still awaiting reconciliation. Reopening new submissions does not resolve that transaction. Positive: distinguish availability of new submissions from pending transaction outcome using existing transaction ID and status; negative: reopening resets pending records or invites duplicate payment. No additional database assumed. Overlaps AUTO-79 unknown commit/retry and AUTO-78 historical transaction evidence; novelty not claimed. AUTO-61 distinguishes saved, approved and posted states.",
+            "Named shard and source checked against latest main before creation; 18 unloaded shards at preparation, arbitrary-name duplicates and global semantic uniqueness not excluded. No independent full original acceptance. Next: continue uncovered history or verify original interactive examples and semantic overlap."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
     }
   ],
-  "coverage": 152,
+  "coverage": 153,
   "total": 186,
   "limits": "Derived SHA coverage only. Recompute against current tree; invalidate changed/deleted inputs, load new inputs. No certified rounds.",
   "recovery": "single-unit incremental state machine; coverage only"
