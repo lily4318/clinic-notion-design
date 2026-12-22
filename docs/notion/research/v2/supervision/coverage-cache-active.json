@@ -1515,6 +1515,32 @@
           "sha": "60a5c635acb6067b790c80ea2c617827fe46dda2"
         }
       ]
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/index-shards/20261220-auto76.json",
+      "sha": "71c0d433a553431b9d403d9a4d163eaca2dfedde",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-76-2026-10-28.md",
+          "sha": "53a6401c722655401f48f17fd048f4c1bca0b15d",
+          "title": "AUTO-76",
+          "urls": [
+            "https://www.notion.com/en-gb/help/guides/manage-client-work-in-a-flexible-project-tracker",
+            "https://www.notion.com/help/guides/organize-connect-and-scale-your-notion-knowledge-management-system"
+          ],
+          "normalized_urls": [
+            "https://www.notion.com/help/guides/manage-client-work-in-a-flexible-project-tracker",
+            "https://www.notion.com/help/guides/organize-connect-and-scale-your-notion-knowledge-management-system"
+          ],
+          "reading_metadata": [
+            "2026-12-20 historical document full read; historical main-text reading 2026-10-28; publication/update dates unknown; images, media, native behavior not verified. No new original reading.",
+            "Client tracker: shared views, templates and relations support coordination but do not establish authorization, approval or historical pricing. Knowledge workspace: synced knowledge differs from immutable transaction evidence; operational views should remain focused.",
+            "Local comparison AUTO-75 board state transitions and AUTO-61 save versus approval: overlapping, not novel. Synthetic boundary: a revised shared SOP may be appropriate for future work but must not retroactively redefine which rule governed a completed reimbursement decision. Prefer existing dated decision evidence and effective-period references; do not add a database unless existing evidence cannot preserve the applicable rule. Overlaps AUTO-76 historical snapshot principle; novelty not claimed.",
+            "Named shard check only; 15 shards initially unloaded, arbitrary-name duplicates and global semantic dedup not excluded. Independent original acceptance pending. Next: verify earliest uncovered history or independently resolve source gaps."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
     }
   ],
   "coverage": 149,
