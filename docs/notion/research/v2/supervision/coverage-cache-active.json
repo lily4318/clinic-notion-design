@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "baseline_main": "d4c36e3ea8106a807a147aa08e8c7b5a29920816",
+  "baseline_main": "47d0c8a158ec8646fbb96275c4f5e4542ebf0ff2",
   "inputs": [
     {
       "path": "docs/notion/research/v2/bootstrap-2026-12-07.json",
@@ -1657,9 +1657,42 @@
           "next": "Check existing pending source for full original examples and independent global semantic dedup; merge cache increment when feasible."
         }
       ]
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/index-shards/20261220-auto82.json",
+      "sha": "4ca3f10cb7b13456bd8894314a0493abaebd5209",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-82-2026-10-29.md",
+          "sha": "e6207a1f2111a142c5282cd5e534259853c07a29",
+          "canonical_ids": [
+            "notion-help:guides/using-linked-databases",
+            "notion-help:data-sources-and-linked-databases"
+          ],
+          "sources": [
+            "https://www.notion.com/help/guides/using-linked-databases",
+            "https://www.notion.com/help/data-sources-and-linked-databases"
+          ],
+          "findings": [
+            "Linked views share underlying data, not historical snapshots; view filters are not authorization.",
+            "2026-12-20 official Data sources English and Traditional Chinese text still gives conflicting Can edit versus Full access requirements for moving sources.",
+            "Sharing & permissions official text describes per-source page-level rules and broadest effective access; distinguish source-specific page rules from container access levels. Do not infer that all source-specific authorization is impossible."
+          ],
+          "evidence": [
+            "https://www.notion.com/help/data-sources-and-linked-databases",
+            "https://www.notion.com/zh-tw/help/data-sources-and-linked-databases",
+            "https://www.notion.com/help/sharing-and-permissions"
+          ],
+          "counterexample": "A shared multi-source dashboard may have different page-level rules per source, yet a broader workspace grant can defeat the intended restriction. Test effective access rather than infer isolation from view or rule existence.",
+          "dedup": "Historical AUTO82 already covers filter/permission and move conflicts; data sources explicitly previously registered N04. New counterexample novelty pending; only related filename check, not global semantic dedup.",
+          "gaps": "Video and images not inspected; linked guide not reread; role behavior not tested; publication dates unknown; independent validation pending.",
+          "formal_credit": 0,
+          "next": "Verify effective page-level access boundaries from full official source and compare existing permission research; no live workspace writes."
+        }
+      ]
     }
   ],
-  "coverage": 155,
+  "coverage": 156,
   "total": 186,
   "limits": "Derived SHA coverage only. Recompute against current tree; invalidate changed/deleted inputs, load new inputs. No certified rounds.",
   "recovery": "single-unit incremental state machine; coverage only"
