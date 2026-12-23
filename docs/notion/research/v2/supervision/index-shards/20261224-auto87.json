@@ -1,0 +1,27 @@
+{
+  "trace": "SUP-AUTO87-20261224-0414",
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-87-2026-10-29.md",
+      "sha": "9b1d52bc100023a71142a0081c23f0c3f3aa5b36",
+      "title": "AUTO-87",
+      "urls": [
+        "https://designsystem.digital.gov/components/combo-box/",
+        "https://designsystem.digital.gov/components/character-count/"
+      ],
+      "normalized_urls": [
+        "https://designsystem.digital.gov/components/combo-box/",
+        "https://designsystem.digital.gov/components/character-count/"
+      ],
+      "reading_metadata": [
+        "Historical document fully read 2026-12-24 at 60a401ce926b5ff88f795ec5854695b92de8b022; historical reading 2026-10-29; USWDS/GSA; publication dates unverified.",
+        "Local coverage-cache exact URL comparison found no matches; global semantic uniqueness unverified.",
+        "S01: searchable selection does not ensure correct period or identifier; selection is not submission. Existing supplemental trace 20261224-auto87-s01-filter-expectation-partial.md overlaps C1 on selection errors but focuses on exact-code versus substring matching.",
+        "S02: character limits require genuine downstream constraints; detection is not actionable recovery. Existing supplemental trace 20261224-auto87-s02-error-recovery-partial.md overlaps T1/T3 but focuses on changed constraint and missing target limit.",
+        "Both supplemental traces read in full this run; original public pages not independently reread this run. No new counterexample or slot claimed; Notion native behavior NOT_TESTED.",
+        "Next: select next uncovered historical material; separately compare identifier matching and recovery-target semantics globally before any independent slot acceptance."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
