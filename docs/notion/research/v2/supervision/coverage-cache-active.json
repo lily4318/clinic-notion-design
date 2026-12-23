@@ -1737,6 +1737,22 @@
           "formal_slots": 0
         }
       ]
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/index-shards/20261221-auto85.json",
+      "sha": "ce89ea06610a1559d71a2080aee04eb09455fe3e",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-85-2026-10-29.md",
+          "sha": "24831dd0a71c59644239e27b592498a7df162b2c",
+          "canonical_ids": [
+            "uswds:components/date-picker",
+            "uswds:components/time-picker"
+          ],
+          "status": "PARTIAL",
+          "formal_slots": 0
+        }
+      ]
     }
   ],
   "coverage": 157,
