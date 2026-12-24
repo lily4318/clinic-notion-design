@@ -1,0 +1,23 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-93-2026-10-29.md",
+      "sha": "858543547a75e793a2c848f63c28561c73d19a73",
+      "title": "AUTO-93",
+      "urls": [
+        "https://www.notion.com/help/back-up-your-data",
+        "https://www.notion.com/help/duplicate-delete-and-restore-content"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/back-up-your-data",
+        "https://www.notion.com/help/duplicate-delete-and-restore-content"
+      ],
+      "reading_metadata": [
+        "Historical full text read 2026-12-25; original research 2026-10-29; Notion Help; publication dates unknown. Canonical IDs notion-help:back-up-your-data and notion-help:duplicate-delete-and-restore-content. Historical A1-A3/B1-B3 remain partial, no slot.",
+        "S01 correction already preserved in supervision/20261225-auto93-s01-export-scope-partial.md; do not duplicate its export scope candidate. S02 official text checked 2026-12-25: inline database restore offers a choice whether to restore database pages and properties; database page body requires separate restore; views may change; current column access rules persist. Last point overlaps AUTO-91 and is not new.",
+        "Candidate boundary: restoring a parent page containing an inline database can deliberately leave database rows/properties untouched. Synthetic negative: administrator restores instructions and assumes associated quota rows also reverted despite choosing not to restore database pages/properties. Positive: distinguish parent content, explicit database restore choice, row body and current access rules; verify each relevant layer. This refines historical B2 rather than claiming global novelty. No native test or full media review. Next: next uncovered history or independent dedup of restore scope."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
