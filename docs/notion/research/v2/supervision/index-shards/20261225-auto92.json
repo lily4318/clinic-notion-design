@@ -1,0 +1,24 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-92-2026-10-29.md",
+      "sha": "d90be147561939eb031ad334869e7aa0803fe939",
+      "title": "AUTO-92",
+      "urls": [
+        "https://designsystem.digital.gov/components/accordion/",
+        "https://designsystem.digital.gov/components/breadcrumb/"
+      ],
+      "normalized_urls": [
+        "https://designsystem.digital.gov/components/accordion/",
+        "https://designsystem.digital.gov/components/breadcrumb/"
+      ],
+      "reading_metadata": [
+        "Historical full text read 2026-12-25; historical date 2026-10-29; USWDS/GSA; original publication dates unknown. Canonical IDs uswds:components/accordion and uswds:components/breadcrumb.",
+        "Current official guidance and release notes checked 2026-12-25; https://github.com/uswds/uswds/releases supplementary only. Accordion singular/plural URLs are same content, not separate sources. Historical A1-A3 and B1-B3 retained; B1 overlaps AUTO-88 process/step distinction, A2 overlaps AUTO-91 access versus display distinction; no new slot claimed.",
+        "New candidate boundary: USWDS accordion guidance uses JS to set hidden state and advises against manually setting hidden, preserving access if JS fails. Synthetic counterexample: low-frequency instructions intentionally collapsed are permanently inaccessible when initialization fails if author pre-hides content. This is distinct from routine click cost and confidentiality, but global novelty unverified; not a claim about Notion Toggle. Positive design expectation: content remains available without initialization. No native test.",
+        "Breadcrumb current guidance and variant table differ in emphasis: guidance favors considering truncation, but v3.14.0 defaults to wrapping; do not infer default from prose. Release notes corroborate. No full original media/code or interaction review, no independent slot acceptance. Next: next uncovered history or verify fallback counterexample globally."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
