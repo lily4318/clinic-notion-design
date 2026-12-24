@@ -1,0 +1,26 @@
+{
+  "trace": "SUP-AUTO89-20261224-1305",
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-89-2026-10-29.md",
+      "sha": "cb9e8effe56bde611b7023e5f69e1c988f0b2c65",
+      "title": "AUTO-89",
+      "urls": [
+        "https://designsystem.digital.gov/components/alert/",
+        "https://designsystem.digital.gov/components/modal/"
+      ],
+      "normalized_urls": [
+        "https://designsystem.digital.gov/components/alert/",
+        "https://designsystem.digital.gov/components/modal/"
+      ],
+      "reading_metadata": [
+        "Historical document and both supplemental PARTIAL traces fully read 2026-12-24; historical date 2026-10-29; USWDS/GSA; publication dates unverified.",
+        "S01 stale alert overlaps A1 alert fatigue and A3 hidden content but distinguishes obsolete semantic exposure from current business state; S02 fallback focus overlaps M3 explicitly, refinement not proven novel. Both distinguish UI behavior from transaction truth; no additional database justified.",
+        "Potential /alerts/ alias not counted. Local cache URL matches: []. Global semantic dedup pending.",
+        "No new original reread or new counterexample this run; no slot awarded; native behavior NOT_TESTED.",
+        "Next: move to next uncovered history, independently resolve original completeness and novelty; do not repeat S01/S02."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
