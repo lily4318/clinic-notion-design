@@ -1,0 +1,26 @@
+{
+  "trace": "SUP-AUTO88-20261224-0907",
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-88-2026-10-29.md",
+      "sha": "0ee6238f62a0435929844000d87b460356e4db44",
+      "title": "AUTO-88",
+      "urls": [
+        "https://designsystem.digital.gov/components/process-list/",
+        "https://designsystem.digital.gov/components/step-indicator/"
+      ],
+      "normalized_urls": [
+        "https://designsystem.digital.gov/components/process-list/",
+        "https://designsystem.digital.gov/components/step-indicator/"
+      ],
+      "reading_metadata": [
+        "Historical document fully read 2026-12-24 at c524bf2d3f8b6daaa5a291ea3d8330e5e1ca4b90; historical reading 2026-10-29; USWDS/GSA; publication dates unverified.",
+        "Both supplemental S01 documentation-boundary and S02 dependency-invalidation traces fully read; both PARTIAL. S01 overlaps P1/P3 on description versus state; distinct evidence is internal documentation inconsistency. S02 overlaps S2 on invalidation; distinct candidate is preserving unaffected records and distinguishing display-name edits from identifier changes.",
+        "Local cache exact URL matches: []. Global semantic uniqueness not established.",
+        "No public original reread this run; no new counterexample or slot claimed. Notion native behavior NOT_TESTED.",
+        "Next: select next uncovered historical material; independently verify original completeness and global semantic uniqueness before slot acceptance."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
