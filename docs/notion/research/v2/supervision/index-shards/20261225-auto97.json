@@ -1,0 +1,23 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-97-2026-10-29.md",
+      "sha": "80b29d950e2cfc1d1af3f7d73c67c677514fabc9",
+      "title": "AUTO-97",
+      "urls": [
+        "https://www.notion.com/help/sharing-and-permissions",
+        "https://www.notion.com/help/optimize-database-load-times-and-performance"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/sharing-and-permissions",
+        "https://www.notion.com/help/optimize-database-load-times-and-performance"
+      ],
+      "reading_metadata": [
+        "Historical full text read 2026-12-25 at 92eb84ad5b78739434670a1380aeedcd58258fd9; original 2026-10-29; Notion Help, individual author and first publication unknown. S01 and R01 partial; six historical counterexamples A-F; no formal slot.",
+        "Independent R01 official search-result textual review 2026-12-25, performance and database size limits sections. Simple date/status/number filters may reduce pages processed even alongside complex filters. Created time filtering can retain old pages rather than delete them. This is a conditional optimization, not a measured guarantee. Source URL above; image and native interaction not reviewed; S01 not independently reread.",
+        "Synthetic negative: filter historical transactions by creation date to improve daily view, then reuse that view as the authoritative accounting-period reconciliation; late-entered transactions belonging to an earlier period can be omitted. Positive: distinguish operational display window from business-period reconciliation; use existing business date where appropriate and preserve authoritative totals. Compare historical D (tab visibility), E (visibility versus access), F (destructive cleanup): this concerns semantic mismatch of filter date, related to F but not deletion. Global novelty pending; no native test or formal slot. Next: next uncovered historical document or independent S01 review."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
