@@ -1,0 +1,23 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-96-2026-10-29.md",
+      "sha": "18beb1124d1e157339a9d9d585e53f958e5ecf3e",
+      "title": "AUTO-96",
+      "urls": [
+        "https://www.notion.com/help/sync-data-from-other-tools-to-notion",
+        "https://www.notion.com/help/manage-who-can-create-database-syncs"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/sync-data-from-other-tools-to-notion",
+        "https://www.notion.com/help/manage-who-can-create-database-syncs"
+      ],
+      "reading_metadata": [
+        "Historical full text read 2026-12-25 at cbde731dd1471b73ecf66bab9dbf2e2462da55d1; original 2026-10-29. Notion Help; individual author and first publication unknown. Both historical sources partial, six counterexamples, no formal slot.",
+        "Independent S01 textual search-result review 2026-12-25: official main URL, sections Use and share / Troubleshoot. Disabling a synced property leaves its column; deleting the column before disabling the sync property causes it to return. Distinguish property selection from local schema deletion. Video and images not reviewed, S02 not independently reread.",
+        "Synthetic negative: administrator deletes an unnecessary imported column to simplify a project tracking database without changing sync selection, then treats its reappearance as a duplicate schema bug. Positive: distinguish source-managed property from local property, disable inclusion first, then assess deletion and dependencies. Local comparison: S01-CE1 concerns row retention, CE2 freshness, CE3 sharing; S02 concerns creation governance. AUTO-91 concerns permissions and schema protection, related but not the same mechanism. Global novelty pending; no native test or formal slot. Next: next uncovered historical document or independent S02 review."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
