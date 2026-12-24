@@ -1,0 +1,25 @@
+{
+  "trace": "SUP-AUTO91-20261224-2306",
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-91-2026-10-29.md",
+      "sha": "c6c199a36685d9c7dfbfbf4ec840cbd40849c68e",
+      "title": "AUTO-91",
+      "urls": [
+        "https://www.notion.com/help/customize-your-database",
+        "https://www.notion.com/help/database-property-access"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/customize-your-database",
+        "https://www.notion.com/help/database-property-access"
+      ],
+      "reading_metadata": [
+        "Historical full text read 2026-12-24; historical date 2026-10-29; Notion Help; publication dates unknown. N07 already registered, no new source claim.",
+        "N07 agent missing-column ambiguity already covered by supplemental trace; lock versus row edit and linked-view filter boundary overlap historical S1/S2 and R1/R3. No new slot claimed.",
+        "Current official property access help confirms restoring earlier content retains current property access rules. Candidate counterexample: restoring a pre-change database version after a mistaken permission change does not restore the former confidentiality policy; verify access separately. This refines historical restore observation, not established globally novel. Preview reports effective permission, not proof of actual workflow behavior. No native test.",
+        "Next: move to next uncovered history; global semantic dedup, media and independent acceptance pending."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
