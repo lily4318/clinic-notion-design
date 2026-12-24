@@ -1,0 +1,25 @@
+{
+  "trace": "SUP-AUTO90-20261224-2010",
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-90-2026-10-29.md",
+      "sha": "0c46d27960fa0b0cc9dd6fd2ab3167b440b6c9ac",
+      "title": "AUTO-90",
+      "urls": [
+        "https://www.notion.com/help/notion-agent",
+        "https://www.notion.com/help/forms"
+      ],
+      "normalized_urls": [
+        "https://www.notion.com/help/notion-agent",
+        "https://www.notion.com/help/forms"
+      ],
+      "reading_metadata": [
+        "Historical full text and two supplemental PARTIAL traces read 2026-12-24 at 86c49e907a7a3df1b3632a1e814e4f17cf990b27; historical date 2026-10-29; Notion Help; publication dates unknown.",
+        "Forms is already indexed historically in AUTO-01/74 and cited in AUTO-153; no new source claim. Agent formula capability versus schema creation remains ambiguous in current official help. S01 depth failure refines A1 but global novelty unproven; R01 branch persistence overlaps F3 and AUTO-88 P3/S2; no native result.",
+        "Current public targeted lookup confirms Forms creation/customization desktop/web only, filling mobile possible; candidate boundary: mobile intake success does not demonstrate mobile schema maintenance capability. Not established novel; no additional slot or source counted.",
+        "Next: select next uncovered history, compare mobile maintenance boundary with prior mobile studies only if useful; no repeat of saved S01/R01. Global semantic dedup, complete media, independent acceptance pending."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
