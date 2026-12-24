@@ -1,0 +1,23 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-94-2026-10-29.md",
+      "sha": "7b83d52ec414c58ac3aac3b3346a15e662d12796",
+      "title": "AUTO-94",
+      "urls": [
+        "https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html",
+        "https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html"
+      ],
+      "normalized_urls": [
+        "https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html",
+        "https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html"
+      ],
+      "reading_metadata": [
+        "Historical full text read 2026-12-25 at 94b2ec3b0c8dc781e60a318275605528f3eae6e1; original 2026-10-29. W3C WAI AG WG; historical page update dates 2025-09-17 and 2026-06-15, not independently reverified. Canonical IDs w3c-wcag22-understanding:redundant-entry and w3c-wcag22-understanding:focus-not-obscured-minimum. A1-A3 and B1-B3 remain partial, no slot.",
+        "Independent S01 textual check 2026-12-25: https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry and https://www.w3.org/TR/wcag/ confirm same-process reuse, exceptions, no requirement for persistence across sessions, and browser autocomplete alone insufficient. Additional boundary: a single activity may span domains; information supplied via a different method (e.g. uploaded document) is outside this criterion. No claim that WCAG requires extracting uploaded documents. S02 historical only this run.",
+        "Synthetic negative: a multi-step reimbursement workflow requires retyping an identifier previously entered in a web form merely because the next step uses another domain; domain boundary alone does not establish a new activity. Contrast: identifier exists only in uploaded receipt; SC 3.3.7 does not itself require OCR extraction. Positive: distinguish input method, activity continuity, security and validity before adding automation. Local comparison: refines A2/A3, not identical to A1 cross-session example; AUTO-88 process versus status boundary is related but distinct. Global novelty unverified; no native tests or complete media review. Next: independent S02 check or next uncovered history."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
