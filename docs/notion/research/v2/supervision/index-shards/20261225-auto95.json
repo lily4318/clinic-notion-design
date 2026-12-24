@@ -1,0 +1,23 @@
+{
+  "records": [
+    {
+      "path": "docs/notion/research/notion-deep-study-automation-run-95-2026-10-29.md",
+      "sha": "a5492ca99f8f1fb529455c936413da18e4f36a8b",
+      "title": "AUTO-95",
+      "urls": [
+        "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html",
+        "https://www.w3.org/WAI/WCAG22/Understanding/error-prevention-legal-financial-data.html"
+      ],
+      "normalized_urls": [
+        "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html",
+        "https://www.w3.org/WAI/WCAG22/Understanding/error-prevention-legal-financial-data.html"
+      ],
+      "reading_metadata": [
+        "Historical full text read 2026-12-25 at 4452ca1368166d59f8011ebc345234f52b18fd2a; original 2026-10-29. W3C WAI, individual authors and first publication unverified. Canonical IDs w3c:wcag22:understanding:4.1.3:status-messages and w3c:wcag22:understanding:3.3.4:error-prevention-legal-financial-data. S01/S02 partial, six historical counterexamples, no slot.",
+        "Independent S02 textual search-result check 2026-12-25: official Understanding URL above and https://www.w3.org/TR/WCAG22/ confirm alternatives and ordinary save boundary. Additional explicit scope: user-controllable data means data intentionally accessible for change/deletion, not inaccessible monitoring logs. SC 3.3.6 AAA extends prevention to all submitted information; do not confuse with AA 3.3.4. Full original page/media not independently reviewed.",
+        "Synthetic negative: requiring confirmation for every automatic internal audit-log append solely because it writes to a database misapplies user-controllable data scope. Positive: separate user-editable reimbursement records from inaccessible system logs; apply appropriate safeguards to each without weakening audit integrity. Local comparison: S02-CE1 concerns routine user edits, CE2 historical values, CE3 deletion dependencies; this candidate concerns data control scope, related but distinct. AUTO-94 unnecessary input and AUTO-88 UI/business distinction related. Global novelty unverified, no native tests, no formal credit. Next: next uncovered history or independent S01 check."
+      ],
+      "strict_rounds_status": "NOT_RECONSTRUCTED"
+    }
+  ]
+}
