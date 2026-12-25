@@ -1797,6 +1797,366 @@
           "strict_rounds_status": "NOT_RECONSTRUCTED"
         }
       ]
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/index-shards/20261218-auto57.json",
+      "sha": "eaebe7df059d447b9fb0d5e4a574e3620c9bd6bb",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-57-2026-10-28.md",
+          "sha": "99fb98b14c6da9304c96bdc6ef8848a140f1d548",
+          "title": "AUTO-57",
+          "urls": [
+            "https://design-system.service.gov.uk/components/date-input/",
+            "https://design-system.service.gov.uk/components/select/"
+          ],
+          "normalized_urls": [
+            "https://design-system.service.gov.uk/components/date-input/",
+            "https://design-system.service.gov.uk/components/select/"
+          ],
+          "reading_metadata": [
+            "2026-12-18 historical full document read; historical source reading 2026-10-28, GOV.UK Design System team, initial publication dates unverified. Date input: valid format differs from business chronology; UK split fields not necessarily suitable for Taiwan. Select: active-only options hide valid historical periods; settings defaults do not justify billing defaults.",
+            "Independent current check 2026-12-18: Select main text, HTML/Nunjucks examples and change history plus macro options https://design-system.service.gov.uk/components/select/nunjucks/ and https://design-system.service.gov.uk/components/select/history/. Dec 2023 v5.0.0 omission of option value changed from empty string to display text. Candidate: migration of a form with omitted values can silently change submitted identifiers without user action; positive explicit stable identifiers before/after migration, negative label-derived values or treating blank sentinel as valid. Notion Relation behavior not tested.",
+            "Local dedup: historical AUTO-57 already calls for stable instance ID; do not count label/ID distinction as novel. Migration-specific boundary remains pending global comparison. Existing date precision review docs/notion/research/v2/supervision/20261218-auto57-date-precision-review.md not independently validated. AUTO-56 shard concerns blank vs zero and exclusive states, not version migration. No slot credit. Video, live interaction, accessibility, full date source reread and global dedup missing.",
+            "Next: advance to next uncovered historical document; independently compare migration boundary against existing events before any slot recognition."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/index-shards/20261218-auto58.json",
+      "sha": "525293a85541c1820033a804db9ef9c71e688990",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-58-2026-10-28.md",
+          "sha": "2f73091877d67af9c61cf0844b7ee9cf3ec2eee0",
+          "title": "AUTO-58",
+          "urls": [
+            "https://design-system.service.gov.uk/components/error-message/",
+            "https://design-system.service.gov.uk/components/text-input/"
+          ],
+          "normalized_urls": [
+            "https://design-system.service.gov.uk/components/error-message/",
+            "https://design-system.service.gov.uk/components/text-input/"
+          ],
+          "reading_metadata": [
+            "2026-12-18 full historical document read. Historical 2026-10-28 GOV.UK Design System team partial readings: Error message distinguishes correctable input from eligibility, permission and service failure; retain input; historical period conflicts require investigation. Text input distinguishes search labels from relation identity, numeric amounts from identifiers, and autocomplete convenience from shared-device privacy. Neither source has verified complete R1.",
+            "Independent 2026-12-18 Error message textual check including examples and change history https://design-system.service.gov.uk/components/error-message/history/ : Jan 2024 retention guidance, Nov 2023 label matching, Dec 2020 service vs input distinction. Current guidance also recommends tracking error frequency. Candidate boundary: counting repeated validation displays as distinct defective records can misdirect redesign. Synthetic example: one draft retried five times vs five drafts each failing once; both yield five displays but different affected-record counts. Positive: distinguish attempts and affected drafts when existing telemetry permits; negative: infer five defective records from five displays. Do not add tracking database by default or collect sensitive input. This is an inference, not a GOV.UK claim or Notion test.",
+            "Local comparison: AUTO-58 existing examples concern correctability, historical conflicts, identity, numeric representation and privacy, not measurement denominator. AUTO-57 concerns date precision and stable identity/version migration. Global semantic novelty unverified. Text input not independently reread this round; visual, interactive and accessibility checks incomplete; no independent slot acceptance. PARTIAL; no slot credit.",
+            "Next: select next uncovered historical document; compare error-frequency denominator against existing telemetry/retry research before any formal recognition."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/index-shards/20261218-auto59.json",
+      "sha": "3885487998cd01ca38cc7263595f94d73e6e2d66",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-59-2026-10-28.md",
+          "sha": "2f55470dfcb949d6373e10bc1ab83c04d162a5c5",
+          "title": "AUTO-59",
+          "urls": [
+            "https://www.notion.com/help/dashboards"
+          ],
+          "normalized_urls": [
+            "https://www.notion.com/help/dashboards"
+          ],
+          "reading_metadata": [
+            "2026-12-18 independent full historical document read; historical 2026-10-28 Notion Help AUTO59-S01-R1-MAIN-TEXT-C1 covers global filter scope, local versus shared filters, underlying view propagation, permissions, plan and performance. Historical images/video not verified; no complete R1.",
+            "2026-12-18 independent current official textual check of dashboard help: widget duplication retains view settings and layout; underlying view edits may propagate elsewhere depending on workspace settings. Global filters only affect widgets with relevant property. Candidate inference: copying a widget for a second reporting purpose can preserve a hidden local exclusion, even when both widgets correctly respond to the same global period filter. Synthetic example: duplicate a current-period unpaid billing widget to show all billing, change title only; paid records remain excluded. Positive: inspect inherited local filter and reconcile against source totals; negative: assume new title or global filter resets inherited conditions. No assertion that duplication shares view identity; native behavior untested. Prefer existing view settings rather than new database or field.",
+            "Local comparison against AUTO-59 C1 missing property, C2 local/shared persistence and propagation, C3 permissions, C4 performance: candidate concerns inherited predicate on duplication even when global filter applies, not missing property. AUTO-58 measurement denominator is adjacent but distinct; global semantic novelty not established. PARTIAL; visual examples and any video/interactive behavior not inspected, no independent slot acceptance. Source publication date unverified.",
+            "Next: select next uncovered historical document; before formal recognition compare inherited filter counterexample against existing view-copy and filter-composition research."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/index-shards/20261218-auto60.json",
+      "sha": "44b099d72746cf611ad6b970c62e207e7b3f9f05",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-60-2026-10-28.md",
+          "sha": "fd62163fdb258f7fbe0be037e4c8f22297354db2",
+          "title": "AUTO-60",
+          "urls": [
+            "https://design-system.service.gov.uk/components/accordion/",
+            "https://design-system.service.gov.uk/components/tabs/"
+          ],
+          "normalized_urls": [
+            "https://design-system.service.gov.uk/components/accordion/",
+            "https://design-system.service.gov.uk/components/tabs/"
+          ],
+          "reading_metadata": [
+            "2026-12-18 independent full historical document read; historical 2026-10-28 AUTO60-S01/S02 cover accordion/tabs visibility, comparison, accessibility, fallback and state persistence. No complete R1.",
+            "2026-12-18 independent official textual check: https://design-system.service.gov.uk/components/accordion/ and https://design-system.service.gov.uk/components/accordion/nunjucks/ and https://design-system.service.gov.uk/components/accordion/history/. GOV.UK team; original publication date unverified; rememberExpanded introduced April 2023 v4.6.0; initial-open guidance April 2025. Default remembers state within page session; domain-unique accordion ID required when persistence enabled. Initial expanded option applies on first load, not a guarantee of visibility on return.",
+            "Candidate counterexample: two distinct synthetic case review pages reuse an accordion ID; a previously collapsed optional section may inherit state on another page, contrary to intended initial-open configuration. This is a risk inference from documented uniqueness requirement, not observed runtime behavior. Positive test: distinct IDs, navigate away and back in same session; negative: reused ID with conflicting initial states; control: rememberExpanded false and new session. Required review warnings remain visible outside collapsible content. Do not assume Notion Toggle implements this storage behavior; no additional database or field proposed.",
+            "Local comparison: AUTO60 accordion C1 concerns hiding mandatory warnings, C2 nested comparison; tabs C1 cross-tab comparison, C2 default order. Candidate concerns cross-page identity and persisted UI state, not merely default hiding. AUTO59 copied filter settings concern data selection, not UI state. Global semantic novelty unverified; no slot claimed. PARTIAL: examples/code not fully reread, visual/video/interactive and native tests not performed; no independent acceptance.",
+            "Next: select next uncovered history; compare state-identity candidate against prior persistence and navigation studies before formal acceptance."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/index-shards/20261224-auto88.json",
+      "sha": "625ac2e0c459126f4218d7451409685643691547",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-88-2026-10-29.md",
+          "sha": "0ee6238f62a0435929844000d87b460356e4db44",
+          "title": "AUTO-88",
+          "urls": [
+            "https://designsystem.digital.gov/components/process-list/",
+            "https://designsystem.digital.gov/components/step-indicator/"
+          ],
+          "normalized_urls": [
+            "https://designsystem.digital.gov/components/process-list/",
+            "https://designsystem.digital.gov/components/step-indicator/"
+          ],
+          "reading_metadata": [
+            "Historical document fully read 2026-12-24 at c524bf2d3f8b6daaa5a291ea3d8330e5e1ca4b90; historical reading 2026-10-29; USWDS/GSA; publication dates unverified.",
+            "Both supplemental S01 documentation-boundary and S02 dependency-invalidation traces fully read; both PARTIAL. S01 overlaps P1/P3 on description versus state; distinct evidence is internal documentation inconsistency. S02 overlaps S2 on invalidation; distinct candidate is preserving unaffected records and distinguishing display-name edits from identifier changes.",
+            "Local cache exact URL matches: []. Global semantic uniqueness not established.",
+            "No public original reread this run; no new counterexample or slot claimed. Notion native behavior NOT_TESTED.",
+            "Next: select next uncovered historical material; independently verify original completeness and global semantic uniqueness before slot acceptance."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/index-shards/20261224-auto89.json",
+      "sha": "6792512627503062f3385ee933975ff2dc676f33",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-89-2026-10-29.md",
+          "sha": "cb9e8effe56bde611b7023e5f69e1c988f0b2c65",
+          "title": "AUTO-89",
+          "urls": [
+            "https://designsystem.digital.gov/components/alert/",
+            "https://designsystem.digital.gov/components/modal/"
+          ],
+          "normalized_urls": [
+            "https://designsystem.digital.gov/components/alert/",
+            "https://designsystem.digital.gov/components/modal/"
+          ],
+          "reading_metadata": [
+            "Historical document and both supplemental PARTIAL traces fully read 2026-12-24; historical date 2026-10-29; USWDS/GSA; publication dates unverified.",
+            "S01 stale alert overlaps A1 alert fatigue and A3 hidden content but distinguishes obsolete semantic exposure from current business state; S02 fallback focus overlaps M3 explicitly, refinement not proven novel. Both distinguish UI behavior from transaction truth; no additional database justified.",
+            "Potential /alerts/ alias not counted. Local cache URL matches: []. Global semantic dedup pending.",
+            "No new original reread or new counterexample this run; no slot awarded; native behavior NOT_TESTED.",
+            "Next: move to next uncovered history, independently resolve original completeness and novelty; do not repeat S01/S02."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/index-shards/20261224-auto90.json",
+      "sha": "51168315673036f1ac098849167c543ff88c993f",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-90-2026-10-29.md",
+          "sha": "0c46d27960fa0b0cc9dd6fd2ab3167b440b6c9ac",
+          "title": "AUTO-90",
+          "urls": [
+            "https://www.notion.com/help/notion-agent",
+            "https://www.notion.com/help/forms"
+          ],
+          "normalized_urls": [
+            "https://www.notion.com/help/notion-agent",
+            "https://www.notion.com/help/forms"
+          ],
+          "reading_metadata": [
+            "Historical full text and two supplemental PARTIAL traces read 2026-12-24 at 86c49e907a7a3df1b3632a1e814e4f17cf990b27; historical date 2026-10-29; Notion Help; publication dates unknown.",
+            "Forms is already indexed historically in AUTO-01/74 and cited in AUTO-153; no new source claim. Agent formula capability versus schema creation remains ambiguous in current official help. S01 depth failure refines A1 but global novelty unproven; R01 branch persistence overlaps F3 and AUTO-88 P3/S2; no native result.",
+            "Current public targeted lookup confirms Forms creation/customization desktop/web only, filling mobile possible; candidate boundary: mobile intake success does not demonstrate mobile schema maintenance capability. Not established novel; no additional slot or source counted.",
+            "Next: select next uncovered history, compare mobile maintenance boundary with prior mobile studies only if useful; no repeat of saved S01/R01. Global semantic dedup, complete media, independent acceptance pending."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/index-shards/20261224-auto91.json",
+      "sha": "539c6253b096cfb1b50510219543573334552118",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-91-2026-10-29.md",
+          "sha": "c6c199a36685d9c7dfbfbf4ec840cbd40849c68e",
+          "title": "AUTO-91",
+          "urls": [
+            "https://www.notion.com/help/customize-your-database",
+            "https://www.notion.com/help/database-property-access"
+          ],
+          "normalized_urls": [
+            "https://www.notion.com/help/customize-your-database",
+            "https://www.notion.com/help/database-property-access"
+          ],
+          "reading_metadata": [
+            "Historical full text read 2026-12-24; historical date 2026-10-29; Notion Help; publication dates unknown. N07 already registered, no new source claim.",
+            "N07 agent missing-column ambiguity already covered by supplemental trace; lock versus row edit and linked-view filter boundary overlap historical S1/S2 and R1/R3. No new slot claimed.",
+            "Current official property access help confirms restoring earlier content retains current property access rules. Candidate counterexample: restoring a pre-change database version after a mistaken permission change does not restore the former confidentiality policy; verify access separately. This refines historical restore observation, not established globally novel. Preview reports effective permission, not proof of actual workflow behavior. No native test.",
+            "Next: move to next uncovered history; global semantic dedup, media and independent acceptance pending."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/index-shards/20261225-auto92.json",
+      "sha": "39a35191826a8e5fea438e75b3fa0d9d1978256e",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-92-2026-10-29.md",
+          "sha": "d90be147561939eb031ad334869e7aa0803fe939",
+          "title": "AUTO-92",
+          "urls": [
+            "https://designsystem.digital.gov/components/accordion/",
+            "https://designsystem.digital.gov/components/breadcrumb/"
+          ],
+          "normalized_urls": [
+            "https://designsystem.digital.gov/components/accordion/",
+            "https://designsystem.digital.gov/components/breadcrumb/"
+          ],
+          "reading_metadata": [
+            "Historical full text read 2026-12-25; historical date 2026-10-29; USWDS/GSA; original publication dates unknown. Canonical IDs uswds:components/accordion and uswds:components/breadcrumb.",
+            "Current official guidance and release notes checked 2026-12-25; https://github.com/uswds/uswds/releases supplementary only. Accordion singular/plural URLs are same content, not separate sources. Historical A1-A3 and B1-B3 retained; B1 overlaps AUTO-88 process/step distinction, A2 overlaps AUTO-91 access versus display distinction; no new slot claimed.",
+            "New candidate boundary: USWDS accordion guidance uses JS to set hidden state and advises against manually setting hidden, preserving access if JS fails. Synthetic counterexample: low-frequency instructions intentionally collapsed are permanently inaccessible when initialization fails if author pre-hides content. This is distinct from routine click cost and confidentiality, but global novelty unverified; not a claim about Notion Toggle. Positive design expectation: content remains available without initialization. No native test.",
+            "Breadcrumb current guidance and variant table differ in emphasis: guidance favors considering truncation, but v3.14.0 defaults to wrapping; do not infer default from prose. Release notes corroborate. No full original media/code or interaction review, no independent slot acceptance. Next: next uncovered history or verify fallback counterexample globally."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/index-shards/20261225-auto93.json",
+      "sha": "fb3e945c3be25bc10bdb3157304821903b026bee",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-93-2026-10-29.md",
+          "sha": "858543547a75e793a2c848f63c28561c73d19a73",
+          "title": "AUTO-93",
+          "urls": [
+            "https://www.notion.com/help/back-up-your-data",
+            "https://www.notion.com/help/duplicate-delete-and-restore-content"
+          ],
+          "normalized_urls": [
+            "https://www.notion.com/help/back-up-your-data",
+            "https://www.notion.com/help/duplicate-delete-and-restore-content"
+          ],
+          "reading_metadata": [
+            "Historical full text read 2026-12-25; original research 2026-10-29; Notion Help; publication dates unknown. Canonical IDs notion-help:back-up-your-data and notion-help:duplicate-delete-and-restore-content. Historical A1-A3/B1-B3 remain partial, no slot.",
+            "S01 correction already preserved in supervision/20261225-auto93-s01-export-scope-partial.md; do not duplicate its export scope candidate. S02 official text checked 2026-12-25: inline database restore offers a choice whether to restore database pages and properties; database page body requires separate restore; views may change; current column access rules persist. Last point overlaps AUTO-91 and is not new.",
+            "Candidate boundary: restoring a parent page containing an inline database can deliberately leave database rows/properties untouched. Synthetic negative: administrator restores instructions and assumes associated quota rows also reverted despite choosing not to restore database pages/properties. Positive: distinguish parent content, explicit database restore choice, row body and current access rules; verify each relevant layer. This refines historical B2 rather than claiming global novelty. No native test or full media review. Next: next uncovered history or independent dedup of restore scope."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/index-shards/20261225-auto94.json",
+      "sha": "8ea4bffa366ccce0305a0f9d25f0cc305afdc372",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-94-2026-10-29.md",
+          "sha": "7b83d52ec414c58ac3aac3b3346a15e662d12796",
+          "title": "AUTO-94",
+          "urls": [
+            "https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html",
+            "https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html"
+          ],
+          "normalized_urls": [
+            "https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html",
+            "https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html"
+          ],
+          "reading_metadata": [
+            "Historical full text read 2026-12-25 at 94b2ec3b0c8dc781e60a318275605528f3eae6e1; original 2026-10-29. W3C WAI AG WG; historical page update dates 2025-09-17 and 2026-06-15, not independently reverified. Canonical IDs w3c-wcag22-understanding:redundant-entry and w3c-wcag22-understanding:focus-not-obscured-minimum. A1-A3 and B1-B3 remain partial, no slot.",
+            "Independent S01 textual check 2026-12-25: https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry and https://www.w3.org/TR/wcag/ confirm same-process reuse, exceptions, no requirement for persistence across sessions, and browser autocomplete alone insufficient. Additional boundary: a single activity may span domains; information supplied via a different method (e.g. uploaded document) is outside this criterion. No claim that WCAG requires extracting uploaded documents. S02 historical only this run.",
+            "Synthetic negative: a multi-step reimbursement workflow requires retyping an identifier previously entered in a web form merely because the next step uses another domain; domain boundary alone does not establish a new activity. Contrast: identifier exists only in uploaded receipt; SC 3.3.7 does not itself require OCR extraction. Positive: distinguish input method, activity continuity, security and validity before adding automation. Local comparison: refines A2/A3, not identical to A1 cross-session example; AUTO-88 process versus status boundary is related but distinct. Global novelty unverified; no native tests or complete media review. Next: independent S02 check or next uncovered history."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/index-shards/20261225-auto95.json",
+      "sha": "b66aa77a95ffdbdc76b889d832eb6b79ed298e8f",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-95-2026-10-29.md",
+          "sha": "a5492ca99f8f1fb529455c936413da18e4f36a8b",
+          "title": "AUTO-95",
+          "urls": [
+            "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html",
+            "https://www.w3.org/WAI/WCAG22/Understanding/error-prevention-legal-financial-data.html"
+          ],
+          "normalized_urls": [
+            "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html",
+            "https://www.w3.org/WAI/WCAG22/Understanding/error-prevention-legal-financial-data.html"
+          ],
+          "reading_metadata": [
+            "Historical full text read 2026-12-25 at 4452ca1368166d59f8011ebc345234f52b18fd2a; original 2026-10-29. W3C WAI, individual authors and first publication unverified. Canonical IDs w3c:wcag22:understanding:4.1.3:status-messages and w3c:wcag22:understanding:3.3.4:error-prevention-legal-financial-data. S01/S02 partial, six historical counterexamples, no slot.",
+            "Independent S02 textual search-result check 2026-12-25: official Understanding URL above and https://www.w3.org/TR/WCAG22/ confirm alternatives and ordinary save boundary. Additional explicit scope: user-controllable data means data intentionally accessible for change/deletion, not inaccessible monitoring logs. SC 3.3.6 AAA extends prevention to all submitted information; do not confuse with AA 3.3.4. Full original page/media not independently reviewed.",
+            "Synthetic negative: requiring confirmation for every automatic internal audit-log append solely because it writes to a database misapplies user-controllable data scope. Positive: separate user-editable reimbursement records from inaccessible system logs; apply appropriate safeguards to each without weakening audit integrity. Local comparison: S02-CE1 concerns routine user edits, CE2 historical values, CE3 deletion dependencies; this candidate concerns data control scope, related but distinct. AUTO-94 unnecessary input and AUTO-88 UI/business distinction related. Global novelty unverified, no native tests, no formal credit. Next: next uncovered history or independent S01 check."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/index-shards/20261225-auto96.json",
+      "sha": "5df836d3c84c49afa21bf6b6eee8bb5f4bf39db2",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-96-2026-10-29.md",
+          "sha": "18beb1124d1e157339a9d9d585e53f958e5ecf3e",
+          "title": "AUTO-96",
+          "urls": [
+            "https://www.notion.com/help/sync-data-from-other-tools-to-notion",
+            "https://www.notion.com/help/manage-who-can-create-database-syncs"
+          ],
+          "normalized_urls": [
+            "https://www.notion.com/help/sync-data-from-other-tools-to-notion",
+            "https://www.notion.com/help/manage-who-can-create-database-syncs"
+          ],
+          "reading_metadata": [
+            "Historical full text read 2026-12-25 at cbde731dd1471b73ecf66bab9dbf2e2462da55d1; original 2026-10-29. Notion Help; individual author and first publication unknown. Both historical sources partial, six counterexamples, no formal slot.",
+            "Independent S01 textual search-result review 2026-12-25: official main URL, sections Use and share / Troubleshoot. Disabling a synced property leaves its column; deleting the column before disabling the sync property causes it to return. Distinguish property selection from local schema deletion. Video and images not reviewed, S02 not independently reread.",
+            "Synthetic negative: administrator deletes an unnecessary imported column to simplify a project tracking database without changing sync selection, then treats its reappearance as a duplicate schema bug. Positive: distinguish source-managed property from local property, disable inclusion first, then assess deletion and dependencies. Local comparison: S01-CE1 concerns row retention, CE2 freshness, CE3 sharing; S02 concerns creation governance. AUTO-91 concerns permissions and schema protection, related but not the same mechanism. Global novelty pending; no native test or formal slot. Next: next uncovered historical document or independent S02 review."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
+    },
+    {
+      "path": "docs/notion/research/v2/supervision/index-shards/20261225-auto97.json",
+      "sha": "4a1daf6b9f3f93d3b5e1f556a6181806286b857e",
+      "records": [
+        {
+          "path": "docs/notion/research/notion-deep-study-automation-run-97-2026-10-29.md",
+          "sha": "80b29d950e2cfc1d1af3f7d73c67c677514fabc9",
+          "title": "AUTO-97",
+          "urls": [
+            "https://www.notion.com/help/sharing-and-permissions",
+            "https://www.notion.com/help/optimize-database-load-times-and-performance"
+          ],
+          "normalized_urls": [
+            "https://www.notion.com/help/sharing-and-permissions",
+            "https://www.notion.com/help/optimize-database-load-times-and-performance"
+          ],
+          "reading_metadata": [
+            "Historical full text read 2026-12-25 at 92eb84ad5b78739434670a1380aeedcd58258fd9; original 2026-10-29; Notion Help, individual author and first publication unknown. S01 and R01 partial; six historical counterexamples A-F; no formal slot.",
+            "Independent R01 official search-result textual review 2026-12-25, performance and database size limits sections. Simple date/status/number filters may reduce pages processed even alongside complex filters. Created time filtering can retain old pages rather than delete them. This is a conditional optimization, not a measured guarantee. Source URL above; image and native interaction not reviewed; S01 not independently reread.",
+            "Synthetic negative: filter historical transactions by creation date to improve daily view, then reuse that view as the authoritative accounting-period reconciliation; late-entered transactions belonging to an earlier period can be omitted. Positive: distinguish operational display window from business-period reconciliation; use existing business date where appropriate and preserve authoritative totals. Compare historical D (tab visibility), E (visibility versus access), F (destructive cleanup): this concerns semantic mismatch of filter date, related to F but not deletion. Global novelty pending; no native test or formal slot. Next: next uncovered historical document or independent S01 review."
+          ],
+          "strict_rounds_status": "NOT_RECONSTRUCTED"
+        }
+      ]
     }
   ],
   "coverage": 160,
