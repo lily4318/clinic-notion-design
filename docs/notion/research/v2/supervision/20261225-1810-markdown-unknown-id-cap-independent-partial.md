@@ -1,0 +1,11 @@
+# Independent review — bounded Markdown recovery inventory
+Date: 2026-12-25; status PARTIAL; slot null; formal increment 0.
+Event: ../events/auto-20261225-1444-markdown-unknown-id-cap.md
+Canonical: notion-dev:reference/retrieve-page-markdown
+Baseline: 3098e8ac848766ea1e1ac231cc11514a30bb7b9a
+Source: https://developers.notion.com/reference/retrieve-page-markdown (Notion, API 2026-12-01, publication date not shown).
+Independent read: returned lines 111–735, code examples, errors, use cases, unknown blocks, parameters and response schema. Collapsed warning child attributes and visual completeness not verified.
+Finding: lines 717–725 independently confirm maximum unknown_block_ids array length 100. Lines 611–620 distinguish permission/truncation from unsupported format. No specified behavior for >100 unknown IDs. Do not infer observed omission or pagination.
+Local comparison: read AUTO-160 (notion-deep-study-auto-20261124-0036-retrieve-page-markdown.md) in full. Its eight counterexamples cover ignoring truncation, permission retry, unsupported blocks, version mismatch, incomplete backup, transcript, data-source pagination and 404. The candidate differs narrowly: even after honoring truncation and recovering every listed ID, completeness remains unproven. This is a logical counterexample, not observed API behavior. Independent secondary corroboration: https://notionsolutions.net/notion-api-get-page-content/ explicitly notes the same 100-entry ambiguity; thus do not claim worldwide novelty. 
+Synthetic check: initial truncated=true, 100 IDs; all recover successfully. Local queue empty does not entail exhaustive inventory. Conversely, independently reconciled in-scope inventory with no unresolved placeholders can support completeness for that scope, not inaccessible content. Use transient metadata, no extra business database.
+Verdict: factual contract confirmed, local distinction supported against AUTO-160 only; global semantic dedup, full media/attributes and native behavior not verified. No formal acceptance. Next: compare block traversal contract and other historical completeness examples, then independently resolve remaining evidence. No Notion or TEST operations, permissions, deployment or costs.
