@@ -1,0 +1,10 @@
+# Independent review — emoji target write contract
+Trace: SUP-20261227-1112. Status PARTIAL; slot null; formal increment 0.
+Reviewed event: docs/notion/research/v2/events/manual-20261210-simplified-emoji-target-write.md, blob 86c422c796ccb7060e017af88549910e9dfb53ec.
+Baseline: 7b2d7e261425689c259acf17e2c1469ed6cfd68c.
+Source: Notion Docs, https://developers.notion.com/reference/emoji-and-icon, accessed 2026-12-27, publication date unknown, examples API 2026-12-01. Independently read rendered text lines 21–272 including tables and examples; visual completeness not verified.
+Finding: lines 28–36 confirm page/database file_upload write support and callout exclusion; file is response-only. Lines 138–140 additionally require same-workspace custom emoji ID. Existing event's target-aware rejection is supported, but type eligibility is not successful write evidence.
+Boundary: Notion Help https://www.notion.com/help/customize-and-style-your-content?slug=customize-and-style-your-content describes uploading a callout icon in UI. UI upload support does not imply API file_upload support. A migration that copies a UI-uploaded callout icon response of type file directly into an API write is not justified by the read contract. Use a supported representation only when available; otherwise report unsupported migration, not success. This is a documented contract inference, not a native API test.
+Local comparison: reviewed event already covers target mismatch; this review does not claim a novel R-slot. Latest tree has one prior emoji/icon novelty-review filename; its full content and global semantic comparison remain pending. No duplicate same-slot award; no slot requested. Historical SHA coverage 175, unloaded shards 0, no uncovered automation-run candidate.
+Next: compare the prior novelty review and file-object research for response-to-write migration overlap; verify visual completeness before any formal award.
+No Notion writes, deployment, permission, personal data, secrets, costs, or schedule changes.
