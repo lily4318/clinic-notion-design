@@ -1,0 +1,8 @@
+# Independent date-zone review — PARTIAL
+Trace: SUP-20261229-0614. Baseline caa47d35576ee07b2f918a04928dba2a56d45736.
+Reviewed full event: docs/notion/research/v2/events/auto-20261229-0340-date-zone-roundtrip.md (blob af4b6837d012d24b5bf22aa55cfde39f10d89217).
+Independent source check 2026-12-29: https://developers.notion.com/guides/resources/historical-changelog (Notion, 2021-12-14 section) confirms historical named-zone input constraints and offset-only readback; https://developers.notion.com/reference/intro confirms ISO 8601 convention only, not current named-zone readback. Archive remainder and visuals not reviewed.
+Executed offline Intl.DateTimeFormat with America/New_York, en-GB, hourCycle h23: 2027-01-15T14:00Z -> 09:00; 2027-07-15T14:00Z -> 10:00; 2027-07-15T13:00Z -> 09:00. All three match expected. Fixed-offset recurrence counterexample supported independently, not native Notion API behavior. This validates existing counterexample, not a new learning round.
+Local comparison: reviewed event includes template-timezone boundary (calendar-day attribution), distinct from recurrence reconstruction. Latest tree had no supervision filenames matching date-zone/timezone/time-zone/historical-changelog and target absent. Global semantic dedup not established; no slot claimed. Coverage 175, unloaded 0, no uncovered historical candidate.
+Minimum sufficient design: shared business-zone configuration if recurrence needs it; no per-record redundant field for instant-only data. Do not infer named zone from offset.
+Next: switch to another pending event or obtain current explicit readback contract; do not repeat historical section or same counterexample. No live Notion/TEST, permissions, deployment, personal data or cost changes. Formal rounds +0.
