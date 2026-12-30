@@ -1,0 +1,9 @@
+# Independent review — property array versus list
+Date 2026-12-30 Asia/Taipei. State PARTIAL; slot null; formal credit 0.
+Reviewed event: docs/notion/research/v2/events/auto-20261230-1540-property-list-vs-array.md
+Baseline and prewrite check: 5b5ba83498ed06e0b13703bd14b227a7c113981d; no matching supervision array/envelope path found; no slot claimed.
+Source: Notion Developers https://developers.notion.com/reference/retrieve-a-page-property, accessed 2026-12-30, API 2026-12-01, publication date not displayed. Independently read extracted lines 110–735, including examples, errors, narrative and visible schema. Folded response variants and visual completeness unverified.
+Correctness: lines 586–594 distinguish files/multi_select single property items from paginated title/rich_text/people/relation; rollup requires complete traversal. An array inside a single item is not a pagination envelope.
+Novelty decision: REJECT candidate as duplicate. Full historical text AUTO-140 (docs/notion/research/notion-deep-study-auto-20261123-0442-property-item-object-rollup.md), fact 2 and counterexample 6, explicitly describes files being treated as a paginated list and losing attachments. Reimbursement export instead of consent attachment does not change the failure mechanism. AUTO-110 counterexample 6 also covers dispatch by object/type. The 20261213-1144 pagination-template-envelope event independently covers silent empty fallback on malformed envelopes. All three historical texts read this run.
+Design: validate response envelope and distinguish legitimate empty value from parsing failure; no extra business database or fields. No native test claimed.
+Next: close this novelty candidate without credit; choose a different pending event. Global dedup and complete media/schema reading remain incomplete; no R1–R10 acceptance. No Notion/TEST, deployment, permission or cost changes.
