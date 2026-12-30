@@ -1,0 +1,8 @@
+# Independent Quickstart destination review
+2026-12-31; PARTIAL; slot null; formal credit 0.
+Reviewed event: auto-20261221-0336-quickstart-private-destination.md, baseline 58d5f359e2c9b5c18fb5bd06f905c5a8b74293d2.
+Source: Notion https://developers.notion.com/guides/notion-api/quick-start (accessed 2026-12-31; publication date unknown; API version 2026-12-01).
+Independently read extracted Step 1, Step 2 (curl, HTTP, JavaScript, block alternative, error table), next steps. The PAT example omits parent and explicitly locates the resulting page in Private. URL logging does not assert destination. Illustrations and full rendered page not independently inspected.
+Local dedup: full read of parent-scope-ambiguity and parent-create-asymmetry events at pinned baseline. First addresses indistinguishable workspace parent representations; second addresses unsupported database restore parent. Neither directly establishes the PAT omission behavior, but structural destination verification is already shared knowledge. Treat the omission as a narrow candidate, not established novel mechanism. Global semantic dedup remains incomplete.
+Synthetic decision boundary: intended page parent A, returned workspace => destination mismatch; returned page parent A => structural match only; returned page parent B => mismatch; absent response parent => unknown. For intentionally private creation omission may be appropriate; do not infer access from parent. No new business fields, no live tests, no permission changes.
+Next: compare historical move-page-parent-type and authentication-specific create contracts; inspect visual material before independent formal acceptance. No self-validation.
