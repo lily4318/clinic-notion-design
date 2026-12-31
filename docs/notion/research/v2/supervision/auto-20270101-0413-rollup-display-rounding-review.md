@@ -1,0 +1,9 @@
+# Independent review — rollup display versus settlement
+Date: 2027-01-01; target: docs/notion/research/v2/events/auto-20270101-0340-rollup-display-rounding.md; target blob: a4237af293894f204bf2210e1fb390f097f17133; reviewed baseline: 3d41895fb9e9f7ed3fcfd7694069cb5885a5d704.
+Status: PARTIAL / pending; slot: none; formal increment: 0.
+
+Independent source check: Notion release 2026-04-27 https://www.notion.com/releases/2026-04-27 and https://www.notion.com/zh-tw/releases/2026-04-27 are language aliases of the event's en-gb URL, not new sources. Release substantive text confirms native currency, percentage and decimal display. Official help https://www.notion.com/help/relations-and-rollups describes calculation and display formatting as separate settings; this supports the design distinction but does not prove raw precision or rounding behavior. Release illustration not inspected; help page only relevant excerpt reviewed.
+
+Independent arithmetic: 10049+10049=20098 cents; nearest whole unit per item gives 200, after sum gives 201. 10051+10051=20102 cents; per item 202, after sum 201. These verify the synthetic counterexample, not native Notion behavior. Additional boundary: a percentage format cannot establish the denominator or convert a count into a rate; only format an already meaningful ratio. This is a candidate boundary, not a globally novel counterexample.
+
+Local dedup: current tree filename screen for rollup rounding/formatting found the target and no same-topic supervision filename. English/Taiwan aliases explicitly merged conceptually. Global semantic dedup and image review remain missing; no independent PASS or R1 claim. Next: inspect release illustration and authoritative raw-value evidence; compare prior rounding and ratio studies before acceptance. No native system changes.
